@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:crown_minerals",
+      "skos:member": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:minerals_permit",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:minerals_permit.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals (MBIE) minerals permits. A permit is a right over the land that is independent of its surface use; the surface use is still classified in its own right."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer the specific permit type where known. The mineral sought may be recorded as a commodity where the commodities list provides for it."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:minerals_permit.jsonld"
+        },
+        {
+          "@id": "perm:minerals_permit.rdf"
+        },
+        {
+          "@id": "perm:minerals_permit.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:minerals_permit.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:minerals_permit"
+      }
+    },
+    {
+      "@id": "perm:minerals_permit.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:minerals_permit"
+      }
+    },
+    {
+      "@id": "perm:minerals_permit.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:minerals_permit"
+      }
+    }
+  ]
+}

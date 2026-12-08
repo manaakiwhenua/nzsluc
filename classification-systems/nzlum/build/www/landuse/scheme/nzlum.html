@@ -10,7 +10,7 @@
 <link rel="alternate" type="application/rdf+xml" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum.rdf" title="RDF/XML">
 <script type="application/ld+json">{
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "doap": "http://usefulinc.com/ns/doap#",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu_proverb": "https://nzlum.landcareresearch.co.nz/landuse/doc/proverb/",
@@ -21,7 +21,7 @@
     {
       "@id": "lus:nzlum",
       "@type": "skos:ConceptScheme",
-      "dcterms:hasVersion": [
+      "dct:hasVersion": [
         {
           "@id": "lus:nzlum0.3.0"
         },
@@ -29,13 +29,13 @@
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.4.1"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
-      "dcterms:relation": {
+      "dct:relation": {
         "@id": "lu_proverb:kotahi_te_aho"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "New Zealand Land Use and Management classification system"
       },
@@ -52,8 +52,8 @@
     {
       "@id": "lus:nzlum.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "lus:nzlum.jsonld"
         },
@@ -68,7 +68,7 @@
     {
       "@id": "lus:nzlum.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum"
       }
@@ -76,7 +76,7 @@
     {
       "@id": "lus:nzlum.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum"
       }
@@ -84,26 +84,26 @@
     {
       "@id": "lus:nzlum.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum"
       }
     },
     {
       "@id": "lus:nzlum0.3.0",
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       }
     },
     {
       "@id": "lus:nzlum0.4.0",
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       }
     },
     {
-      "@id": "lus:nzlum0.4.1",
-      "dcterms:isVersionOf": {
+      "@id": "lus:nzlum0.5.0",
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       }
     }
@@ -112,6 +112,6 @@
 </script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>New Zealand Land Use and Management classification system</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum</p></div><h2>About</h2><dl><dt>Homepage</dt><dd><a href="/" rel="external">https://nzlum.landcareresearch.co.nz/</a></dd><dt>Versions</dt><dd><a href="/landuse/scheme/nzlum0.3.0">New Zealand Land Use and Management classification system v0.3.0</a> (0.3.0, Superseded)<br><a href="/landuse/scheme/nzlum0.4.0">New Zealand Land Use and Management classification system v0.4.0</a> (0.4.0, Published)<br><a href="/landuse/scheme/nzlum0.4.1">New Zealand Land Use and Management classification system v0.4.1</a> (0.4.1, Draft)</dd></dl><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dcterms:relation</td><td><a href="/landuse/doc/proverb/kotahi_te_aho">doc/proverb/kotahi_te_aho</a></td></tr><tr><td>doap:repository</td><td><a href="https://github.com/manaakiwhenua/nzsluc" rel="external">ns1:nzsluc</a></td></tr></table><h2>Referenced by</h2><table><tr><th>Resource</th><th>Property</th></tr><tr><td><a href="/landuse/scheme/nzlum0.3.0">New Zealand Land Use and Management classification system v0.3.0</a></td><td>dcterms:isVersionOf</td></tr><tr><td><a href="/landuse/scheme/nzlum0.4.0">New Zealand Land Use and Management classification system v0.4.0</a></td><td>dcterms:isVersionOf</td></tr><tr><td><a href="/landuse/scheme/nzlum0.4.1">New Zealand Land Use and Management classification system v0.4.1</a></td><td>dcterms:isVersionOf</td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/nzlum.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/nzlum.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/nzlum.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>New Zealand Land Use and Management classification system</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum</p></div><h2>About</h2><dl><dt>Homepage</dt><dd><a href="/" rel="external">https://nzlum.landcareresearch.co.nz/</a></dd><dt>Versions</dt><dd><a href="/landuse/scheme/nzlum0.3.0">New Zealand Land Use and Management classification system v0.3.0</a> (0.3.0, Superseded)<br><a href="/landuse/scheme/nzlum0.4.0">New Zealand Land Use and Management classification system v0.4.0</a> (0.4.0, Published)<br><a href="/landuse/scheme/nzlum0.5.0">New Zealand Land Use and Management classification system v0.5.0</a> (0.5.0, Draft)</dd></dl><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:relation</td><td><a href="/landuse/doc/proverb/kotahi_te_aho">doc/proverb/kotahi_te_aho</a></td></tr><tr><td>doap:repository</td><td><a href="https://github.com/manaakiwhenua/nzsluc" rel="external">ns1:nzsluc</a></td></tr></table><h2>Referenced by</h2><table><tr><th>Resource</th><th>Property</th></tr><tr><td><a href="/landuse/scheme/nzlum0.3.0">New Zealand Land Use and Management classification system v0.3.0</a></td><td>dct:isVersionOf</td></tr><tr><td><a href="/landuse/scheme/nzlum0.4.0">New Zealand Land Use and Management classification system v0.4.0</a></td><td>dct:isVersionOf</td></tr><tr><td><a href="/landuse/scheme/nzlum0.5.0">New Zealand Land Use and Management classification system v0.5.0</a></td><td>dct:isVersionOf</td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/nzlum.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/nzlum.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/nzlum.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
 </body>
 </html>

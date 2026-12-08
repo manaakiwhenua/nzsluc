@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -35,19 +35,19 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The specific commodity or commodities should be noted if known."
+          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
         },
         {
           "@language": "en",
-          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
+          "@value": "The specific commodity or commodities should be noted if known."
         }
       ]
     },
     {
       "@id": "luc:exotic_plantation_forestry.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:exotic_plantation_forestry.jsonld"
         },
@@ -62,7 +62,7 @@
     {
       "@id": "luc:exotic_plantation_forestry.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:exotic_plantation_forestry"
       }
@@ -70,7 +70,7 @@
     {
       "@id": "luc:exotic_plantation_forestry.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:exotic_plantation_forestry"
       }
@@ -78,7 +78,7 @@
     {
       "@id": "luc:exotic_plantation_forestry.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:exotic_plantation_forestry"
       }

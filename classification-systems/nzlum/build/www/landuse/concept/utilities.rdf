@@ -1,91 +1,85 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment">
-    <skos:prefLabel xml:lang="en">Built environment</skos:prefLabel>
     <skos:notation>3.0.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Built environment</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/electricity_substations_transmission">
+    <skos:notation>3.5.5</skos:notation>
+    <skos:prefLabel xml:lang="en">Electricity substations and transmission</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/fuel_powered_electricity_generation">
+    <skos:notation>3.5.1</skos:notation>
+    <skos:prefLabel xml:lang="en">Fuel powered electricity generation</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/gas_treatment_storage_transmission">
+    <skos:notation>3.5.6</skos:notation>
+    <skos:prefLabel xml:lang="en">Gas treatment, storage, and transmission</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/hydroelectricity_generation">
+    <skos:notation>3.5.2</skos:notation>
+    <skos:prefLabel xml:lang="en">Hydroelectricity generation</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/navigation_communication">
+    <skos:notation>3.5.8</skos:notation>
+    <skos:prefLabel xml:lang="en">Navigation and communication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/solar_electricity_generation">
+    <skos:notation>3.5.4</skos:notation>
+    <skos:prefLabel xml:lang="en">Solar electricity generation</skos:prefLabel>
   </rdf:Description>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
     <skos:changeNote xml:lang="en">Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/69"/>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/wind_electricity_generation">
-        <skos:prefLabel xml:lang="en">Wind electricity generation</skos:prefLabel>
-        <skos:notation>3.5.3</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
+    <skos:definition xml:lang="en">Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/electricity_substations_transmission"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/fuel_powered_electricity_generation"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/gas_treatment_storage_transmission"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/hydroelectricity_generation"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/navigation_communication"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/solar_electricity_generation"/>
     <skos:narrower>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_extraction_transmission">
-        <skos:prefLabel xml:lang="en">Water extraction and transmission</skos:prefLabel>
         <skos:notation>3.5.7</skos:notation>
+        <skos:prefLabel xml:lang="en">Water extraction and transmission</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/solar_electricity_generation">
-        <skos:prefLabel xml:lang="en">Solar electricity generation</skos:prefLabel>
-        <skos:notation>3.5.4</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/wind_electricity_generation">
+        <skos:notation>3.5.3</skos:notation>
+        <skos:prefLabel xml:lang="en">Wind electricity generation</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/fuel_powered_electricity_generation">
-        <skos:prefLabel xml:lang="en">Fuel powered electricity generation</skos:prefLabel>
-        <skos:notation>3.5.1</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/hydroelectricity_generation">
-        <skos:prefLabel xml:lang="en">Hydroelectricity generation</skos:prefLabel>
-        <skos:notation>3.5.2</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/electricity_substations_transmission">
-        <skos:prefLabel xml:lang="en">Electricity substations and transmission</skos:prefLabel>
-        <skos:notation>3.5.5</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/navigation_communication">
-        <skos:prefLabel xml:lang="en">Navigation and communication</skos:prefLabel>
-        <skos:notation>3.5.8</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/gas_treatment_storage_transmission">
-        <skos:prefLabel xml:lang="en">Gas treatment, storage, and transmission</skos:prefLabel>
-        <skos:notation>3.5.6</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:prefLabel xml:lang="en">Utilities</skos:prefLabel>
     <skos:notation>3.5.0</skos:notation>
-    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-    <lu:colour>#F8ADFA</lu:colour>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <skos:definition xml:lang="en">Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure.</skos:definition>
+    <skos:prefLabel xml:lang="en">Utilities</skos:prefLabel>
     <foaf:isPrimaryTopicOf>
       <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.html">
-        <dcterms:format>text/html</dcterms:format>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.ttl"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.jsonld"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.rdf"/>
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.ttl"/>
       </foaf:Document>
     </foaf:isPrimaryTopicOf>
+    <lu:colour>#F8ADFA</lu:colour>
   </skos:Concept>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.jsonld">
+    <dct:format>application/ld+json</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
-    <dcterms:format>application/ld+json</dcterms:format>
-  </foaf:Document>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.ttl">
-    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
-    <dcterms:format>text/turtle</dcterms:format>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.rdf">
+    <dct:format>application/rdf+xml</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
-    <dcterms:format>application/rdf+xml</dcterms:format>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
   </foaf:Document>
 </rdf:RDF>

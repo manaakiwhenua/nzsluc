@@ -1,0 +1,36 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:hunting_areas skos:member perm:hunting_prohibited ;
+    skos:prefLabel "Hunting areas"@en .
+
+perm:hunting_prohibited.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:hunting_prohibited.jsonld,
+        perm:hunting_prohibited.rdf,
+        perm:hunting_prohibited.ttl .
+
+perm:hunting_prohibited.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:hunting_prohibited .
+
+perm:hunting_prohibited.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:hunting_prohibited .
+
+perm:hunting_prohibited.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:hunting_prohibited .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:hunting_prohibited a skos:Concept ;
+    skos:definition "Hunting is prohibited, for example in some national park, reserve or ecological areas."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting prohibited" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."@en ;
+    foaf:isPrimaryTopicOf perm:hunting_prohibited.html .
+

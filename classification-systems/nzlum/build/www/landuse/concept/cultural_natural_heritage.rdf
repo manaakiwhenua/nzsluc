@@ -1,60 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation">
+    <skos:notation>1.0.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Conservation and Minimal Use</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_heritage">
+    <skos:notation>1.2.2</skos:notation>
+    <skos:prefLabel xml:lang="en">Cultural heritage</skos:prefLabel>
+  </rdf:Description>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
+    <skos:definition xml:lang="en">Conservation classes are for purposes other than biodiversity protecton.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_heritage"/>
     <skos:narrower>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_cultural_heritage">
-        <skos:prefLabel xml:lang="en">Indigenous cultural heritage</skos:prefLabel>
         <skos:notation>1.2.1</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_heritage">
-        <skos:prefLabel xml:lang="en">Cultural heritage</skos:prefLabel>
-        <skos:notation>1.2.2</skos:notation>
+        <skos:prefLabel xml:lang="en">Indigenous cultural heritage</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:narrower>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_heritage">
-        <skos:prefLabel xml:lang="en">Natural heritage</skos:prefLabel>
         <skos:notation>1.2.3</skos:notation>
+        <skos:prefLabel xml:lang="en">Natural heritage</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:notation>1.2.0</skos:notation>
-    <lu:colour>#A00019</lu:colour>
     <skos:prefLabel xml:lang="en">Cultural and natural heritage</skos:prefLabel>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <skos:definition xml:lang="en">Conservation classes are for purposes other than biodiversity protecton.</skos:definition>
-    <skos:broader>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation">
-        <skos:prefLabel xml:lang="en">Conservation and Minimal Use</skos:prefLabel>
-        <skos:notation>1.0.0</skos:notation>
-      </rdf:Description>
-    </skos:broader>
     <foaf:isPrimaryTopicOf>
       <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.html">
-        <dcterms:format>text/html</dcterms:format>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.ttl"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.jsonld"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.rdf"/>
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.ttl"/>
       </foaf:Document>
     </foaf:isPrimaryTopicOf>
+    <lu:colour>#A00019</lu:colour>
   </skos:Concept>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.jsonld">
+    <dct:format>application/ld+json</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
-    <dcterms:format>application/ld+json</dcterms:format>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.rdf">
+    <dct:format>application/rdf+xml</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
-    <dcterms:format>application/rdf+xml</dcterms:format>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage.ttl">
+    <dct:format>text/turtle</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
-    <dcterms:format>text/turtle</dcterms:format>
   </foaf:Document>
 </rdf:RDF>

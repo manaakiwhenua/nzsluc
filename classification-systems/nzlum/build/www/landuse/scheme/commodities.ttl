@@ -1,5 +1,5 @@
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -1482,21 +1482,21 @@ com:zucchini a skos:Concept ;
     skos:notation "zucchini" .
 
 lus:commodities.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat lus:commodities.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat lus:commodities.jsonld,
         lus:commodities.rdf,
         lus:commodities.ttl .
 
 lus:commodities.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic lus:commodities .
 
 lus:commodities.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic lus:commodities .
 
 lus:commodities.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic lus:commodities .
 
 com:pears a skos:Concept ;
@@ -1527,7 +1527,7 @@ com:sheep a skos:Concept ;
     skos:usageNote "Specify meat, dairy, stud or wool where appropriate."@en .
 
 lus:commodities a skos:ConceptScheme ;
-    dcterms:issued "2026-02-19"^^xsd:date ;
-    dcterms:title "NZLUM commodities"@en ;
+    dct:issued "2026-02-19"^^xsd:date ;
+    dct:title "NZLUM commodities"@en ;
     foaf:isPrimaryTopicOf lus:commodities.html .
 

@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
@@ -6,24 +6,24 @@
 
 lus:nzlum0.3.0 skos:hasTopConcept luc:built_environment .
 
-lus:nzlum0.4.1 skos:hasTopConcept luc:built_environment .
+lus:nzlum0.5.0 skos:hasTopConcept luc:built_environment .
 
 luc:built_environment.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:built_environment.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:built_environment.jsonld,
         luc:built_environment.rdf,
         luc:built_environment.ttl .
 
 luc:built_environment.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:built_environment .
 
 luc:built_environment.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:built_environment .
 
 luc:built_environment.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:built_environment .
 
 luc:commercial skos:notation "3.3.0" ;

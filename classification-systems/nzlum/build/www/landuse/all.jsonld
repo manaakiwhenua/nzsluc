@@ -2,7 +2,7 @@
   "@context": {
     "adms": "http://www.w3.org/ns/adms#",
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "doap": "http://usefulinc.com/ns/doap#",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
@@ -14,6 +14,7 @@
     "mgmt": "https://nzlum.landcareresearch.co.nz/landuse/management_practice/",
     "ns1": "https://github.com/manaakiwhenua/",
     "owl": "http://www.w3.org/2002/07/owl#",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "wtr": "https://nzlum.landcareresearch.co.nz/landuse/water-feature/",
@@ -3496,28 +3497,28 @@
       "foaf:name": [
         {
           "@language": "mi",
-          "@value": "Tūkaroto Matutaera Pōtatau Te Wherowhero Tāwhiao"
+          "@value": "Kīngi Tāwhiao"
         },
         {
           "@language": "mi",
-          "@value": "Kīngi Tāwhiao"
+          "@value": "Tūkaroto Matutaera Pōtatau Te Wherowhero Tāwhiao"
         }
       ]
     },
     {
       "@id": "lu_proverb:kotahi_te_aho",
-      "@type": "dcterms:BibliographicResource",
-      "dcterms:creator": {
+      "@type": "dct:BibliographicResource",
+      "dct:creator": {
         "@id": "lu_person:kingi_tawhiao"
       },
-      "dcterms:description": [
-        {
-          "@language": "mi",
-          "@value": "Kotahi te aho ka whati, ki te kāpuia e kore e whati."
-        },
+      "dct:description": [
         {
           "@language": "en",
           "@value": "One strand of flax is easy to break, but many strands together will stand strong."
+        },
+        {
+          "@language": "mi",
+          "@value": "Kotahi te aho ka whati, ki te kāpuia e kore e whati."
         }
       ]
     },
@@ -4133,11 +4134,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "This is not limited to indigenous vegetation."
+          "@value": "Land planted for environmental and infrastructure protection should be captured under 2.1.4."
         },
         {
           "@language": "en",
-          "@value": "Land planted for environmental and infrastructure protection should be captured under 2.1.4."
+          "@value": "This is not limited to indigenous vegetation."
         }
       ]
     },
@@ -4185,11 +4186,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The specific commodity or commodities should be noted if known."
+          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
         },
         {
           "@language": "en",
-          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
+          "@value": "The specific commodity or commodities should be noted if known."
         }
       ]
     },
@@ -4215,15 +4216,15 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Where there is a high proportion of indigenous vegetation for grazing land, land use should be classified as grazing native vegetation."
-        },
-        {
-          "@language": "en",
           "@value": "Arable or winter forage crops are unlikely to be common rotations in this land-use category"
         },
         {
           "@language": "en",
           "@value": "Grazing livestock other than dairy, sheep or beef should usually be captured in this class (though it does not exclude sheep or beef)"
+        },
+        {
+          "@language": "en",
+          "@value": "Where there is a high proportion of indigenous vegetation for grazing land, land use should be classified as grazing native vegetation."
         }
       ],
       "skos:usageNote": {
@@ -4418,11 +4419,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Land under pasture at the time of mapping may be in a rotation system, so that at another time the same area may be, for example, under cropping."
+          "@value": "Dairy support is land that is used to support non-lactating dairy stock (dry cows, heifers and calves). It will include any feed required, and will often include winter crops and potentially summer crops (location/irrigation dependent), along with cereal crops, such as maize, barley, and wheat. It can also include feed that is cut and carried to the milking platform. Dairy support land that is not actively used for grazing should be classified as an arable use."
         },
         {
           "@language": "en",
-          "@value": "Dairy support is land that is used to support non-lactating dairy stock (dry cows, heifers and calves). It will include any feed required, and will often include winter crops and potentially summer crops (location/irrigation dependent), along with cereal crops, such as maize, barley, and wheat. It can also include feed that is cut and carried to the milking platform. Dairy support land that is not actively used for grazing should be classified as an arable use."
+          "@value": "Land under pasture at the time of mapping may be in a rotation system, so that at another time the same area may be, for example, under cropping."
         }
       ],
       "skos:usageNote": {
@@ -4494,7 +4495,7 @@
     {
       "@id": "luc:habitat_or_species_management",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."
       },
@@ -4671,11 +4672,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The specific commodity or commodities should be noted if known."
+          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
         },
         {
           "@language": "en",
-          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
+          "@value": "The specific commodity or commodities should be noted if known."
         }
       ]
     },
@@ -4761,11 +4762,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The management field can be used to record practices such as free range or organic."
+          "@value": "Record animal types as commodities, if known."
         },
         {
           "@language": "en",
-          "@value": "Record animal types as commodities, if known."
+          "@value": "The management field can be used to record practices such as free range or organic."
         }
       ]
     },
@@ -4976,11 +4977,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Landfill gas recovery systems are classified as part of a landfill land use."
+          "@value": "Includes all class 1 to 5 landfills"
         },
         {
           "@language": "en",
-          "@value": "Includes all class 1 to 5 landfills"
+          "@value": "Landfill gas recovery systems are classified as part of a landfill land use."
         }
       ]
     },
@@ -5227,7 +5228,7 @@
     {
       "@id": "luc:national_park",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."
       },
@@ -5251,7 +5252,7 @@
     {
       "@id": "luc:natural_feature_protection",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."
       },
@@ -5504,11 +5505,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "The specific identification of this land is intended to enable more ready identification of urban green space. However, this category may also be used to identify developed recreational areas that fall outside urban boundaries, such as mountain-bike parks."
+          "@value": "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."
         },
         {
           "@language": "en",
-          "@value": "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."
+          "@value": "The specific identification of this land is intended to enable more ready identification of urban green space. However, this category may also be used to identify developed recreational areas that fall outside urban boundaries, such as mountain-bike parks."
         }
       ]
     },
@@ -5545,11 +5546,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "Management practices such as irrigation or netting can be recorded as management practices."
+          "@value": "Crop type can be recorded as the commodity and used to identify key crops (e.g. kiwifruit, avocados, and grapes)."
         },
         {
           "@language": "en",
-          "@value": "Crop type can be recorded as the commodity and used to identify key crops (e.g. kiwifruit, avocados, and grapes)."
+          "@value": "Management practices such as irrigation or netting can be recorded as management practices."
         }
       ]
     },
@@ -5820,7 +5821,7 @@
     {
       "@id": "luc:protected_landscape",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."
       },
@@ -6192,11 +6193,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years."
+          "@value": "Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class."
         },
         {
           "@language": "en",
-          "@value": "Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class."
+          "@value": "The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years."
         },
         {
           "@language": "en",
@@ -6234,11 +6235,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."
+          "@value": "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."
         },
         {
           "@language": "en",
-          "@value": "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."
+          "@value": "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."
         }
       ],
       "skos:usageNote": [
@@ -6316,7 +6317,7 @@
     {
       "@id": "luc:strict_nature_res",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."
       },
@@ -6531,11 +6532,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "Management practices may include pruning, pest and disease control, irrigation, and harvesting techniques specific to tree crops."
+          "@value": "Examples include orchard fruits such as olives, apples, oranges, and apricots, as well as tree nuts such as hazelnuts, macadamias, and chestnuts, which should be recorded in the commodity attribute, if known."
         },
         {
           "@language": "en",
-          "@value": "Examples include orchard fruits such as olives, apples, oranges, and apricots, as well as tree nuts such as hazelnuts, macadamias, and chestnuts, which should be recorded in the commodity attribute, if known."
+          "@value": "Management practices may include pruning, pest and disease control, irrigation, and harvesting techniques specific to tree crops."
         }
       ]
     },
@@ -6572,11 +6573,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Does not per se include land undergoing natural succession in the context of changing plant species."
+          "@value": "Corridors and roadside areas may fit under this class."
         },
         {
           "@language": "en",
-          "@value": "Corridors and roadside areas may fit under this class."
+          "@value": "Does not per se include land undergoing natural succession in the context of changing plant species."
         },
         {
           "@language": "en",
@@ -6628,11 +6629,11 @@
       "skos:example": [
         {
           "@language": "en",
-          "@value": "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."
+          "@value": "A vacant farm, apparently undergoing natural succession."
         },
         {
           "@language": "en",
-          "@value": "A vacant farm, apparently undergoing natural succession."
+          "@value": "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."
         }
       ],
       "skos:inScheme": {
@@ -6690,11 +6691,11 @@
       },
       "skos:changeNote": [
         {
-          "@language": "en",
-          "@value": "Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0."
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/69"
         },
         {
-          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/69"
+          "@language": "en",
+          "@value": "Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0."
         }
       ],
       "skos:definition": {
@@ -7022,7 +7023,7 @@
     {
       "@id": "luc:wilderness",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."
       },
@@ -7065,11 +7066,11 @@
     {
       "@id": "lus:commodities",
       "@type": "skos:ConceptScheme",
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2026-02-19"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM commodities"
       }
@@ -7077,11 +7078,11 @@
     {
       "@id": "lus:management_practices",
       "@type": "skos:ConceptScheme",
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2026-02-19"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM management practices"
       }
@@ -7089,7 +7090,7 @@
     {
       "@id": "lus:nzlum",
       "@type": "skos:ConceptScheme",
-      "dcterms:hasVersion": [
+      "dct:hasVersion": [
         {
           "@id": "lus:nzlum0.3.0"
         },
@@ -7097,13 +7098,13 @@
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.4.1"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
-      "dcterms:relation": {
+      "dct:relation": {
         "@id": "lu_proverb:kotahi_te_aho"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "New Zealand Land Use and Management classification system"
       },
@@ -7120,13 +7121,13 @@
       "adms:status": {
         "@id": "lu_status:superseded"
       },
-      "dcterms:isReplacedBy": {
+      "dct:isReplacedBy": {
         "@id": "lus:nzlum0.4.0"
       },
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       },
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2025-06-30"
       },
@@ -7149,14 +7150,14 @@
       "adms:status": {
         "@id": "lu_status:published"
       },
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       },
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2026-02-13"
       },
-      "dcterms:replaces": {
+      "dct:replaces": {
         "@id": "lus:nzlum0.3.0"
       },
       "owl:versionInfo": "0.4.0",
@@ -7173,22 +7174,22 @@
       ]
     },
     {
-      "@id": "lus:nzlum0.4.1",
+      "@id": "lus:nzlum0.5.0",
       "@type": "skos:ConceptScheme",
       "adms:status": {
         "@id": "lu_status:draft"
       },
-      "dcterms:created": {
+      "dct:created": {
         "@type": "xsd:date",
-        "@value": "2026-10-29"
+        "@value": "2026-12-09"
       },
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       },
-      "owl:versionInfo": "0.4.1",
+      "owl:versionInfo": "0.5.0",
       "skos:changeNote": {
         "@language": "en",
-        "@value": "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. No codes, labels or definitions change."
+        "@value": "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."
       },
       "skos:hasTopConcept": [
         {
@@ -7203,13 +7204,25 @@
       ]
     },
     {
+      "@id": "lus:permissions",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-09"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
       "@id": "lus:water_features",
       "@type": "skos:ConceptScheme",
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2026-07-09"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM water features"
       }
@@ -7832,6 +7845,435 @@
       "@type": "doap:GitRepository",
       "doap:browse": {
         "@id": "ns1:nzsluc"
+      }
+    },
+    {
+      "@id": "perm:concession",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A concession under Part 3B of the Conservation Act 1987: a lease, licence, permit or easement granting a right to carry out an activity on public conservation land; the activity is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "concession",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation concessions. Covers activities such as grazing, guiding, filming, telecommunications and ski areas."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a specific term where one exists."
+      }
+    },
+    {
+      "@id": "perm:concession_grazing",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:concession"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "concession grazing",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs."
+      }
+    },
+    {
+      "@id": "perm:concessions",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:concession"
+        },
+        {
+          "@id": "perm:concession_grazing"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Concessions"
+      }
+    },
+    {
+      "@id": "perm:crown_minerals",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:minerals_permit"
+        },
+        {
+          "@id": "perm:minerals_permit_exploration"
+        },
+        {
+          "@id": "perm:minerals_permit_mining"
+        },
+        {
+          "@id": "perm:minerals_permit_prospecting"
+        },
+        {
+          "@id": "perm:petroleum_permit"
+        },
+        {
+          "@id": "perm:petroleum_permit_exploration"
+        },
+        {
+          "@id": "perm:petroleum_permit_mining"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:fishing_areas",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:fishing_customary"
+        },
+        {
+          "@id": "perm:fishing_customary_mataitai"
+        },
+        {
+          "@id": "perm:fishing_customary_taiapure"
+        },
+        {
+          "@id": "perm:fishing_no_take"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fishing areas"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_mataitai",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing_customary"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A mātaitai reserve: a traditional fishing ground managed by tangata whenua through appointed tangata tiaki/kaitiaki, in which commercial fishing is generally excluded and recreational fishing may be regulated by bylaw."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary mātaitai",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand customary fisheries management areas."
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing_customary"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary taiāpure",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand customary fisheries management areas."
+      }
+    },
+    {
+      "@id": "perm:fishing_no_take",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing no-take",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation marine reserves. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
+      "@id": "perm:hunting",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Hunting is permitted; the type of hunting area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."
+      }
+    },
+    {
+      "@id": "perm:hunting_areas",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:hunting"
+        },
+        {
+          "@id": "perm:hunting_open"
+        },
+        {
+          "@id": "perm:hunting_prohibited"
+        },
+        {
+          "@id": "perm:hunting_restricted"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Hunting areas"
+      }
+    },
+    {
+      "@id": "perm:hunting_open",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An open hunting area on public conservation land: hunting is permitted under an open area hunting permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting open",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas."
+      }
+    },
+    {
+      "@id": "perm:hunting_prohibited",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Hunting is prohibited, for example in some national park, reserve or ecological areas."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting prohibited",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."
+      }
+    },
+    {
+      "@id": "perm:hunting_restricted",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A restricted hunting area on public conservation land: hunting requires a specific permit for that area (for example a small game or ballot permit) rather than the open area hunting permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting restricted",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas. Restricted does not mean prohibited."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals (MBIE) minerals permits. A permit is a right over the land that is independent of its surface use; the surface use is still classified in its own right."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer the specific permit type where known. The mineral sought may be recorded as a commodity where the commodities list provides for it."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_exploration",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals exploration permit: identifying and evaluating mineral deposits, including by drilling and bulk sampling."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit exploration",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_mining",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals mining permit: extracting Crown-owned minerals."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit mining",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits. Land that is actually being mined is classified as a mining land use; land within the permit that is not being mined is not."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit prospecting",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A permit for petroleum (oil and gas) under the Crown Minerals Act 1991; the permit type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits. A permit is a right over the land that is independent of its surface use."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer the specific permit type where known."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:petroleum_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A petroleum exploration permit: identifying and evaluating petroleum deposits, including by seismic survey and exploration drilling."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit exploration",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_mining",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:petroleum_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A petroleum mining permit: producing petroleum from a discovered field."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit mining",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
       }
     },
     {

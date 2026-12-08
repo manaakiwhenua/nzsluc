@@ -1,0 +1,19 @@
+| Collection | Notation | Term |
+|---|---|---|
+| Concessions | concession |  |
+|  | concession grazing |  |
+| Crown minerals | minerals permit |  |
+|  | minerals permit exploration |  |
+|  | minerals permit mining |  |
+|  | minerals permit prospecting |  |
+|  | petroleum permit |  |
+|  | petroleum permit exploration |  |
+|  | petroleum permit mining |  |
+| Fishing areas | fishing customary |  |
+|  | fishing customary mātaitai |  |
+|  | fishing customary taiāpure |  |
+|  | fishing no-take |  |
+| Hunting areas | hunting |  |
+|  | hunting open |  |
+|  | hunting prohibited |  |
+|  | hunting restricted |  |

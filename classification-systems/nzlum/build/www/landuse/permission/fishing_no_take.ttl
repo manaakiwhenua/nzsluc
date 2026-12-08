@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:fishing_areas skos:member perm:fishing_no_take ;
+    skos:prefLabel "Fishing areas"@en .
+
+perm:fishing_no_take.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:fishing_no_take.jsonld,
+        perm:fishing_no_take.rdf,
+        perm:fishing_no_take.ttl .
+
+perm:fishing_no_take.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:fishing_no_take .
+
+perm:fishing_no_take.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:fishing_no_take .
+
+perm:fishing_no_take.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:fishing_no_take .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:fishing_no_take a skos:Concept ;
+    skos:definition "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing no-take" ;
+    skos:scopeNote "Source: Department of Conservation marine reserves. Use with the water attribute."@en ;
+    skos:usageNote "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."@en ;
+    foaf:isPrimaryTopicOf perm:fishing_no_take.html .
+

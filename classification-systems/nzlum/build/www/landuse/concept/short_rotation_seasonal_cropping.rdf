@@ -1,73 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.ttl">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
-        <dcterms:format>text/turtle</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.jsonld">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
-        <dcterms:format>application/ld+json</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.rdf">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
-        <dcterms:format>application/rdf+xml</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-  </foaf:Document>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_cropping">
+    <skos:notation>2.3.1</skos:notation>
+    <skos:prefLabel xml:lang="en">Arable cropping</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_mixed_livestock_cropping">
+    <skos:notation>2.3.2</skos:notation>
+    <skos:prefLabel xml:lang="en">Arable and mixed livestock cropping</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations">
+    <skos:notation>2.0.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Production agriculture and plantations</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/seasonal_flowers_bulbs_turf">
+    <skos:notation>2.3.4</skos:notation>
+    <skos:prefLabel xml:lang="en">Seasonal flowers and bulbs, and turf farming</skos:prefLabel>
+  </rdf:Description>
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_horticulture">
-    <skos:prefLabel xml:lang="en">Short-rotation horticulture</skos:prefLabel>
     <skos:notation>2.3.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Short-rotation horticulture</skos:prefLabel>
   </rdf:Description>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping">
-    <skos:definition xml:lang="en">This class includes agricultural practices characterised by the cultivation of crops with rapid turnover cycles and seasonal planting patterns, typically optimised for efficient land use and high-yield production.</skos:definition>
-    <skos:prefLabel xml:lang="en">Short-rotation and seasonal cropping</skos:prefLabel>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_cropping">
-        <skos:prefLabel xml:lang="en">Arable cropping</skos:prefLabel>
-        <skos:notation>2.3.1</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_horticulture"/>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/seasonal_flowers_bulbs_turf">
-        <skos:prefLabel xml:lang="en">Seasonal flowers and bulbs, and turf farming</skos:prefLabel>
-        <skos:notation>2.3.4</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_mixed_livestock_cropping">
-        <skos:prefLabel xml:lang="en">Arable and mixed livestock cropping</skos:prefLabel>
-        <skos:notation>2.3.2</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <lu:colour>#7F7F54</lu:colour>
-    <skos:broader>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations">
-        <skos:prefLabel xml:lang="en">Production agriculture and plantations</skos:prefLabel>
-        <skos:notation>2.0.0</skos:notation>
-      </rdf:Description>
-    </skos:broader>
-    <skos:scopeNote xml:lang="en">The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years.</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class.</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">This class encompasses agricultural activities such as the cultivation of fast-growing crops such as maize, barley, and certain vegetables, often rotated on short-term cycles to maintain soil health and maximise productivity.</skos:scopeNote>
-    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/65"/>
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
     <skos:changeNote xml:lang="en">The explicit five year periodicity was added in v0.4.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/65"/>
+    <skos:definition xml:lang="en">This class includes agricultural practices characterised by the cultivation of crops with rapid turnover cycles and seasonal planting patterns, typically optimised for efficient land use and high-yield production.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_cropping"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_mixed_livestock_cropping"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/seasonal_flowers_bulbs_turf"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_horticulture"/>
     <skos:notation>2.3.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Short-rotation and seasonal cropping</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">This class encompasses agricultural activities such as the cultivation of fast-growing crops such as maize, barley, and certain vegetables, often rotated on short-term cycles to maintain soil health and maximise productivity.</skos:scopeNote>
     <skos:usageNote xml:lang="en">If the type of crop is known, record this in the commodity field. For mixed arable and livestock operations, both commodities should be captured as the primary commodity (neither is ancillary).</skos:usageNote>
-    <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.html"/>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+    <lu:colour>#7F7F54</lu:colour>
   </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
+  </foaf:Document>
 </rdf:RDF>

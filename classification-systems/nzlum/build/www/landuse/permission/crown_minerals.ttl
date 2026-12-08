@@ -1,0 +1,52 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:crown_minerals.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:crown_minerals.jsonld,
+        perm:crown_minerals.rdf,
+        perm:crown_minerals.ttl .
+
+perm:crown_minerals.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:crown_minerals .
+
+perm:crown_minerals.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:crown_minerals .
+
+perm:crown_minerals.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:crown_minerals .
+
+perm:minerals_permit skos:notation "minerals permit" .
+
+perm:minerals_permit_exploration skos:notation "minerals permit exploration" .
+
+perm:minerals_permit_mining skos:notation "minerals permit mining" .
+
+perm:minerals_permit_prospecting skos:notation "minerals permit prospecting" .
+
+perm:petroleum_permit skos:notation "petroleum permit" .
+
+perm:petroleum_permit_exploration skos:notation "petroleum permit exploration" .
+
+perm:petroleum_permit_mining skos:notation "petroleum permit mining" .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:crown_minerals a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:minerals_permit,
+        perm:minerals_permit_exploration,
+        perm:minerals_permit_mining,
+        perm:minerals_permit_prospecting,
+        perm:petroleum_permit,
+        perm:petroleum_permit_exploration,
+        perm:petroleum_permit_mining ;
+    skos:prefLabel "Crown minerals"@en ;
+    foaf:isPrimaryTopicOf perm:crown_minerals.html .
+

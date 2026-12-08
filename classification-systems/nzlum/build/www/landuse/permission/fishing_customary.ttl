@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:fishing_areas skos:member perm:fishing_customary ;
+    skos:prefLabel "Fishing areas"@en .
+
+perm:fishing_customary.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:fishing_customary.jsonld,
+        perm:fishing_customary.rdf,
+        perm:fishing_customary.ttl .
+
+perm:fishing_customary.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:fishing_customary .
+
+perm:fishing_customary.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:fishing_customary .
+
+perm:fishing_customary.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:fishing_customary .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:fishing_customary a skos:Concept ;
+    skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary" ;
+    skos:scopeNote "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
+    skos:usageNote "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."@en ;
+    foaf:isPrimaryTopicOf perm:fishing_customary.html .
+

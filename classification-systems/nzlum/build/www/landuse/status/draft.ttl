@@ -1,28 +1,28 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu_status: <https://nzlum.landcareresearch.co.nz/landuse/status/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-lus:nzlum0.4.1 adms:status lu_status:draft .
+lus:nzlum0.5.0 adms:status lu_status:draft .
 
 lu_status:draft.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat lu_status:draft.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat lu_status:draft.jsonld,
         lu_status:draft.rdf,
         lu_status:draft.ttl .
 
 lu_status:draft.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic lu_status:draft .
 
 lu_status:draft.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic lu_status:draft .
 
 lu_status:draft.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic lu_status:draft .
 
 lu_status:draft a rdfs:Resource ;

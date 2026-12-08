@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:hunting_areas skos:member perm:hunting_open ;
+    skos:prefLabel "Hunting areas"@en .
+
+perm:hunting skos:notation "hunting" .
+
+perm:hunting_open.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:hunting_open.jsonld,
+        perm:hunting_open.rdf,
+        perm:hunting_open.ttl .
+
+perm:hunting_open.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:hunting_open .
+
+perm:hunting_open.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:hunting_open .
+
+perm:hunting_open.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:hunting_open .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:hunting_open a skos:Concept ;
+    skos:broader perm:hunting ;
+    skos:definition "An open hunting area on public conservation land: hunting is permitted under an open area hunting permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting open" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas."@en ;
+    foaf:isPrimaryTopicOf perm:hunting_open.html .
+

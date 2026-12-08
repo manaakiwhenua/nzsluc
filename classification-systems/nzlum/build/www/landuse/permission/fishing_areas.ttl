@@ -1,0 +1,43 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:fishing_areas.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:fishing_areas.jsonld,
+        perm:fishing_areas.rdf,
+        perm:fishing_areas.ttl .
+
+perm:fishing_areas.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:fishing_areas .
+
+perm:fishing_areas.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:fishing_areas .
+
+perm:fishing_areas.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:fishing_areas .
+
+perm:fishing_customary skos:notation "fishing customary" .
+
+perm:fishing_customary_mataitai skos:notation "fishing customary mātaitai" .
+
+perm:fishing_customary_taiapure skos:notation "fishing customary taiāpure" .
+
+perm:fishing_no_take skos:notation "fishing no-take" .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:fishing_areas a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:fishing_customary,
+        perm:fishing_customary_mataitai,
+        perm:fishing_customary_taiapure,
+        perm:fishing_no_take ;
+    skos:prefLabel "Fishing areas"@en ;
+    foaf:isPrimaryTopicOf perm:fishing_areas.html .
+

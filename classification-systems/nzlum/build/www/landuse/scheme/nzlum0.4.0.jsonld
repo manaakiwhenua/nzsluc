@@ -1,7 +1,7 @@
 {
   "@context": {
     "adms": "http://www.w3.org/ns/adms#",
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "doap": "http://usefulinc.com/ns/doap#",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
@@ -41,28 +41,28 @@
       "foaf:name": [
         {
           "@language": "mi",
-          "@value": "Tūkaroto Matutaera Pōtatau Te Wherowhero Tāwhiao"
+          "@value": "Kīngi Tāwhiao"
         },
         {
           "@language": "mi",
-          "@value": "Kīngi Tāwhiao"
+          "@value": "Tūkaroto Matutaera Pōtatau Te Wherowhero Tāwhiao"
         }
       ]
     },
     {
       "@id": "lu_proverb:kotahi_te_aho",
-      "@type": "dcterms:BibliographicResource",
-      "dcterms:creator": {
+      "@type": "dct:BibliographicResource",
+      "dct:creator": {
         "@id": "lu_person:kingi_tawhiao"
       },
-      "dcterms:description": [
-        {
-          "@language": "mi",
-          "@value": "Kotahi te aho ka whati, ki te kāpuia e kore e whati."
-        },
+      "dct:description": [
         {
           "@language": "en",
           "@value": "One strand of flax is easy to break, but many strands together will stand strong."
+        },
+        {
+          "@language": "mi",
+          "@value": "Kotahi te aho ka whati, ki te kāpuia e kore e whati."
         }
       ]
     },
@@ -678,11 +678,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "This is not limited to indigenous vegetation."
+          "@value": "Land planted for environmental and infrastructure protection should be captured under 2.1.4."
         },
         {
           "@language": "en",
-          "@value": "Land planted for environmental and infrastructure protection should be captured under 2.1.4."
+          "@value": "This is not limited to indigenous vegetation."
         }
       ]
     },
@@ -730,11 +730,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The specific commodity or commodities should be noted if known."
+          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
         },
         {
           "@language": "en",
-          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
+          "@value": "The specific commodity or commodities should be noted if known."
         }
       ]
     },
@@ -760,15 +760,15 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Where there is a high proportion of indigenous vegetation for grazing land, land use should be classified as grazing native vegetation."
-        },
-        {
-          "@language": "en",
           "@value": "Arable or winter forage crops are unlikely to be common rotations in this land-use category"
         },
         {
           "@language": "en",
           "@value": "Grazing livestock other than dairy, sheep or beef should usually be captured in this class (though it does not exclude sheep or beef)"
+        },
+        {
+          "@language": "en",
+          "@value": "Where there is a high proportion of indigenous vegetation for grazing land, land use should be classified as grazing native vegetation."
         }
       ],
       "skos:usageNote": {
@@ -963,11 +963,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Land under pasture at the time of mapping may be in a rotation system, so that at another time the same area may be, for example, under cropping."
+          "@value": "Dairy support is land that is used to support non-lactating dairy stock (dry cows, heifers and calves). It will include any feed required, and will often include winter crops and potentially summer crops (location/irrigation dependent), along with cereal crops, such as maize, barley, and wheat. It can also include feed that is cut and carried to the milking platform. Dairy support land that is not actively used for grazing should be classified as an arable use."
         },
         {
           "@language": "en",
-          "@value": "Dairy support is land that is used to support non-lactating dairy stock (dry cows, heifers and calves). It will include any feed required, and will often include winter crops and potentially summer crops (location/irrigation dependent), along with cereal crops, such as maize, barley, and wheat. It can also include feed that is cut and carried to the milking platform. Dairy support land that is not actively used for grazing should be classified as an arable use."
+          "@value": "Land under pasture at the time of mapping may be in a rotation system, so that at another time the same area may be, for example, under cropping."
         }
       ],
       "skos:usageNote": {
@@ -1039,7 +1039,7 @@
     {
       "@id": "luc:habitat_or_species_management",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."
       },
@@ -1216,11 +1216,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The specific commodity or commodities should be noted if known."
+          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
         },
         {
           "@language": "en",
-          "@value": "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."
+          "@value": "The specific commodity or commodities should be noted if known."
         }
       ]
     },
@@ -1306,11 +1306,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "The management field can be used to record practices such as free range or organic."
+          "@value": "Record animal types as commodities, if known."
         },
         {
           "@language": "en",
-          "@value": "Record animal types as commodities, if known."
+          "@value": "The management field can be used to record practices such as free range or organic."
         }
       ]
     },
@@ -1430,11 +1430,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Landfill gas recovery systems are classified as part of a landfill land use."
+          "@value": "Includes all class 1 to 5 landfills"
         },
         {
           "@language": "en",
-          "@value": "Includes all class 1 to 5 landfills"
+          "@value": "Landfill gas recovery systems are classified as part of a landfill land use."
         }
       ]
     },
@@ -1681,7 +1681,7 @@
     {
       "@id": "luc:national_park",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."
       },
@@ -1705,7 +1705,7 @@
     {
       "@id": "luc:natural_feature_protection",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."
       },
@@ -1958,11 +1958,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "The specific identification of this land is intended to enable more ready identification of urban green space. However, this category may also be used to identify developed recreational areas that fall outside urban boundaries, such as mountain-bike parks."
+          "@value": "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."
         },
         {
           "@language": "en",
-          "@value": "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."
+          "@value": "The specific identification of this land is intended to enable more ready identification of urban green space. However, this category may also be used to identify developed recreational areas that fall outside urban boundaries, such as mountain-bike parks."
         }
       ]
     },
@@ -1999,11 +1999,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "Management practices such as irrigation or netting can be recorded as management practices."
+          "@value": "Crop type can be recorded as the commodity and used to identify key crops (e.g. kiwifruit, avocados, and grapes)."
         },
         {
           "@language": "en",
-          "@value": "Crop type can be recorded as the commodity and used to identify key crops (e.g. kiwifruit, avocados, and grapes)."
+          "@value": "Management practices such as irrigation or netting can be recorded as management practices."
         }
       ]
     },
@@ -2246,7 +2246,7 @@
     {
       "@id": "luc:protected_landscape",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."
       },
@@ -2618,11 +2618,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years."
+          "@value": "Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class."
         },
         {
           "@language": "en",
-          "@value": "Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class."
+          "@value": "The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years."
         },
         {
           "@language": "en",
@@ -2660,11 +2660,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."
+          "@value": "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."
         },
         {
           "@language": "en",
-          "@value": "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."
+          "@value": "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."
         }
       ],
       "skos:usageNote": [
@@ -2742,7 +2742,7 @@
     {
       "@id": "luc:strict_nature_res",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."
       },
@@ -2911,11 +2911,11 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "Management practices may include pruning, pest and disease control, irrigation, and harvesting techniques specific to tree crops."
+          "@value": "Examples include orchard fruits such as olives, apples, oranges, and apricots, as well as tree nuts such as hazelnuts, macadamias, and chestnuts, which should be recorded in the commodity attribute, if known."
         },
         {
           "@language": "en",
-          "@value": "Examples include orchard fruits such as olives, apples, oranges, and apricots, as well as tree nuts such as hazelnuts, macadamias, and chestnuts, which should be recorded in the commodity attribute, if known."
+          "@value": "Management practices may include pruning, pest and disease control, irrigation, and harvesting techniques specific to tree crops."
         }
       ]
     },
@@ -2952,11 +2952,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Does not per se include land undergoing natural succession in the context of changing plant species."
+          "@value": "Corridors and roadside areas may fit under this class."
         },
         {
           "@language": "en",
-          "@value": "Corridors and roadside areas may fit under this class."
+          "@value": "Does not per se include land undergoing natural succession in the context of changing plant species."
         },
         {
           "@language": "en",
@@ -2980,11 +2980,11 @@
       "skos:example": [
         {
           "@language": "en",
-          "@value": "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."
+          "@value": "A vacant farm, apparently undergoing natural succession."
         },
         {
           "@language": "en",
-          "@value": "A vacant farm, apparently undergoing natural succession."
+          "@value": "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."
         }
       ],
       "skos:inScheme": {
@@ -3005,11 +3005,11 @@
       },
       "skos:changeNote": [
         {
-          "@language": "en",
-          "@value": "Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0."
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/69"
         },
         {
-          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/69"
+          "@language": "en",
+          "@value": "Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0."
         }
       ],
       "skos:definition": {
@@ -3337,7 +3337,7 @@
     {
       "@id": "luc:wilderness",
       "@type": "skos:Concept",
-      "dcterms:source": {
+      "dct:source": {
         "@language": "en",
         "@value": "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."
       },
@@ -3380,7 +3380,7 @@
     {
       "@id": "lus:nzlum",
       "@type": "skos:ConceptScheme",
-      "dcterms:hasVersion": [
+      "dct:hasVersion": [
         {
           "@id": "lus:nzlum0.3.0"
         },
@@ -3388,13 +3388,13 @@
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.4.1"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
-      "dcterms:relation": {
+      "dct:relation": {
         "@id": "lu_proverb:kotahi_te_aho"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "New Zealand Land Use and Management classification system"
       },
@@ -3411,13 +3411,13 @@
       "adms:status": {
         "@id": "lu_status:superseded"
       },
-      "dcterms:isReplacedBy": {
+      "dct:isReplacedBy": {
         "@id": "lus:nzlum0.4.0"
       },
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       },
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2025-06-30"
       },
@@ -3440,14 +3440,14 @@
       "adms:status": {
         "@id": "lu_status:published"
       },
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       },
-      "dcterms:issued": {
+      "dct:issued": {
         "@type": "xsd:date",
         "@value": "2026-02-13"
       },
-      "dcterms:replaces": {
+      "dct:replaces": {
         "@id": "lus:nzlum0.3.0"
       },
       "foaf:isPrimaryTopicOf": {
@@ -3469,8 +3469,8 @@
     {
       "@id": "lus:nzlum0.4.0.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "lus:nzlum0.4.0.jsonld"
         },
@@ -3485,7 +3485,7 @@
     {
       "@id": "lus:nzlum0.4.0.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum0.4.0"
       }
@@ -3493,7 +3493,7 @@
     {
       "@id": "lus:nzlum0.4.0.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum0.4.0"
       }
@@ -3501,28 +3501,28 @@
     {
       "@id": "lus:nzlum0.4.0.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum0.4.0"
       }
     },
     {
-      "@id": "lus:nzlum0.4.1",
+      "@id": "lus:nzlum0.5.0",
       "@type": "skos:ConceptScheme",
       "adms:status": {
         "@id": "lu_status:draft"
       },
-      "dcterms:created": {
+      "dct:created": {
         "@type": "xsd:date",
-        "@value": "2026-10-29"
+        "@value": "2026-12-09"
       },
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       },
-      "owl:versionInfo": "0.4.1",
+      "owl:versionInfo": "0.5.0",
       "skos:changeNote": {
         "@language": "en",
-        "@value": "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. No codes, labels or definitions change."
+        "@value": "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."
       },
       "skos:hasTopConcept": [
         {

@@ -1,65 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment">
-    <skos:prefLabel xml:lang="en">Built environment</skos:prefLabel>
     <skos:notation>3.0.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Built environment</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/rural_residential">
-    <skos:prefLabel xml:lang="en">Rural residential</skos:prefLabel>
-    <skos:notation>3.1.4</skos:notation>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential">
-    <skos:prefLabel xml:lang="en">Medium-density residential</skos:prefLabel>
-    <skos:notation>3.1.2</skos:notation>
-  </rdf:Description>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.jsonld">
-    <foaf:primaryTopic>
-      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/rural_residential"/>
-        <skos:scopeNote xml:lang="en">The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’</skos:scopeNote>
-        <lu:colour>#815E5B</lu:colour>
-        <skos:definition xml:lang="en">Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities.</skos:definition>
-        <skos:notation>3.1.0</skos:notation>
-        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-        <skos:prefLabel xml:lang="en">Residential</skos:prefLabel>
-        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-        <skos:usageNote xml:lang="en">Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification.</skos:usageNote>
-        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.html"/>
-      </skos:Concept>
-    </foaf:primaryTopic>
-    <dcterms:format>application/ld+json</dcterms:format>
-  </foaf:Document>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.ttl">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
-        <dcterms:format>text/turtle</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.jsonld"/>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.rdf">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
-        <dcterms:format>application/rdf+xml</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-  </foaf:Document>
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential">
-    <skos:prefLabel xml:lang="en">High-density residential</skos:prefLabel>
     <skos:notation>3.1.1</skos:notation>
+    <skos:prefLabel xml:lang="en">High-density residential</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential">
-    <skos:prefLabel xml:lang="en">Low-density residential</skos:prefLabel>
     <skos:notation>3.1.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Low-density residential</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential">
+    <skos:notation>3.1.2</skos:notation>
+    <skos:prefLabel xml:lang="en">Medium-density residential</skos:prefLabel>
+  </rdf:Description>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+    <skos:definition xml:lang="en">Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential"/>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/rural_residential">
+        <skos:notation>3.1.4</skos:notation>
+        <skos:prefLabel xml:lang="en">Rural residential</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:notation>3.1.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Residential</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’</skos:scopeNote>
+    <skos:usageNote xml:lang="en">Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification.</skos:usageNote>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+    <lu:colour>#815E5B</lu:colour>
+  </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
+  </foaf:Document>
 </rdf:RDF>

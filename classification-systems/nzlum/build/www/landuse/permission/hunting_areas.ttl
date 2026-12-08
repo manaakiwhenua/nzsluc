@@ -1,0 +1,43 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:hunting skos:notation "hunting" .
+
+perm:hunting_areas.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:hunting_areas.jsonld,
+        perm:hunting_areas.rdf,
+        perm:hunting_areas.ttl .
+
+perm:hunting_areas.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:hunting_areas .
+
+perm:hunting_areas.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:hunting_areas .
+
+perm:hunting_areas.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:hunting_areas .
+
+perm:hunting_open skos:notation "hunting open" .
+
+perm:hunting_prohibited skos:notation "hunting prohibited" .
+
+perm:hunting_restricted skos:notation "hunting restricted" .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:hunting_areas a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:hunting,
+        perm:hunting_open,
+        perm:hunting_prohibited,
+        perm:hunting_restricted ;
+    skos:prefLabel "Hunting areas"@en ;
+    foaf:isPrimaryTopicOf perm:hunting_areas.html .
+

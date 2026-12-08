@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:fishing_areas skos:member perm:fishing_customary_taiapure ;
+    skos:prefLabel "Fishing areas"@en .
+
+perm:fishing_customary skos:notation "fishing customary" .
+
+perm:fishing_customary_taiapure.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:fishing_customary_taiapure.jsonld,
+        perm:fishing_customary_taiapure.rdf,
+        perm:fishing_customary_taiapure.ttl .
+
+perm:fishing_customary_taiapure.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:fishing_customary_taiapure .
+
+perm:fishing_customary_taiapure.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:fishing_customary_taiapure .
+
+perm:fishing_customary_taiapure.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:fishing_customary_taiapure .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:fishing_customary_taiapure a skos:Concept ;
+    skos:broader perm:fishing_customary ;
+    skos:definition "A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary taiāpure" ;
+    skos:scopeNote "Source: Fisheries New Zealand customary fisheries management areas."@en ;
+    foaf:isPrimaryTopicOf perm:fishing_customary_taiapure.html .
+

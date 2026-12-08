@@ -19,7 +19,7 @@
 > make www               # dereferenceable Linked Data documents, all versions at once
 > make all              # everything above except www, for VERSION
 > make all-versions      # everything above, for every version in VERSIONS, then www
-> make VERSION=0.4.1 all # build a different version (0.4.1 is the current draft)
+> make VERSION=0.5.0 all # build a different version (0.5.0 is the current draft)
 > ```
 >
 > `make validate` runs the SPARQL sanity checks in `validation/*.rq` (e.g. concepts missing a `skos:notation` or `skos:prefLabel`, `skos:broader`/`skos:narrower` inconsistencies, and tertiary-level classes that share the same `lu:colour`) against the built vocabulary.
@@ -62,6 +62,7 @@ Potential attributes could include the following.
 
 - **Commodities**  (as in ALUM): captures information about crops and livestock that allows for further distinction within a land-use class and may be useful in the context of biosecurity, economic modelling, nutrient modelling, greenhouse gas estimation, site-selection, etc.
 - **Management practices** (as in ALUM): captures additional information not otherwise captured in the class hierarchy, such as irrigation, crop pasture rotations, free range stock, or wintering off of dairy stock. ALUM maintains a list of 44 management practices with agreed names (a controlled vocabulary, or enumeration – a set of named constants). This set of names was compiled from existing sources, such as the Australian Bureau of Statistics, Meat and Livestock Australia, Horticulture Innovation Australia, Grains Research and Development Corporation, and state and territory lists. NZLUM adoptis this list but allows some extensions. Management practices are expected to apply only to particular land-use codes, so they must be used in conjunction with stated codes.
+- **Permissions**: captures activities that are allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or similar legal instrument, independently of its land use: for example a hunting area, a marine reserve, a Crown minerals permit or a conservation concession. A management practice records what is done; a permission records what is allowed. See [Permissions](#permissions).
 - **Tenure**: relates to the potential for changes to land use and land-use management practices (because tenure may constrain possible land-use changes). Information relating to land tenure could be captured in two attributes: `land_estate` and `land_status`. How land is owned, and by whom, is an important consideration for how land may be used or managed. Recognising that tenure is an extension of the considerations of ALUM (on which this classification system is based), it is important to note that Boffa Miskell Limited (2023) identified the need for land tenure status as a requirement for a land information system to address the needs of councils to monitor and implement freshwater regulations, and to map urban growth.
 - **Zoning**: such as that described in the 2019 New Zealand Planning Standards (e.g. rural zone, Māori purpose zone) will help to identify future land-use changes and can be matched with additional information such as land-cover information to confirm current use. Once again, the need for zoning information as a dimension of land information was identified in Boffa Miskell 2023; it is especially relevant for councils considering patterns of urban expansion and intensification.
 - **Land cover**: this is particularly relevant in the context of identifying crop rotations within various primary production classes. These would probably be framed as land cover at the time of mapping. There would need to be further decisions regarding the appropriate land-cover terminology, so this idea has not progressed beyond an initial proposal.
@@ -111,7 +112,7 @@ Known limitations of this static publication:
 
 - **Concept URIs are not versioned.** `luc:conservation` names the idea; the scheme versions (`lus:nzlum0.3.0`, `lus:nzlum0.4.0`, …) name snapshots of how the concepts were arranged, coded and worded. This follows usual SKOS practice.
 - The description served at a concept URI is taken from the **latest version that contains it**. The concept is stated to be `skos:inScheme` every version that includes it, and its landing page tabulates its code, label and site page in each version, flagging where they differ.
-- A version whose scheme has `adms:status lu_status:draft` (currently `lus:nzlum0.4.1`) is published alongside the released versions, with its own scheme document, code lookup and version row on every concept page, but it is never the *served* description of a concept: that always comes from the latest **released** version. A concept that exists only in a draft is served from the draft with a `skos:editorialNote` saying so.
+- A version whose scheme has `adms:status lu_status:draft` (currently `lus:nzlum0.5.0`) is published alongside the released versions, with its own scheme document, code lookup and version row on every concept page, but it is never the *served* description of a concept: that always comes from the latest **released** version. A concept that exists only in a draft is served from the draft with a `skos:editorialNote` saying so.
 - A concept that is **dropped** in a later version is served from the last version that contained it, with `owl:deprecated true` and a `skos:historyNote` added by the exporter. When the meaning of a concept genuinely changes, mint a new concept and link the old one with `dct:isReplacedBy` rather than redefining the existing URI.
 - **Codes (`skos:notation`) are not stable identifiers.** Between 0.3.0 and 0.4.0 eleven codes were reassigned to different concepts. A code is only meaningful together with its version, which is why data records carry `lu_version` and why the versioned code lookup exists.
 
@@ -132,6 +133,7 @@ This section specifies the proposed data structure for the attribution of land-u
 | commod_ancillary | (sorted set of) string | `pulpwood` | Commodity type(s) relating to the ancillary land use code(s) |
 | manage | (sorted set of) string | `irrigation spray,organic` | Management practices; multiple practices are to be specified with comma separation with optional whitespace characters |
 | manage_ancillary | string | `free standing` | Management practices relating to the ancillary use code(s)
+| permission | (sorted set of) string | `hunting open,minerals permit exploration` | Permissions (activities allowed, restricted or prohibited by a legal instrument), from the [permissions](#permissions) term list; multiple permissions are to be specified with comma separation with optional whitespace characters. Absent means unknown, not that there are none |
 | land_estate | string | `freehold` | Estate type |
 | land_status | string | [TBD] | Land status type (public–private continuum; terminology to be determined) |
 | water | string | `lake` | Water type (`null` for non-water) |
@@ -157,9 +159,26 @@ Accepted commodities are similar to those accepted for [use in ALUM v8, Table 2]
 
 Accepted management practices are those accepted for [use in ALUM v8, Table 3](https://www.agriculture.gov.au/abares/aclump/land-use/alum-classification) The term list is available as:
 
-- [Markdown table](build/management-practices.md)
-- [Excel spreadsheet](build/management-practices.xlsx)
+- [Markdown table](build/management_practices.md)
+- [Excel spreadsheet](build/management_practices.xlsx)
 - [RDF (Turtle)](rdf/term-lists/management-practices.ttl)
+
+## Permissions
+
+A permission is an activity that is allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or other legal instrument. It is independent of the land use: a sheep farm may lie within a minerals exploration permit, and a national park may be an open hunting area. The distinction from the `manage` attribute is that a management practice records what the land manager *does*, whereas a permission records what *may* (or may not) be done, often by someone other than the land manager, whether or not it actually occurs.
+
+Terms run from general to specific, as commodities do, so every prefix is itself a valid term (`minerals permit` where the permit type is unknown; `minerals permit exploration` where it is known). Each term names the authoritative dataset it should be taken from. The initial list covers:
+
+- Hunting areas on public conservation land (Department of Conservation): `hunting open`, `hunting restricted`, `hunting prohibited`
+- Marine reserves and customary fisheries management areas (Department of Conservation; Fisheries New Zealand): `fishing no-take`, `fishing customary mātaitai`, `fishing customary taiāpure`. Only mapped no-take and customary areas are recorded; where fishing is generally allowed subject to a licence or season, nothing is recorded.
+- Crown minerals and petroleum permits under the Crown Minerals Act 1991 (New Zealand Petroleum and Minerals): `minerals permit prospecting`, `minerals permit exploration`, `minerals permit mining`, `petroleum permit exploration`, `petroleum permit mining`
+- Concessions on public conservation land under the Conservation Act 1987 (Department of Conservation): `concession`, `concession grazing`
+
+The term list is available as:
+
+- [Markdown table](build/permissions.md)
+- [Excel spreadsheet](build/permissions.xlsx)
+- [RDF (Turtle)](rdf/term-lists/permissions.ttl)
 
 ## Tenure
 
@@ -267,7 +286,7 @@ Coordinate system: any [current official projection](https://www.linz.govt.nz/gu
 
 ## Colour scheme
 
-The authoritative colour of every class is its `lu:colour` value in the RDF (a hex RGB triplet), and the QGIS, SLD and CartoCSS styles in `build/{version}/` are generated from it, so a map styled with those files matches the classification by construction. In 0.4.0 only 39 of the 119 classes carry a colour and the rest inherit their parent's. The draft 0.4.1 assigns a colour to every class on three rules:
+The authoritative colour of every class is its `lu:colour` value in the RDF (a hex RGB triplet), and the QGIS, SLD and CartoCSS styles in `build/{version}/` are generated from it, so a map styled with those files matches the classification by construction. In 0.4.0 only 39 of the 119 classes carry a colour and the rest inherit their parent's. The draft 0.5.0 assigns a colour to every class on three rules:
 
 - each secondary class owns one hue, and its own colour is a member or mid-tone of that hue's ladder;
 - the tertiaries within a secondary form a lightness ladder, at least about 7 L\* apart, so that they remain separable under red–green colour-vision deficiency, where hue differences collapse but lightness survives;
@@ -275,7 +294,7 @@ The authoritative colour of every class is its `lu:colour` value in the RDF (a h
 
 Primary and secondary colours, by version:
 
-| Code | Class | 0.4.0 (released) | 0.4.1 (draft) |
+| Code | Class | 0.4.0 (released) | 0.5.0 (draft) |
 |:--:|---|:--|:--|
 | 1.0.0 | **Conservation and Minimal Use** | — `—` | ![7B6DB5](https://place-hold.it/50x50/7B6DB5/7B6DB5.png&text=7B6DB5) `#7B6DB5` |
 | 1.1.0 | **Nature conservation** | — `—` | ![6A51A3](https://place-hold.it/50x50/6A51A3/6A51A3.png&text=6A51A3) `#6A51A3` |
@@ -303,7 +322,7 @@ Primary and secondary colours, by version:
 | 3.8.0 | **Waste treatment and disposal** | ![E77148](https://place-hold.it/50x50/E77148/E77148.png&text=E77148) `#E77148` | ![E77148](https://place-hold.it/50x50/E77148/E77148.png&text=E77148) `#E77148` |
 | 3.9.0 | **Vacant and transitioning land** | ![D69B97](https://place-hold.it/50x50/D69B97/D69B97.png&text=D69B97) `#D69B97` | ![D69B97](https://place-hold.it/50x50/D69B97/D69B97.png&text=D69B97) `#D69B97` |
 
-The full set, including tertiary classes, is in [`nzlum_v0.4.1_summary.svg`](build/0.4.1/nzlum_v0.4.1_summary.svg) and on each concept's Linked Data page.
+The full set, including tertiary classes, is in [`nzlum_v0.5.0_summary.svg`](build/0.5.0/nzlum_v0.5.0_summary.svg) and on each concept's Linked Data page.
 
 
 ## References

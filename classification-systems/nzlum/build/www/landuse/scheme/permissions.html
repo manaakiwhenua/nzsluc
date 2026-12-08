@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>NZLUM permissions · NZLUM</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/landuse/nzlum-ld.css">
+<link rel="canonical" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions">
+<link rel="alternate" type="text/turtle" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.ttl" title="Turtle">
+<link rel="alternate" type="application/ld+json" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.jsonld" title="JSON-LD">
+<link rel="alternate" type="application/rdf+xml" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.rdf" title="RDF/XML">
+<script type="application/ld+json">{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-09"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      },
+      "foaf:isPrimaryTopicOf": {
+        "@id": "lus:permissions.html"
+      }
+    },
+    {
+      "@id": "lus:permissions.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "lus:permissions.jsonld"
+        },
+        {
+          "@id": "lus:permissions.rdf"
+        },
+        {
+          "@id": "lus:permissions.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "lus:permissions.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "lus:permissions"
+      }
+    },
+    {
+      "@id": "lus:permissions.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "lus:permissions"
+      }
+    },
+    {
+      "@id": "lus:permissions.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "lus:permissions"
+      }
+    },
+    {
+      "@id": "perm:concession",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A concession under Part 3B of the Conservation Act 1987: a lease, licence, permit or easement granting a right to carry out an activity on public conservation land; the activity is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "concession",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation concessions. Covers activities such as grazing, guiding, filming, telecommunications and ski areas."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a specific term where one exists."
+      }
+    },
+    {
+      "@id": "perm:concession_grazing",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:concession"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "concession grazing",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs."
+      }
+    },
+    {
+      "@id": "perm:concessions",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:concession"
+        },
+        {
+          "@id": "perm:concession_grazing"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Concessions"
+      }
+    },
+    {
+      "@id": "perm:crown_minerals",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:minerals_permit"
+        },
+        {
+          "@id": "perm:minerals_permit_exploration"
+        },
+        {
+          "@id": "perm:minerals_permit_mining"
+        },
+        {
+          "@id": "perm:minerals_permit_prospecting"
+        },
+        {
+          "@id": "perm:petroleum_permit"
+        },
+        {
+          "@id": "perm:petroleum_permit_exploration"
+        },
+        {
+          "@id": "perm:petroleum_permit_mining"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:fishing_areas",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:fishing_customary"
+        },
+        {
+          "@id": "perm:fishing_customary_mataitai"
+        },
+        {
+          "@id": "perm:fishing_customary_taiapure"
+        },
+        {
+          "@id": "perm:fishing_no_take"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fishing areas"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_mataitai",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing_customary"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A mātaitai reserve: a traditional fishing ground managed by tangata whenua through appointed tangata tiaki/kaitiaki, in which commercial fishing is generally excluded and recreational fishing may be regulated by bylaw."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary mātaitai",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand customary fisheries management areas."
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing_customary"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary taiāpure",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand customary fisheries management areas."
+      }
+    },
+    {
+      "@id": "perm:fishing_no_take",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing no-take",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation marine reserves. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
+      "@id": "perm:hunting",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Hunting is permitted; the type of hunting area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."
+      }
+    },
+    {
+      "@id": "perm:hunting_areas",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:hunting"
+        },
+        {
+          "@id": "perm:hunting_open"
+        },
+        {
+          "@id": "perm:hunting_prohibited"
+        },
+        {
+          "@id": "perm:hunting_restricted"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Hunting areas"
+      }
+    },
+    {
+      "@id": "perm:hunting_open",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An open hunting area on public conservation land: hunting is permitted under an open area hunting permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting open",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas."
+      }
+    },
+    {
+      "@id": "perm:hunting_prohibited",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Hunting is prohibited, for example in some national park, reserve or ecological areas."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting prohibited",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."
+      }
+    },
+    {
+      "@id": "perm:hunting_restricted",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A restricted hunting area on public conservation land: hunting requires a specific permit for that area (for example a small game or ballot permit) rather than the open area hunting permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting restricted",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas. Restricted does not mean prohibited."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals (MBIE) minerals permits. A permit is a right over the land that is independent of its surface use; the surface use is still classified in its own right."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer the specific permit type where known. The mineral sought may be recorded as a commodity where the commodities list provides for it."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_exploration",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals exploration permit: identifying and evaluating mineral deposits, including by drilling and bulk sampling."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit exploration",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_mining",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals mining permit: extracting Crown-owned minerals."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit mining",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits. Land that is actually being mined is classified as a mining land use; land within the permit that is not being mined is not."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit prospecting",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A permit for petroleum (oil and gas) under the Crown Minerals Act 1991; the permit type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits. A permit is a right over the land that is independent of its surface use."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer the specific permit type where known."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:petroleum_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A petroleum exploration permit: identifying and evaluating petroleum deposits, including by seismic survey and exploration drilling."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit exploration",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_mining",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:petroleum_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A petroleum mining permit: producing petroleum from a discovered field."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit mining",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM permissions</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions</p></div><h2>Collections</h2><ul class="plain"><li><a href="/landuse/permission/concessions">Concessions</a> (2)</li><li><a href="/landuse/permission/crown_minerals">Crown minerals</a> (7)</li><li><a href="/landuse/permission/fishing_areas">Fishing areas</a> (4)</li><li><a href="/landuse/permission/hunting_areas">Hunting areas</a> (4)</li></ul><h2>Concepts (17)</h2><ul class="plain cols"><li><a href="/landuse/permission/concession">concession</a><ul class="plain"><li><a href="/landuse/permission/concession_grazing">concession grazing</a></li></ul></li><li><a href="/landuse/permission/fishing_customary">fishing customary</a><ul class="plain"><li><a href="/landuse/permission/fishing_customary_mataitai">fishing customary mātaitai</a></li><li><a href="/landuse/permission/fishing_customary_taiapure">fishing customary taiāpure</a></li></ul></li><li><a href="/landuse/permission/fishing_no_take">fishing no-take</a></li><li><a href="/landuse/permission/hunting">hunting</a><ul class="plain"><li><a href="/landuse/permission/hunting_open">hunting open</a></li><li><a href="/landuse/permission/hunting_restricted">hunting restricted</a></li></ul></li><li><a href="/landuse/permission/hunting_prohibited">hunting prohibited</a></li><li><a href="/landuse/permission/minerals_permit">minerals permit</a><ul class="plain"><li><a href="/landuse/permission/minerals_permit_exploration">minerals permit exploration</a></li><li><a href="/landuse/permission/minerals_permit_mining">minerals permit mining</a></li><li><a href="/landuse/permission/minerals_permit_prospecting">minerals permit prospecting</a></li></ul></li><li><a href="/landuse/permission/petroleum_permit">petroleum permit</a><ul class="plain"><li><a href="/landuse/permission/petroleum_permit_exploration">petroleum permit exploration</a></li><li><a href="/landuse/permission/petroleum_permit_mining">petroleum permit mining</a></li></ul></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:created</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/permissions.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/permissions.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/permissions.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+</body>
+</html>

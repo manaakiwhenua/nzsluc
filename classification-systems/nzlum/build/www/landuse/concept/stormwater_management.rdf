@@ -1,41 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management">
-    <skos:definition xml:lang="en">Infrastructure aimed at controlling and mitigating stormwater runoff to prevent flooding, erosion, and pollution.</skos:definition>
-    <skos:notation>3.8.5</skos:notation>
-    <skos:prefLabel xml:lang="en">Stormwater management</skos:prefLabel>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <skos:example xml:lang="en">Detention basins, drainage systems, retention ponds, rain gardens, wetlands.</skos:example>
     <skos:broader>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal">
-        <skos:prefLabel xml:lang="en">Waste treatment and disposal</skos:prefLabel>
         <skos:notation>3.8.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Waste treatment and disposal</skos:prefLabel>
       </rdf:Description>
     </skos:broader>
+    <skos:definition xml:lang="en">Infrastructure aimed at controlling and mitigating stormwater runoff to prevent flooding, erosion, and pollution.</skos:definition>
+    <skos:example xml:lang="en">Detention basins, drainage systems, retention ponds, rain gardens, wetlands.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:notation>3.8.5</skos:notation>
+    <skos:prefLabel xml:lang="en">Stormwater management</skos:prefLabel>
     <foaf:isPrimaryTopicOf>
       <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.html">
-        <dcterms:format>text/html</dcterms:format>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.ttl"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.jsonld"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.rdf"/>
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.ttl"/>
       </foaf:Document>
     </foaf:isPrimaryTopicOf>
   </skos:Concept>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.jsonld">
+    <dct:format>application/ld+json</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management"/>
-    <dcterms:format>application/ld+json</dcterms:format>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.rdf">
+    <dct:format>application/rdf+xml</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management"/>
-    <dcterms:format>application/rdf+xml</dcterms:format>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management.ttl">
+    <dct:format>text/turtle</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management"/>
-    <dcterms:format>text/turtle</dcterms:format>
   </foaf:Document>
 </rdf:RDF>

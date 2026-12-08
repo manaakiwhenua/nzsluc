@@ -1,0 +1,87 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:hunting_areas",
+      "skos:member": {
+        "@id": "perm:hunting_prohibited"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Hunting areas"
+      }
+    },
+    {
+      "@id": "perm:hunting_prohibited",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:hunting_prohibited.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Hunting is prohibited, for example in some national park, reserve or ecological areas."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting prohibited",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."
+      }
+    },
+    {
+      "@id": "perm:hunting_prohibited.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:hunting_prohibited.jsonld"
+        },
+        {
+          "@id": "perm:hunting_prohibited.rdf"
+        },
+        {
+          "@id": "perm:hunting_prohibited.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:hunting_prohibited.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting_prohibited"
+      }
+    },
+    {
+      "@id": "perm:hunting_prohibited.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting_prohibited"
+      }
+    },
+    {
+      "@id": "perm:hunting_prohibited.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting_prohibited"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:crown_minerals",
+      "skos:member": {
+        "@id": "perm:minerals_permit_prospecting"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:minerals_permit",
+      "skos:notation": "minerals permit"
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:minerals_permit_prospecting.html"
+      },
+      "skos:broader": {
+        "@id": "perm:minerals_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "minerals permit prospecting",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals minerals permits."
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:minerals_permit_prospecting.jsonld"
+        },
+        {
+          "@id": "perm:minerals_permit_prospecting.rdf"
+        },
+        {
+          "@id": "perm:minerals_permit_prospecting.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:minerals_permit_prospecting"
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:minerals_permit_prospecting"
+      }
+    },
+    {
+      "@id": "perm:minerals_permit_prospecting.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:minerals_permit_prospecting"
+      }
+    }
+  ]
+}

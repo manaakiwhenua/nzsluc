@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -9,25 +9,25 @@ luc:nature_cons skos:notation "1.1.0" ;
     skos:prefLabel "Nature conservation"@en .
 
 luc:strict_nature_res.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:strict_nature_res.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:strict_nature_res.jsonld,
         luc:strict_nature_res.rdf,
         luc:strict_nature_res.ttl .
 
 luc:strict_nature_res.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:strict_nature_res .
 
 luc:strict_nature_res.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:strict_nature_res .
 
 luc:strict_nature_res.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:strict_nature_res .
 
 luc:strict_nature_res a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for science. An area of land possessing outstanding or representative ecosystems, geological or physiological features or species, which is available primarily for scientific research and/or environmental monitoring."@en ;
     skos:inScheme lus:nzlum0.4.0 ;

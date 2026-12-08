@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:concessions skos:member perm:concession_grazing ;
+    skos:prefLabel "Concessions"@en .
+
+perm:concession skos:notation "concession" .
+
+perm:concession_grazing.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:concession_grazing.jsonld,
+        perm:concession_grazing.rdf,
+        perm:concession_grazing.ttl .
+
+perm:concession_grazing.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:concession_grazing .
+
+perm:concession_grazing.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:concession_grazing .
+
+perm:concession_grazing.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:concession_grazing .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:concession_grazing a skos:Concept ;
+    skos:broader perm:concession ;
+    skos:definition "A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "concession grazing" ;
+    skos:scopeNote "Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs."@en ;
+    foaf:isPrimaryTopicOf perm:concession_grazing.html .
+

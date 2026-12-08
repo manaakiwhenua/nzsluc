@@ -1,5 +1,5 @@
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -8,24 +8,24 @@ com:mines skos:member com:aluminium ;
     skos:prefLabel "Mines"@en .
 
 com:aluminium.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat com:aluminium.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat com:aluminium.jsonld,
         com:aluminium.rdf,
         com:aluminium.ttl .
 
 com:aluminium.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic com:aluminium .
 
 com:aluminium.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic com:aluminium .
 
 com:aluminium.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic com:aluminium .
 
-lus:commodities dcterms:title "NZLUM commodities"@en .
+lus:commodities dct:title "NZLUM commodities"@en .
 
 com:aluminium a skos:Concept ;
     skos:inScheme lus:commodities ;

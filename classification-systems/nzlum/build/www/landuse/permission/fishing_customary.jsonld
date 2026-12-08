@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:fishing_areas",
+      "skos:member": {
+        "@id": "perm:fishing_customary"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fishing areas"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:fishing_customary.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."
+      }
+    },
+    {
+      "@id": "perm:fishing_customary.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:fishing_customary.jsonld"
+        },
+        {
+          "@id": "perm:fishing_customary.rdf"
+        },
+        {
+          "@id": "perm:fishing_customary.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:fishing_customary.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:fishing_customary"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:fishing_customary"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:fishing_customary"
+      }
+    }
+  ]
+}

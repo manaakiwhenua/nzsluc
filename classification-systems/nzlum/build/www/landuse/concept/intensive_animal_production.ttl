@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -15,21 +15,21 @@ luc:intensive_animal_containment skos:notation "2.6.1" ;
     skos:prefLabel "Intensive animal containment"@en .
 
 luc:intensive_animal_production.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:intensive_animal_production.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:intensive_animal_production.jsonld,
         luc:intensive_animal_production.rdf,
         luc:intensive_animal_production.ttl .
 
 luc:intensive_animal_production.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:intensive_animal_production .
 
 luc:intensive_animal_production.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:intensive_animal_production .
 
 luc:intensive_animal_production.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:intensive_animal_production .
 
 luc:piggeries skos:notation "2.6.3" ;

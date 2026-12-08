@@ -1,0 +1,88 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:concession",
+      "skos:notation": "concession"
+    },
+    {
+      "@id": "perm:concession_grazing",
+      "skos:notation": "concession grazing"
+    },
+    {
+      "@id": "perm:concessions",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:concessions.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:concession"
+        },
+        {
+          "@id": "perm:concession_grazing"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Concessions"
+      }
+    },
+    {
+      "@id": "perm:concessions.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:concessions.jsonld"
+        },
+        {
+          "@id": "perm:concessions.rdf"
+        },
+        {
+          "@id": "perm:concessions.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:concessions.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:concessions"
+      }
+    },
+    {
+      "@id": "perm:concessions.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:concessions"
+      }
+    },
+    {
+      "@id": "perm:concessions.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:concessions"
+      }
+    }
+  ]
+}

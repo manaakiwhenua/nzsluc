@@ -1,0 +1,181 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+perm:concessions a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:concession,
+        perm:concession_grazing ;
+    skos:prefLabel "Concessions"@en .
+
+perm:crown_minerals a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:minerals_permit,
+        perm:minerals_permit_exploration,
+        perm:minerals_permit_mining,
+        perm:minerals_permit_prospecting,
+        perm:petroleum_permit,
+        perm:petroleum_permit_exploration,
+        perm:petroleum_permit_mining ;
+    skos:prefLabel "Crown minerals"@en .
+
+perm:fishing_areas a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:fishing_customary,
+        perm:fishing_customary_mataitai,
+        perm:fishing_customary_taiapure,
+        perm:fishing_no_take ;
+    skos:prefLabel "Fishing areas"@en .
+
+perm:hunting_areas a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:hunting,
+        perm:hunting_open,
+        perm:hunting_prohibited,
+        perm:hunting_restricted ;
+    skos:prefLabel "Hunting areas"@en .
+
+perm:concession_grazing a skos:Concept ;
+    skos:broader perm:concession ;
+    skos:definition "A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "concession grazing" ;
+    skos:scopeNote "Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs."@en .
+
+perm:fishing_customary_mataitai a skos:Concept ;
+    skos:broader perm:fishing_customary ;
+    skos:definition "A mātaitai reserve: a traditional fishing ground managed by tangata whenua through appointed tangata tiaki/kaitiaki, in which commercial fishing is generally excluded and recreational fishing may be regulated by bylaw."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary mātaitai" ;
+    skos:scopeNote "Source: Fisheries New Zealand customary fisheries management areas."@en .
+
+perm:fishing_customary_taiapure a skos:Concept ;
+    skos:broader perm:fishing_customary ;
+    skos:definition "A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary taiāpure" ;
+    skos:scopeNote "Source: Fisheries New Zealand customary fisheries management areas."@en .
+
+perm:fishing_no_take a skos:Concept ;
+    skos:definition "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing no-take" ;
+    skos:scopeNote "Source: Department of Conservation marine reserves. Use with the water attribute."@en ;
+    skos:usageNote "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."@en .
+
+perm:hunting_open a skos:Concept ;
+    skos:broader perm:hunting ;
+    skos:definition "An open hunting area on public conservation land: hunting is permitted under an open area hunting permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting open" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas."@en .
+
+perm:hunting_prohibited a skos:Concept ;
+    skos:definition "Hunting is prohibited, for example in some national park, reserve or ecological areas."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting prohibited" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."@en .
+
+perm:hunting_restricted a skos:Concept ;
+    skos:broader perm:hunting ;
+    skos:definition "A restricted hunting area on public conservation land: hunting requires a specific permit for that area (for example a small game or ballot permit) rather than the open area hunting permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting restricted" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas. Restricted does not mean prohibited."@en .
+
+perm:minerals_permit_exploration a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals exploration permit: identifying and evaluating mineral deposits, including by drilling and bulk sampling."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit exploration" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits."@en .
+
+perm:minerals_permit_mining a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals mining permit: extracting Crown-owned minerals."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit mining" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits. Land that is actually being mined is classified as a mining land use; land within the permit that is not being mined is not."@en .
+
+perm:minerals_permit_prospecting a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit prospecting" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits."@en .
+
+perm:petroleum_permit_exploration a skos:Concept ;
+    skos:broader perm:petroleum_permit ;
+    skos:definition "A petroleum exploration permit: identifying and evaluating petroleum deposits, including by seismic survey and exploration drilling."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "petroleum permit exploration" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits."@en .
+
+perm:petroleum_permit_mining a skos:Concept ;
+    skos:broader perm:petroleum_permit ;
+    skos:definition "A petroleum mining permit: producing petroleum from a discovered field."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "petroleum permit mining" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits."@en .
+
+lus:permissions.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat lus:permissions.jsonld,
+        lus:permissions.rdf,
+        lus:permissions.ttl .
+
+lus:permissions.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic lus:permissions .
+
+lus:permissions.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic lus:permissions .
+
+lus:permissions.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic lus:permissions .
+
+perm:concession a skos:Concept ;
+    skos:definition "A concession under Part 3B of the Conservation Act 1987: a lease, licence, permit or easement granting a right to carry out an activity on public conservation land; the activity is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "concession" ;
+    skos:scopeNote "Source: Department of Conservation concessions. Covers activities such as grazing, guiding, filming, telecommunications and ski areas."@en ;
+    skos:usageNote "Prefer a specific term where one exists."@en .
+
+perm:fishing_customary a skos:Concept ;
+    skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary" ;
+    skos:scopeNote "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
+    skos:usageNote "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."@en .
+
+perm:hunting a skos:Concept ;
+    skos:definition "Hunting is permitted; the type of hunting area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;
+    skos:usageNote "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."@en .
+
+perm:petroleum_permit a skos:Concept ;
+    skos:definition "A permit for petroleum (oil and gas) under the Crown Minerals Act 1991; the permit type is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "petroleum permit" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits. A permit is a right over the land that is independent of its surface use."@en ;
+    skos:usageNote "Prefer the specific permit type where known."@en .
+
+perm:minerals_permit a skos:Concept ;
+    skos:definition "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals (MBIE) minerals permits. A permit is a right over the land that is independent of its surface use; the surface use is still classified in its own right."@en ;
+    skos:usageNote "Prefer the specific permit type where known. The mineral sought may be recorded as a commodity where the commodities list provides for it."@en .
+
+lus:permissions a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:title "NZLUM permissions"@en ;
+    foaf:isPrimaryTopicOf lus:permissions.html .
+

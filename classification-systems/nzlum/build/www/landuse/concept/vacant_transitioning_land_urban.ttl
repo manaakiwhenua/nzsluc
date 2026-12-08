@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -18,21 +18,21 @@ luc:vacant_land skos:notation "3.9.3" ;
     skos:prefLabel "Idle and derelict land"@en .
 
 luc:vacant_transitioning_land_urban.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:vacant_transitioning_land_urban.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:vacant_transitioning_land_urban.jsonld,
         luc:vacant_transitioning_land_urban.rdf,
         luc:vacant_transitioning_land_urban.ttl .
 
 luc:vacant_transitioning_land_urban.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:vacant_transitioning_land_urban .
 
 luc:vacant_transitioning_land_urban.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:vacant_transitioning_land_urban .
 
 luc:vacant_transitioning_land_urban.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:vacant_transitioning_land_urban .
 
 luc:vacant_transitioning_land_urban a skos:Concept ;

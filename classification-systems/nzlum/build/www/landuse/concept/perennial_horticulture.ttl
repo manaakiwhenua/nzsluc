@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -9,21 +9,21 @@ luc:other_perennial_horticulture skos:notation "2.4.3" ;
     skos:prefLabel "Other perennial horticulture"@en .
 
 luc:perennial_horticulture.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:perennial_horticulture.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:perennial_horticulture.jsonld,
         luc:perennial_horticulture.rdf,
         luc:perennial_horticulture.ttl .
 
 luc:perennial_horticulture.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:perennial_horticulture .
 
 luc:perennial_horticulture.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:perennial_horticulture .
 
 luc:perennial_horticulture.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:perennial_horticulture .
 
 luc:production_agriculture_plantations skos:notation "2.0.0" ;

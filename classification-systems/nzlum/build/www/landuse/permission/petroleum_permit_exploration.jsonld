@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:crown_minerals",
+      "skos:member": {
+        "@id": "perm:petroleum_permit_exploration"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit",
+      "skos:notation": "petroleum permit"
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:petroleum_permit_exploration.html"
+      },
+      "skos:broader": {
+        "@id": "perm:petroleum_permit"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A petroleum exploration permit: identifying and evaluating petroleum deposits, including by seismic survey and exploration drilling."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "petroleum permit exploration",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:petroleum_permit_exploration.jsonld"
+        },
+        {
+          "@id": "perm:petroleum_permit_exploration.rdf"
+        },
+        {
+          "@id": "perm:petroleum_permit_exploration.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:petroleum_permit_exploration"
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:petroleum_permit_exploration"
+      }
+    },
+    {
+      "@id": "perm:petroleum_permit_exploration.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:petroleum_permit_exploration"
+      }
+    }
+  ]
+}

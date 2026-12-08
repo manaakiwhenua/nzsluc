@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -9,25 +9,25 @@ luc:nature_cons skos:notation "1.1.0" ;
     skos:prefLabel "Nature conservation"@en .
 
 luc:wilderness.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:wilderness.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:wilderness.jsonld,
         luc:wilderness.rdf,
         luc:wilderness.ttl .
 
 luc:wilderness.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:wilderness .
 
 luc:wilderness.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:wilderness .
 
 luc:wilderness.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:wilderness .
 
 luc:wilderness a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for wilderness protection. A large area of unmodified or slightly modified land, retaining its natural character and influence, without permanent or significant habitation, which is protected and managed so as to preserve its natural condition."@en ;
     skos:inScheme lus:nzlum0.4.0 ;

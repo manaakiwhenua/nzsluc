@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -96,11 +96,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years."
+          "@value": "Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class."
         },
         {
           "@language": "en",
-          "@value": "Arable, and mixed livestock cropping, integrating both crop cultivation and animal husbandry, are also included in this class."
+          "@value": "The period of rotation to be considered (e.g. in the listing of commodities, or when deciding whether there is any rotation at all) is five years."
         },
         {
           "@language": "en",
@@ -115,8 +115,8 @@
     {
       "@id": "luc:short_rotation_seasonal_cropping.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:short_rotation_seasonal_cropping.jsonld"
         },
@@ -131,7 +131,7 @@
     {
       "@id": "luc:short_rotation_seasonal_cropping.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:short_rotation_seasonal_cropping"
       }
@@ -139,7 +139,7 @@
     {
       "@id": "luc:short_rotation_seasonal_cropping.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:short_rotation_seasonal_cropping"
       }
@@ -147,7 +147,7 @@
     {
       "@id": "luc:short_rotation_seasonal_cropping.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:short_rotation_seasonal_cropping"
       }

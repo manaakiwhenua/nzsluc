@@ -1,6 +1,6 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix doap: <http://usefulinc.com/ns/doap#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
@@ -12,6 +12,7 @@
 @prefix mgmt: <https://nzlum.landcareresearch.co.nz/landuse/management_practice/> .
 @prefix ns1: <https://github.com/manaakiwhenua/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
@@ -453,6 +454,39 @@ mgmt:pasture a skos:Collection ;
         mgmt:pasture_cropping,
         mgmt:precision_agriculture ;
     skos:prefLabel "Pasture"@en .
+
+perm:concessions a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:concession,
+        perm:concession_grazing ;
+    skos:prefLabel "Concessions"@en .
+
+perm:crown_minerals a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:minerals_permit,
+        perm:minerals_permit_exploration,
+        perm:minerals_permit_mining,
+        perm:minerals_permit_prospecting,
+        perm:petroleum_permit,
+        perm:petroleum_permit_exploration,
+        perm:petroleum_permit_mining ;
+    skos:prefLabel "Crown minerals"@en .
+
+perm:fishing_areas a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:fishing_customary,
+        perm:fishing_customary_mataitai,
+        perm:fishing_customary_taiapure,
+        perm:fishing_no_take ;
+    skos:prefLabel "Fishing areas"@en .
+
+perm:hunting_areas a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:hunting,
+        perm:hunting_open,
+        perm:hunting_prohibited,
+        perm:hunting_restricted ;
+    skos:prefLabel "Hunting areas"@en .
 
 wtr:drain a skos:Concept ;
     skos:inScheme lus:water_features ;
@@ -1900,7 +1934,7 @@ luc:ground_water a skos:Concept ;
     skos:prefLabel "Ground water"@en .
 
 luc:habitat_or_species_management a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for conservation through management intervention. An area of land or sea subject to active intervention for management purposes to ensure the maintenance of habitats or to meet the requirements of specific species. This may include areas on private land."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -2069,7 +2103,7 @@ luc:municipal_wastewater a skos:Concept ;
     skos:prefLabel "Municipal wastewater"@en .
 
 luc:national_park a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."@en ;
     skos:broader luc:nature_cons ;
     skos:definition """Protected area managed mainly for ecosystem conservation and recreation. A natural area of land, designated to:
 
@@ -2084,7 +2118,7 @@ luc:national_park a skos:Concept ;
     lu:colour "#7C76B6" .
 
 luc:natural_feature_protection a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed for conservation of specific natural features. An area containing one or more specific natural or cultural features that are of outstanding value because of their inherent rarity, representative or aesthetic qualities, or cultural significance."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -2181,7 +2215,7 @@ luc:production_nurseries a skos:Concept ;
         "These nurseries focus on cultivating a wide range of plant species, including ornamentals, fruit trees, and shrubs, typically for landscaping, reforestation, or ornamental purposes."@en .
 
 luc:protected_landscape a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for landscape conservation and recreation. An area of land where the interaction of people and nature over time has produced a distinct character with significant aesthetic, cultural or ecological value, and often high biodiversity."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -2293,7 +2327,7 @@ luc:stormwater_management a skos:Concept ;
     skos:prefLabel "Stormwater management"@en .
 
 luc:strict_nature_res a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for science. An area of land possessing outstanding or representative ecosystems, geological or physiological features or species, which is available primarily for scientific research and/or environmental monitoring."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -2410,7 +2444,7 @@ luc:water_treatment_wetland a skos:Concept ;
     skos:prefLabel "Water treatment – wetland"@en .
 
 luc:wilderness a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for wilderness protection. A large area of unmodified or slightly modified land, retaining its natural character and influence, without permanent or significant habitation, which is protected and managed so as to preserve its natural condition."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -2429,9 +2463,9 @@ lu_person:kingi_tawhiao a foaf:Person ;
     foaf:name "Kīngi Tāwhiao"@mi,
         "Tūkaroto Matutaera Pōtatau Te Wherowhero Tāwhiao"@mi .
 
-lu_proverb:kotahi_te_aho a dcterms:BibliographicResource ;
-    dcterms:creator lu_person:kingi_tawhiao ;
-    dcterms:description "One strand of flax is easy to break, but many strands together will stand strong."@en,
+lu_proverb:kotahi_te_aho a dct:BibliographicResource ;
+    dct:creator lu_person:kingi_tawhiao ;
+    dct:description "One strand of flax is easy to break, but many strands together will stand strong."@en,
         "Kotahi te aho ka whati, ki te kāpuia e kore e whati."@mi .
 
 mgmt:barn_laid a skos:Concept ;
@@ -2599,11 +2633,94 @@ mgmt:trellis_espalier a skos:Concept ;
     skos:inScheme lus:management_practices ;
     skos:notation "trellis/espalier" .
 
-lus:nzlum0.4.1 a skos:ConceptScheme ;
-    dcterms:created "2026-10-29"^^xsd:date ;
-    dcterms:isVersionOf lus:nzlum ;
-    owl:versionInfo "0.4.1" ;
-    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. No codes, labels or definitions change."@en ;
+perm:concession_grazing a skos:Concept ;
+    skos:broader perm:concession ;
+    skos:definition "A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "concession grazing" ;
+    skos:scopeNote "Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs."@en .
+
+perm:fishing_customary_mataitai a skos:Concept ;
+    skos:broader perm:fishing_customary ;
+    skos:definition "A mātaitai reserve: a traditional fishing ground managed by tangata whenua through appointed tangata tiaki/kaitiaki, in which commercial fishing is generally excluded and recreational fishing may be regulated by bylaw."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary mātaitai" ;
+    skos:scopeNote "Source: Fisheries New Zealand customary fisheries management areas."@en .
+
+perm:fishing_customary_taiapure a skos:Concept ;
+    skos:broader perm:fishing_customary ;
+    skos:definition "A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary taiāpure" ;
+    skos:scopeNote "Source: Fisheries New Zealand customary fisheries management areas."@en .
+
+perm:fishing_no_take a skos:Concept ;
+    skos:definition "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing no-take" ;
+    skos:scopeNote "Source: Department of Conservation marine reserves. Use with the water attribute."@en ;
+    skos:usageNote "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."@en .
+
+perm:hunting_open a skos:Concept ;
+    skos:broader perm:hunting ;
+    skos:definition "An open hunting area on public conservation land: hunting is permitted under an open area hunting permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting open" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas."@en .
+
+perm:hunting_prohibited a skos:Concept ;
+    skos:definition "Hunting is prohibited, for example in some national park, reserve or ecological areas."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting prohibited" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."@en .
+
+perm:hunting_restricted a skos:Concept ;
+    skos:broader perm:hunting ;
+    skos:definition "A restricted hunting area on public conservation land: hunting requires a specific permit for that area (for example a small game or ballot permit) rather than the open area hunting permit."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting restricted" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas. Restricted does not mean prohibited."@en .
+
+perm:minerals_permit_exploration a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals exploration permit: identifying and evaluating mineral deposits, including by drilling and bulk sampling."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit exploration" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits."@en .
+
+perm:minerals_permit_mining a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals mining permit: extracting Crown-owned minerals."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit mining" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits. Land that is actually being mined is classified as a mining land use; land within the permit that is not being mined is not."@en .
+
+perm:minerals_permit_prospecting a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit prospecting" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits."@en .
+
+perm:petroleum_permit_exploration a skos:Concept ;
+    skos:broader perm:petroleum_permit ;
+    skos:definition "A petroleum exploration permit: identifying and evaluating petroleum deposits, including by seismic survey and exploration drilling."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "petroleum permit exploration" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits."@en .
+
+perm:petroleum_permit_mining a skos:Concept ;
+    skos:broader perm:petroleum_permit ;
+    skos:definition "A petroleum mining permit: producing petroleum from a discovered field."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "petroleum permit mining" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits."@en .
+
+lus:nzlum0.5.0 a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:isVersionOf lus:nzlum ;
+    owl:versionInfo "0.5.0" ;
+    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
     skos:hasTopConcept luc:built_environment,
         luc:conservation,
         luc:production_agriculture_plantations ;
@@ -2728,6 +2845,13 @@ mgmt:precision_agriculture a skos:Concept ;
     skos:inScheme lus:management_practices ;
     skos:notation "precision agriculture" .
 
+perm:concession a skos:Concept ;
+    skos:definition "A concession under Part 3B of the Conservation Act 1987: a lease, licence, permit or easement granting a right to carry out an activity on public conservation land; the activity is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "concession" ;
+    skos:scopeNote "Source: Department of Conservation concessions. Covers activities such as grazing, guiding, filming, telecommunications and ski areas."@en ;
+    skos:usageNote "Prefer a specific term where one exists."@en .
+
 com:chickens a skos:Concept ;
     skos:inScheme lus:commodities ;
     skos:notation "chickens" ;
@@ -2759,12 +2883,33 @@ luc:unused_and_transitioning a skos:Concept ;
         "Unused land (in the sense of non-productive, non-conservation or non-built uses), such as cliffs, rock faces, boulders, and tors, and where there are relatively low levels of disturbance, may be included."@en ;
     lu:colour "#C8C69F" .
 
+perm:fishing_customary a skos:Concept ;
+    skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing customary" ;
+    skos:scopeNote "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
+    skos:usageNote "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."@en .
+
+perm:hunting a skos:Concept ;
+    skos:definition "Hunting is permitted; the type of hunting area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;
+    skos:usageNote "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."@en .
+
+perm:petroleum_permit a skos:Concept ;
+    skos:definition "A permit for petroleum (oil and gas) under the Crown Minerals Act 1991; the permit type is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "petroleum permit" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits. A permit is a right over the land that is independent of its surface use."@en ;
+    skos:usageNote "Prefer the specific permit type where known."@en .
+
 lus:nzlum a skos:ConceptScheme ;
-    dcterms:hasVersion lus:nzlum0.3.0,
+    dct:hasVersion lus:nzlum0.3.0,
         lus:nzlum0.4.0,
-        lus:nzlum0.4.1 ;
-    dcterms:relation lu_proverb:kotahi_te_aho ;
-    dcterms:title "New Zealand Land Use and Management classification system"@en ;
+        lus:nzlum0.5.0 ;
+    dct:relation lu_proverb:kotahi_te_aho ;
+    dct:title "New Zealand Land Use and Management classification system"@en ;
     doap:repository ns1:nzsluc ;
     foaf:homepage <https://nzlum.landcareresearch.co.nz/> .
 
@@ -2835,6 +2980,13 @@ luc:vacant_transitioning_land_urban a skos:Concept ;
     skos:notation "3.9.0" ;
     skos:prefLabel "Vacant and transitioning land"@en ;
     lu:colour "#D69B97" .
+
+perm:minerals_permit a skos:Concept ;
+    skos:definition "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals (MBIE) minerals permits. A permit is a right over the land that is independent of its surface use; the surface use is still classified in its own right."@en ;
+    skos:usageNote "Prefer the specific permit type where known. The mineral sought may be recorded as a commodity where the commodities list provides for it."@en .
 
 com:goats a skos:Concept ;
     skos:inScheme lus:commodities ;
@@ -3068,9 +3220,9 @@ luc:utilities a skos:Concept ;
     lu:colour "#F8ADFA" .
 
 lus:nzlum0.3.0 a skos:ConceptScheme ;
-    dcterms:isReplacedBy lus:nzlum0.4.0 ;
-    dcterms:isVersionOf lus:nzlum ;
-    dcterms:issued "2025-06-30"^^xsd:date ;
+    dct:isReplacedBy lus:nzlum0.4.0 ;
+    dct:isVersionOf lus:nzlum ;
+    dct:issued "2025-06-30"^^xsd:date ;
     owl:versionInfo "0.3.0" ;
     skos:hasTopConcept luc:built_environment,
         luc:conservation,
@@ -3078,8 +3230,8 @@ lus:nzlum0.3.0 a skos:ConceptScheme ;
     adms:status lu_status:superseded .
 
 lus:water_features a skos:ConceptScheme ;
-    dcterms:issued "2026-07-09"^^xsd:date ;
-    dcterms:title "NZLUM water features"@en .
+    dct:issued "2026-07-09"^^xsd:date ;
+    dct:title "NZLUM water features"@en .
 
 luc:built_environment a skos:Concept ;
     skos:definition "Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface."@en ;
@@ -3116,14 +3268,18 @@ luc:production_agriculture_plantations a skos:Concept ;
     skos:topConceptOf lus:nzlum0.4.0 ;
     skos:usageNote "Fallow or ploughed land should be assigned to the most likely land use based on the dominant activity conducted in comparable nearby areas or other available evidence. Fallow or ploughed land should be allocated to the relevant pasture, cropping or horticultural class (rather than using land in transition). The fallow or ploughed status should be recorded in the management field."@en .
 
+lus:permissions a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:title "NZLUM permissions"@en .
+
 lus:management_practices a skos:ConceptScheme ;
-    dcterms:issued "2026-02-19"^^xsd:date ;
-    dcterms:title "NZLUM management practices"@en .
+    dct:issued "2026-02-19"^^xsd:date ;
+    dct:title "NZLUM management practices"@en .
 
 lus:nzlum0.4.0 a skos:ConceptScheme ;
-    dcterms:isVersionOf lus:nzlum ;
-    dcterms:issued "2026-02-13"^^xsd:date ;
-    dcterms:replaces lus:nzlum0.3.0 ;
+    dct:isVersionOf lus:nzlum ;
+    dct:issued "2026-02-13"^^xsd:date ;
+    dct:replaces lus:nzlum0.3.0 ;
     owl:versionInfo "0.4.0" ;
     skos:hasTopConcept luc:built_environment,
         luc:conservation,
@@ -3131,6 +3287,6 @@ lus:nzlum0.4.0 a skos:ConceptScheme ;
     adms:status lu_status:published .
 
 lus:commodities a skos:ConceptScheme ;
-    dcterms:issued "2026-02-19"^^xsd:date ;
-    dcterms:title "NZLUM commodities"@en .
+    dct:issued "2026-02-19"^^xsd:date ;
+    dct:title "NZLUM commodities"@en .
 
