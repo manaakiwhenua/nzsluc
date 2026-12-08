@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -52,19 +52,19 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "Management practices such as irrigation or netting can be recorded as management practices."
+          "@value": "Crop type can be recorded as the commodity and used to identify key crops (e.g. kiwifruit, avocados, and grapes)."
         },
         {
           "@language": "en",
-          "@value": "Crop type can be recorded as the commodity and used to identify key crops (e.g. kiwifruit, avocados, and grapes)."
+          "@value": "Management practices such as irrigation or netting can be recorded as management practices."
         }
       ]
     },
     {
       "@id": "luc:perennial_horticulture.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:perennial_horticulture.jsonld"
         },
@@ -79,7 +79,7 @@
     {
       "@id": "luc:perennial_horticulture.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:perennial_horticulture"
       }
@@ -87,7 +87,7 @@
     {
       "@id": "luc:perennial_horticulture.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:perennial_horticulture"
       }
@@ -95,7 +95,7 @@
     {
       "@id": "luc:perennial_horticulture.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:perennial_horticulture"
       }

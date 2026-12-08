@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -6,21 +6,21 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 luc:extensive_dry_stock.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:extensive_dry_stock.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:extensive_dry_stock.jsonld,
         luc:extensive_dry_stock.rdf,
         luc:extensive_dry_stock.ttl .
 
 luc:extensive_dry_stock.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:extensive_dry_stock .
 
 luc:extensive_dry_stock.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:extensive_dry_stock .
 
 luc:extensive_dry_stock.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:extensive_dry_stock .
 
 luc:grazing_modified_pasture_systems skos:notation "2.2.0" ;

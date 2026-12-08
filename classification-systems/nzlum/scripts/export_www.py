@@ -143,10 +143,13 @@ def rel_path(uri, base):
 
 
 def copy_bindings(dst, *srcs):
+    """Give dst the prefix labels the source files use, overriding any label rdflib
+    bound by default (e.g. dcterms for the namespace the sources call dct), so the
+    output does not depend on the rdflib version's default prefix table."""
     for g in srcs:
         for prefix, ns in g.namespaces():
             if prefix and prefix not in ("", "default"):
-                dst.bind(prefix, ns, override=False, replace=False)
+                dst.bind(prefix, ns, override=True, replace=False)
 
 
 def new_graph(bind="core"):
@@ -157,21 +160,51 @@ def new_graph(bind="core"):
         return Graph()
 
 
+def term_key(t):
+    return (str(t), getattr(t, "language", None) or "", str(getattr(t, "datatype", None) or ""))
+
+
+class SortedGraph(Graph):
+    """A view of another graph's store that yields triples in sorted order.
+
+    rdflib keeps triples in a set, and its RDF/XML writers visit subjects and properties
+    in store order, so the element order and nesting of RDF/XML output otherwise depend on
+    hash values that differ between Python versions (3.11 changed the string hash) and
+    rdflib versions. Every query the writer makes goes through triples(), so sorting here
+    makes the output a function of the graph alone."""
+
+    def __init__(self, g):
+        try:
+            super().__init__(store=g.store, identifier=g.identifier, bind_namespaces="core")
+        except TypeError:
+            super().__init__(store=g.store, identifier=g.identifier)
+
+    def triples(self, triple, *args, **kwargs):
+        return iter(sorted(super().triples(triple, *args, **kwargs),
+                           key=lambda t: tuple(term_key(x) for x in t)))
+
+
 def canonical_json(obj):
-    """Sort @graph nodes and @id lists so JSON-LD output does not depend on rdflib's set ordering."""
+    """Sort every array (nodes in @graph, @id lists, and multi-valued literals alike) so
+    JSON-LD output does not depend on rdflib's set ordering. Nothing here uses @list, the
+    one JSON-LD array whose order is meaningful; it is left alone if it ever appears."""
     if isinstance(obj, dict):
-        out = {k: canonical_json(v) for k, v in obj.items()}
-        if isinstance(out.get("@graph"), list):
-            out["@graph"].sort(key=lambda n: str(n.get("@id", "")) if isinstance(n, dict) else str(n))
-        return out
+        return {k: (canonical_json(v) if k != "@list" else v) for k, v in obj.items()}
     if isinstance(obj, list):
         items = [canonical_json(v) for v in obj]
-        if items and all(isinstance(v, dict) and set(v) == {"@id"} for v in items):
-            items.sort(key=lambda v: v["@id"])
-        elif items and all(isinstance(v, (str, int, float)) for v in items):
-            items.sort(key=str)
+        items.sort(key=lambda v: json.dumps(v, sort_keys=True, ensure_ascii=False))
         return items
     return obj
+
+
+def sort_xmlns(text):
+    """Sort the xmlns declarations on the root element of rdflib's RDF/XML output: the
+    writer collects them from a set, so their order is otherwise hash-dependent."""
+    m = re.match(r"(.*?<rdf:RDF\n)((?:  xmlns[^\n]*\n)+)(>)", text, re.S)
+    if not m:
+        return text
+    decls = "".join(sorted(m.group(2).splitlines(keepends=True)))
+    return m.group(1) + decls + text[m.end(2):]
 
 
 def prune_jsonld_context(text):
@@ -352,8 +385,10 @@ class Exporter:
         for ext, _, fmt, _ in FORMATS:
             if fmt == "json-ld":
                 out = prune_jsonld_context(g.serialize(format=fmt, auto_compact=True))
+            elif fmt == "pretty-xml":
+                out = sort_xmlns(SortedGraph(g).serialize(format=fmt))
             else:
-                out = g.serialize(format=fmt)
+                out = SortedGraph(g).serialize(format=fmt)
             writefile(f"{path_noext}.{ext}", out)
 
     # ---- site links for a concept in a given version

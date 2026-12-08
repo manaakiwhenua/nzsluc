@@ -1,28 +1,28 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
-lus:water_features dcterms:title "NZLUM water features"@en .
+lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:reef.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat wtr:reef.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat wtr:reef.jsonld,
         wtr:reef.rdf,
         wtr:reef.ttl .
 
 wtr:reef.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic wtr:reef .
 
 wtr:reef.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic wtr:reef .
 
 wtr:reef.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic wtr:reef .
 
 wtr:reef a skos:Concept ;

@@ -1,42 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.ttl">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
-        <dcterms:format>text/turtle</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.jsonld">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
-        <dcterms:format>application/ld+json</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.rdf">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
-        <dcterms:format>application/rdf+xml</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-  </foaf:Document>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals">
-    <skos:prefLabel xml:lang="en">Irrigation reservoirs and canals</skos:prefLabel>
-    <skos:definition xml:lang="en">Land used for water storage, management, or distribution intended for agricultural purposes; areas allocated for irrigation for agricultural purposes.</skos:definition>
     <skos:broader>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture">
-        <skos:prefLabel xml:lang="en">Water and wastewater</skos:prefLabel>
         <skos:notation>2.7.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Water and wastewater</skos:prefLabel>
       </rdf:Description>
     </skos:broader>
+    <skos:definition xml:lang="en">Land used for water storage, management, or distribution intended for agricultural purposes; areas allocated for irrigation for agricultural purposes.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>2.7.5</skos:notation>
-    <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.html"/>
+    <skos:prefLabel xml:lang="en">Irrigation reservoirs and canals</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
   </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
+  </foaf:Document>
 </rdf:RDF>

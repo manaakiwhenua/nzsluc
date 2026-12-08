@@ -1,44 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.ttl">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
-        <dcterms:format>text/turtle</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.jsonld">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
-        <dcterms:format>application/ld+json</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.rdf">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
-        <dcterms:format>application/rdf+xml</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-  </foaf:Document>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag">
-    <skos:prefLabel xml:lang="en">No defined use</skos:prefLabel>
-    <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
-    <skos:example xml:lang="en">Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown.</skos:example>
-    <skos:notation>2.8.4</skos:notation>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <skos:definition xml:lang="en">Land cleared of vegetation where the current proposed land use is unknown.</skos:definition>
     <skos:broader>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_and_transitioning_land">
-        <skos:prefLabel xml:lang="en">Vacant and transitioning land</skos:prefLabel>
         <skos:notation>2.8.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Vacant and transitioning land</skos:prefLabel>
       </rdf:Description>
     </skos:broader>
-    <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.html"/>
+    <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
+    <skos:definition xml:lang="en">Land cleared of vegetation where the current proposed land use is unknown.</skos:definition>
+    <skos:example xml:lang="en">Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:notation>2.8.4</skos:notation>
+    <skos:prefLabel xml:lang="en">No defined use</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
   </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
+  </foaf:Document>
 </rdf:RDF>

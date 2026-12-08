@@ -19,7 +19,7 @@
 > make www               # dereferenceable Linked Data documents, all versions at once
 > make all              # everything above except www, for VERSION
 > make all-versions      # everything above, for every version in VERSIONS, then www
-> make VERSION=0.4.1 all # build a different version (0.4.1 is the current draft)
+> make VERSION=0.5.0 all # build a different version (0.5.0 is the current draft)
 > ```
 >
 > `make validate` runs the SPARQL sanity checks in `validation/*.rq` (e.g. concepts missing a `skos:notation` or `skos:prefLabel`, `skos:broader`/`skos:narrower` inconsistencies, and tertiary-level classes that share the same `lu:colour`) against the built vocabulary.
@@ -111,7 +111,7 @@ Known limitations of this static publication:
 
 - **Concept URIs are not versioned.** `luc:conservation` names the idea; the scheme versions (`lus:nzlum0.3.0`, `lus:nzlum0.4.0`, …) name snapshots of how the concepts were arranged, coded and worded. This follows usual SKOS practice.
 - The description served at a concept URI is taken from the **latest version that contains it**. The concept is stated to be `skos:inScheme` every version that includes it, and its landing page tabulates its code, label and site page in each version, flagging where they differ.
-- A version whose scheme has `adms:status lu_status:draft` (currently `lus:nzlum0.4.1`) is published alongside the released versions, with its own scheme document, code lookup and version row on every concept page, but it is never the *served* description of a concept: that always comes from the latest **released** version. A concept that exists only in a draft is served from the draft with a `skos:editorialNote` saying so.
+- A version whose scheme has `adms:status lu_status:draft` (currently `lus:nzlum0.5.0`) is published alongside the released versions, with its own scheme document, code lookup and version row on every concept page, but it is never the *served* description of a concept: that always comes from the latest **released** version. A concept that exists only in a draft is served from the draft with a `skos:editorialNote` saying so.
 - A concept that is **dropped** in a later version is served from the last version that contained it, with `owl:deprecated true` and a `skos:historyNote` added by the exporter. When the meaning of a concept genuinely changes, mint a new concept and link the old one with `dct:isReplacedBy` rather than redefining the existing URI.
 - **Codes (`skos:notation`) are not stable identifiers.** Between 0.3.0 and 0.4.0 eleven codes were reassigned to different concepts. A code is only meaningful together with its version, which is why data records carry `lu_version` and why the versioned code lookup exists.
 
@@ -267,7 +267,7 @@ Coordinate system: any [current official projection](https://www.linz.govt.nz/gu
 
 ## Colour scheme
 
-The authoritative colour of every class is its `lu:colour` value in the RDF (a hex RGB triplet), and the QGIS, SLD and CartoCSS styles in `build/{version}/` are generated from it, so a map styled with those files matches the classification by construction. In 0.4.0 only 39 of the 119 classes carry a colour and the rest inherit their parent's. The draft 0.4.1 assigns a colour to every class on three rules:
+The authoritative colour of every class is its `lu:colour` value in the RDF (a hex RGB triplet), and the QGIS, SLD and CartoCSS styles in `build/{version}/` are generated from it, so a map styled with those files matches the classification by construction. In 0.4.0 only 39 of the 119 classes carry a colour and the rest inherit their parent's. The draft 0.5.0 assigns a colour to every class on three rules:
 
 - each secondary class owns one hue, and its own colour is a member or mid-tone of that hue's ladder;
 - the tertiaries within a secondary form a lightness ladder, at least about 7 L\* apart, so that they remain separable under red–green colour-vision deficiency, where hue differences collapse but lightness survives;
@@ -275,7 +275,7 @@ The authoritative colour of every class is its `lu:colour` value in the RDF (a h
 
 Primary and secondary colours, by version:
 
-| Code | Class | 0.4.0 (released) | 0.4.1 (draft) |
+| Code | Class | 0.4.0 (released) | 0.5.0 (draft) |
 |:--:|---|:--|:--|
 | 1.0.0 | **Conservation and Minimal Use** | — `—` | ![7B6DB5](https://place-hold.it/50x50/7B6DB5/7B6DB5.png&text=7B6DB5) `#7B6DB5` |
 | 1.1.0 | **Nature conservation** | — `—` | ![6A51A3](https://place-hold.it/50x50/6A51A3/6A51A3.png&text=6A51A3) `#6A51A3` |
@@ -303,7 +303,7 @@ Primary and secondary colours, by version:
 | 3.8.0 | **Waste treatment and disposal** | ![E77148](https://place-hold.it/50x50/E77148/E77148.png&text=E77148) `#E77148` | ![E77148](https://place-hold.it/50x50/E77148/E77148.png&text=E77148) `#E77148` |
 | 3.9.0 | **Vacant and transitioning land** | ![D69B97](https://place-hold.it/50x50/D69B97/D69B97.png&text=D69B97) `#D69B97` | ![D69B97](https://place-hold.it/50x50/D69B97/D69B97.png&text=D69B97) `#D69B97` |
 
-The full set, including tertiary classes, is in [`nzlum_v0.4.1_summary.svg`](build/0.4.1/nzlum_v0.4.1_summary.svg) and on each concept's Linked Data page.
+The full set, including tertiary classes, is in [`nzlum_v0.5.0_summary.svg`](build/0.5.0/nzlum_v0.5.0_summary.svg) and on each concept's Linked Data page.
 
 
 ## References

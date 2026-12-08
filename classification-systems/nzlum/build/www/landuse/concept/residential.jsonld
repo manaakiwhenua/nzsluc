@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -88,8 +88,8 @@
     {
       "@id": "luc:residential.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:residential.jsonld"
         },
@@ -104,7 +104,7 @@
     {
       "@id": "luc:residential.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:residential"
       }
@@ -112,7 +112,7 @@
     {
       "@id": "luc:residential.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:residential"
       }
@@ -120,7 +120,7 @@
     {
       "@id": "luc:residential.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:residential"
       }

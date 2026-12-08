@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix mgmt: <https://nzlum.landcareresearch.co.nz/landuse/management_practice/> .
@@ -8,24 +8,24 @@ mgmt:crop skos:member mgmt:cropping_strip ;
     skos:prefLabel "Crop"@en .
 
 mgmt:cropping_strip.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat mgmt:cropping_strip.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat mgmt:cropping_strip.jsonld,
         mgmt:cropping_strip.rdf,
         mgmt:cropping_strip.ttl .
 
 mgmt:cropping_strip.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic mgmt:cropping_strip .
 
 mgmt:cropping_strip.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic mgmt:cropping_strip .
 
 mgmt:cropping_strip.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic mgmt:cropping_strip .
 
-lus:management_practices dcterms:title "NZLUM management practices"@en .
+lus:management_practices dct:title "NZLUM management practices"@en .
 
 mgmt:cropping_strip a skos:Concept ;
     skos:inScheme lus:management_practices ;

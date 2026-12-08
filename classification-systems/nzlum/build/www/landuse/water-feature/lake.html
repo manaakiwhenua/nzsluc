@@ -10,7 +10,7 @@
 <link rel="alternate" type="application/rdf+xml" href="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake.rdf" title="RDF/XML">
 <script type="application/ld+json">{
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -20,7 +20,7 @@
   "@graph": [
     {
       "@id": "lus:water_features",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM water features"
       }
@@ -44,8 +44,8 @@
     {
       "@id": "wtr:lake.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "wtr:lake.jsonld"
         },
@@ -60,7 +60,7 @@
     {
       "@id": "wtr:lake.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "wtr:lake"
       }
@@ -68,7 +68,7 @@
     {
       "@id": "wtr:lake.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "wtr:lake"
       }
@@ -76,7 +76,7 @@
     {
       "@id": "wtr:lake.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "wtr:lake"
       }

@@ -1,25 +1,25 @@
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 com:animals.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat com:animals.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat com:animals.jsonld,
         com:animals.rdf,
         com:animals.ttl .
 
 com:animals.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic com:animals .
 
 com:animals.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic com:animals .
 
 com:animals.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic com:animals .
 
 com:bees skos:notation "bees" .
@@ -86,7 +86,7 @@ com:sheep_wool skos:notation "sheep wool" .
 
 com:turkeys skos:notation "turkeys" .
 
-lus:commodities dcterms:title "NZLUM commodities"@en .
+lus:commodities dct:title "NZLUM commodities"@en .
 
 com:animals a skos:Collection ;
     skos:inScheme lus:commodities ;

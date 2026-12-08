@@ -10,7 +10,7 @@
 <link rel="alternate" type="application/rdf+xml" href="https://nzlum.landcareresearch.co.nz/landuse/management_practice/irrigation_drip.rdf" title="RDF/XML">
 <script type="application/ld+json">{
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
     "mgmt": "https://nzlum.landcareresearch.co.nz/landuse/management_practice/",
@@ -19,7 +19,7 @@
   "@graph": [
     {
       "@id": "lus:management_practices",
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "NZLUM management practices"
       }
@@ -56,8 +56,8 @@
     {
       "@id": "mgmt:irrigation_drip.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "mgmt:irrigation_drip.jsonld"
         },
@@ -72,7 +72,7 @@
     {
       "@id": "mgmt:irrigation_drip.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "mgmt:irrigation_drip"
       }
@@ -80,7 +80,7 @@
     {
       "@id": "mgmt:irrigation_drip.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "mgmt:irrigation_drip"
       }
@@ -88,7 +88,7 @@
     {
       "@id": "mgmt:irrigation_drip.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "mgmt:irrigation_drip"
       }

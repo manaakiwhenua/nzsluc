@@ -1,5 +1,5 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix doap: <http://usefulinc.com/ns/doap#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
@@ -276,7 +276,7 @@ luc:ground_water a skos:Concept ;
     skos:prefLabel "Ground water"@en .
 
 luc:habitat_or_species_management a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for conservation through management intervention. An area of land or sea subject to active intervention for management purposes to ensure the maintenance of habitats or to meet the requirements of specific species. This may include areas on private land."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -427,7 +427,7 @@ luc:municipal_wastewater a skos:Concept ;
     skos:prefLabel "Municipal wastewater"@en .
 
 luc:national_park a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ib: national park."@en ;
     skos:broader luc:nature_cons ;
     skos:definition """Protected area managed mainly for ecosystem conservation and recreation. A natural area of land, designated to:
 
@@ -442,7 +442,7 @@ luc:national_park a skos:Concept ;
     lu:colour "#7C76B6" .
 
 luc:natural_feature_protection a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed for conservation of specific natural features. An area containing one or more specific natural or cultural features that are of outstanding value because of their inherent rarity, representative or aesthetic qualities, or cultural significance."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -568,7 +568,7 @@ luc:production_nurseries a skos:Concept ;
         "These nurseries focus on cultivating a wide range of plant species, including ornamentals, fruit trees, and shrubs, typically for landscaping, reforestation, or ornamental purposes."@en .
 
 luc:protected_landscape a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for landscape conservation and recreation. An area of land where the interaction of people and nature over time has produced a distinct character with significant aesthetic, cultural or ecological value, and often high biodiversity."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -694,7 +694,7 @@ luc:stormwater_management a skos:Concept ;
     skos:prefLabel "Stormwater management"@en .
 
 luc:strict_nature_res a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for science. An area of land possessing outstanding or representative ecosystems, geological or physiological features or species, which is available primarily for scientific research and/or environmental monitoring."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -798,7 +798,7 @@ luc:water_treatment_wetland a skos:Concept ;
     skos:prefLabel "Water treatment – wetland"@en .
 
 luc:wilderness a skos:Concept ;
-    dcterms:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
+    dct:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for wilderness protection. A large area of unmodified or slightly modified land, retaining its natural character and influence, without permanent or significant habitation, which is protected and managed so as to preserve its natural condition."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -817,34 +817,34 @@ lu_person:kingi_tawhiao a foaf:Person ;
     foaf:name "Kīngi Tāwhiao"@mi,
         "Tūkaroto Matutaera Pōtatau Te Wherowhero Tāwhiao"@mi .
 
-lu_proverb:kotahi_te_aho a dcterms:BibliographicResource ;
-    dcterms:creator lu_person:kingi_tawhiao ;
-    dcterms:description "One strand of flax is easy to break, but many strands together will stand strong."@en,
+lu_proverb:kotahi_te_aho a dct:BibliographicResource ;
+    dct:creator lu_person:kingi_tawhiao ;
+    dct:description "One strand of flax is easy to break, but many strands together will stand strong."@en,
         "Kotahi te aho ka whati, ki te kāpuia e kore e whati."@mi .
 
 lus:nzlum0.4.0.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat lus:nzlum0.4.0.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat lus:nzlum0.4.0.jsonld,
         lus:nzlum0.4.0.rdf,
         lus:nzlum0.4.0.ttl .
 
 lus:nzlum0.4.0.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic lus:nzlum0.4.0 .
 
 lus:nzlum0.4.0.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic lus:nzlum0.4.0 .
 
 lus:nzlum0.4.0.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic lus:nzlum0.4.0 .
 
-lus:nzlum0.4.1 a skos:ConceptScheme ;
-    dcterms:created "2026-10-29"^^xsd:date ;
-    dcterms:isVersionOf lus:nzlum ;
-    owl:versionInfo "0.4.1" ;
-    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. No codes, labels or definitions change."@en ;
+lus:nzlum0.5.0 a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:isVersionOf lus:nzlum ;
+    owl:versionInfo "0.5.0" ;
+    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
     skos:hasTopConcept luc:built_environment,
         luc:conservation,
         luc:production_agriculture_plantations ;
@@ -863,9 +863,9 @@ ns1:nzsluc a doap:GitRepository ;
     doap:browse ns1:nzsluc .
 
 lus:nzlum0.3.0 a skos:ConceptScheme ;
-    dcterms:isReplacedBy lus:nzlum0.4.0 ;
-    dcterms:isVersionOf lus:nzlum ;
-    dcterms:issued "2025-06-30"^^xsd:date ;
+    dct:isReplacedBy lus:nzlum0.4.0 ;
+    dct:isVersionOf lus:nzlum ;
+    dct:issued "2025-06-30"^^xsd:date ;
     owl:versionInfo "0.3.0" ;
     skos:hasTopConcept luc:built_environment,
         luc:conservation,
@@ -899,11 +899,11 @@ luc:unused_and_transitioning a skos:Concept ;
     lu:colour "#C8C69F" .
 
 lus:nzlum a skos:ConceptScheme ;
-    dcterms:hasVersion lus:nzlum0.3.0,
+    dct:hasVersion lus:nzlum0.3.0,
         lus:nzlum0.4.0,
-        lus:nzlum0.4.1 ;
-    dcterms:relation lu_proverb:kotahi_te_aho ;
-    dcterms:title "New Zealand Land Use and Management classification system"@en ;
+        lus:nzlum0.5.0 ;
+    dct:relation lu_proverb:kotahi_te_aho ;
+    dct:title "New Zealand Land Use and Management classification system"@en ;
     doap:repository ns1:nzsluc ;
     foaf:homepage <https://nzlum.landcareresearch.co.nz/> .
 
@@ -1224,9 +1224,9 @@ luc:production_agriculture_plantations a skos:Concept ;
     skos:usageNote "Fallow or ploughed land should be assigned to the most likely land use based on the dominant activity conducted in comparable nearby areas or other available evidence. Fallow or ploughed land should be allocated to the relevant pasture, cropping or horticultural class (rather than using land in transition). The fallow or ploughed status should be recorded in the management field."@en .
 
 lus:nzlum0.4.0 a skos:ConceptScheme ;
-    dcterms:isVersionOf lus:nzlum ;
-    dcterms:issued "2026-02-13"^^xsd:date ;
-    dcterms:replaces lus:nzlum0.3.0 ;
+    dct:isVersionOf lus:nzlum ;
+    dct:issued "2026-02-13"^^xsd:date ;
+    dct:replaces lus:nzlum0.3.0 ;
     owl:versionInfo "0.4.0" ;
     skos:hasTopConcept luc:built_environment,
         luc:conservation,

@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "doap": "http://usefulinc.com/ns/doap#",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu_proverb": "https://nzlum.landcareresearch.co.nz/landuse/doc/proverb/",
@@ -11,7 +11,7 @@
     {
       "@id": "lus:nzlum",
       "@type": "skos:ConceptScheme",
-      "dcterms:hasVersion": [
+      "dct:hasVersion": [
         {
           "@id": "lus:nzlum0.3.0"
         },
@@ -19,13 +19,13 @@
           "@id": "lus:nzlum0.4.0"
         },
         {
-          "@id": "lus:nzlum0.4.1"
+          "@id": "lus:nzlum0.5.0"
         }
       ],
-      "dcterms:relation": {
+      "dct:relation": {
         "@id": "lu_proverb:kotahi_te_aho"
       },
-      "dcterms:title": {
+      "dct:title": {
         "@language": "en",
         "@value": "New Zealand Land Use and Management classification system"
       },
@@ -42,8 +42,8 @@
     {
       "@id": "lus:nzlum.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "lus:nzlum.jsonld"
         },
@@ -58,7 +58,7 @@
     {
       "@id": "lus:nzlum.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum"
       }
@@ -66,7 +66,7 @@
     {
       "@id": "lus:nzlum.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum"
       }
@@ -74,26 +74,26 @@
     {
       "@id": "lus:nzlum.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "lus:nzlum"
       }
     },
     {
       "@id": "lus:nzlum0.3.0",
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       }
     },
     {
       "@id": "lus:nzlum0.4.0",
-      "dcterms:isVersionOf": {
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       }
     },
     {
-      "@id": "lus:nzlum0.4.1",
-      "dcterms:isVersionOf": {
+      "@id": "lus:nzlum0.5.0",
+      "dct:isVersionOf": {
         "@id": "lus:nzlum"
       }
     }

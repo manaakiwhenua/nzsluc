@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
@@ -8,21 +8,21 @@ luc:commercial skos:notation "3.3.0" ;
     skos:prefLabel "Commercial"@en .
 
 luc:entertainment.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:entertainment.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:entertainment.jsonld,
         luc:entertainment.rdf,
         luc:entertainment.ttl .
 
 luc:entertainment.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:entertainment .
 
 luc:entertainment.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:entertainment .
 
 luc:entertainment.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:entertainment .
 
 luc:entertainment a skos:Concept ;

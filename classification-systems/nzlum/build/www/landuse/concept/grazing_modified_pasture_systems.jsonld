@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
@@ -60,11 +60,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Land under pasture at the time of mapping may be in a rotation system, so that at another time the same area may be, for example, under cropping."
+          "@value": "Dairy support is land that is used to support non-lactating dairy stock (dry cows, heifers and calves). It will include any feed required, and will often include winter crops and potentially summer crops (location/irrigation dependent), along with cereal crops, such as maize, barley, and wheat. It can also include feed that is cut and carried to the milking platform. Dairy support land that is not actively used for grazing should be classified as an arable use."
         },
         {
           "@language": "en",
-          "@value": "Dairy support is land that is used to support non-lactating dairy stock (dry cows, heifers and calves). It will include any feed required, and will often include winter crops and potentially summer crops (location/irrigation dependent), along with cereal crops, such as maize, barley, and wheat. It can also include feed that is cut and carried to the milking platform. Dairy support land that is not actively used for grazing should be classified as an arable use."
+          "@value": "Land under pasture at the time of mapping may be in a rotation system, so that at another time the same area may be, for example, under cropping."
         }
       ],
       "skos:usageNote": {
@@ -75,8 +75,8 @@
     {
       "@id": "luc:grazing_modified_pasture_systems.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:grazing_modified_pasture_systems.jsonld"
         },
@@ -91,7 +91,7 @@
     {
       "@id": "luc:grazing_modified_pasture_systems.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:grazing_modified_pasture_systems"
       }
@@ -99,7 +99,7 @@
     {
       "@id": "luc:grazing_modified_pasture_systems.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:grazing_modified_pasture_systems"
       }
@@ -107,7 +107,7 @@
     {
       "@id": "luc:grazing_modified_pasture_systems.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:grazing_modified_pasture_systems"
       }

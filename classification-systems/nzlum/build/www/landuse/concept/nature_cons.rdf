@@ -1,84 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.ttl">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
-        <dcterms:format>text/turtle</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.jsonld">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
-        <dcterms:format>application/ld+json</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.rdf">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
-        <dcterms:format>application/rdf+xml</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-  </foaf:Document>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation">
+    <skos:notation>1.0.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Conservation and Minimal Use</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/habitat_or_species_management">
+    <skos:notation>1.1.5</skos:notation>
+    <skos:prefLabel xml:lang="en">Habitat or species management area</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/national_park">
+    <skos:notation>1.1.3</skos:notation>
+    <skos:prefLabel xml:lang="en">National Park</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_feature_protection">
+    <skos:notation>1.1.4</skos:notation>
+    <skos:prefLabel xml:lang="en">Natural feature protection</skos:prefLabel>
+  </rdf:Description>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
+    <skos:definition xml:lang="en">Nature conservation classes are determined by the classification scheme adopted for the Protected Areas Network of New Zealand (PAN-NZ).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/habitat_or_species_management"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/national_park"/>
+    <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_feature_protection"/>
     <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/strict_nature_res">
-        <skos:prefLabel xml:lang="en">Strict nature reserve</skos:prefLabel>
-        <skos:notation>1.1.1</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/habitat_or_species_management">
-        <skos:prefLabel xml:lang="en">Habitat or species management area</skos:prefLabel>
-        <skos:notation>1.1.5</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/other_conserved_area">
+        <skos:notation>1.1.7</skos:notation>
+        <skos:prefLabel xml:lang="en">Other conserved area</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:narrower>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/protected_landscape">
-        <skos:prefLabel xml:lang="en">Protected landscape</skos:prefLabel>
         <skos:notation>1.1.6</skos:notation>
+        <skos:prefLabel xml:lang="en">Protected landscape</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/other_conserved_area">
-        <skos:prefLabel xml:lang="en">Other conserved area</skos:prefLabel>
-        <skos:notation>1.1.7</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/national_park">
-        <skos:prefLabel xml:lang="en">National Park</skos:prefLabel>
-        <skos:notation>1.1.3</skos:notation>
-      </rdf:Description>
-    </skos:narrower>
-    <skos:narrower>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_feature_protection">
-        <skos:prefLabel xml:lang="en">Natural feature protection</skos:prefLabel>
-        <skos:notation>1.1.4</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/strict_nature_res">
+        <skos:notation>1.1.1</skos:notation>
+        <skos:prefLabel xml:lang="en">Strict nature reserve</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:narrower>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/wilderness">
-        <skos:prefLabel xml:lang="en">Wilderness area</skos:prefLabel>
         <skos:notation>1.1.2</skos:notation>
+        <skos:prefLabel xml:lang="en">Wilderness area</skos:prefLabel>
       </rdf:Description>
     </skos:narrower>
     <skos:notation>1.1.0</skos:notation>
-    <skos:definition xml:lang="en">Nature conservation classes are determined by the classification scheme adopted for the Protected Areas Network of New Zealand (PAN-NZ).</skos:definition>
     <skos:prefLabel xml:lang="en">Nature conservation</skos:prefLabel>
-    <skos:broader>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation">
-        <skos:prefLabel xml:lang="en">Conservation and Minimal Use</skos:prefLabel>
-        <skos:notation>1.0.0</skos:notation>
-      </rdf:Description>
-    </skos:broader>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.html"/>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
   </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
+  </foaf:Document>
 </rdf:RDF>

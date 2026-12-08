@@ -1,5 +1,5 @@
 VERSION = 0.4.0
-VERSIONS = 0.3.0 0.4.0 0.4.1
+VERSIONS = 0.3.0 0.4.0 0.5.0
 SCHEME = https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum$(VERSION)
 DATA = rdf/scheme.ttl rdf/$(VERSION)/concepts*.ttl
 BUILD = build

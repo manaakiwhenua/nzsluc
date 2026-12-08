@@ -1,5 +1,5 @@
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,21 +15,21 @@ com:cotton skos:notation "cotton"@en .
 com:cotton_seed skos:notation "cotton seed"@en .
 
 com:crop.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat com:crop.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat com:crop.jsonld,
         com:crop.rdf,
         com:crop.ttl .
 
 com:crop.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic com:crop .
 
 com:crop.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic com:crop .
 
 com:crop.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic com:crop .
 
 com:essential_oil_crops skos:notation "essential oil crops"@en .
@@ -60,7 +60,7 @@ com:tobacco skos:notation "tobacco" .
 
 com:wasabi skos:notation "wasabi" .
 
-lus:commodities dcterms:title "NZLUM commodities"@en .
+lus:commodities dct:title "NZLUM commodities"@en .
 
 com:crop a skos:Collection ;
     skos:inScheme lus:commodities ;

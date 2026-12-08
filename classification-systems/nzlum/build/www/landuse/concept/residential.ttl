@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -18,21 +18,21 @@ luc:medium_density_residential skos:notation "3.1.2" ;
     skos:prefLabel "Medium-density residential"@en .
 
 luc:residential.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:residential.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:residential.jsonld,
         luc:residential.rdf,
         luc:residential.ttl .
 
 luc:residential.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:residential .
 
 luc:residential.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:residential .
 
 luc:residential.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:residential .
 
 luc:rural_residential skos:notation "3.1.4" ;

@@ -1,25 +1,25 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 luc:hydroelectricity_generation.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:hydroelectricity_generation.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:hydroelectricity_generation.jsonld,
         luc:hydroelectricity_generation.rdf,
         luc:hydroelectricity_generation.ttl .
 
 luc:hydroelectricity_generation.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:hydroelectricity_generation .
 
 luc:hydroelectricity_generation.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:hydroelectricity_generation .
 
 luc:hydroelectricity_generation.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:hydroelectricity_generation .
 
 luc:utilities skos:notation "3.5.0" ;

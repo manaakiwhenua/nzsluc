@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
@@ -27,21 +27,21 @@ luc:ground_water skos:notation "1.3.2" ;
     skos:prefLabel "Ground water"@en .
 
 luc:minimal_use_relatively_natural.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat luc:minimal_use_relatively_natural.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat luc:minimal_use_relatively_natural.jsonld,
         luc:minimal_use_relatively_natural.rdf,
         luc:minimal_use_relatively_natural.ttl .
 
 luc:minimal_use_relatively_natural.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic luc:minimal_use_relatively_natural .
 
 luc:minimal_use_relatively_natural.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic luc:minimal_use_relatively_natural .
 
 luc:minimal_use_relatively_natural.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic luc:minimal_use_relatively_natural .
 
 luc:production_from_indigenous_vegetation skos:notation "1.3.4" ;

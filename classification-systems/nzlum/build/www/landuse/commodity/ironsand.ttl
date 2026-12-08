@@ -1,5 +1,5 @@
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -8,24 +8,24 @@ com:mines skos:member com:ironsand ;
     skos:prefLabel "Mines"@en .
 
 com:ironsand.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat com:ironsand.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat com:ironsand.jsonld,
         com:ironsand.rdf,
         com:ironsand.ttl .
 
 com:ironsand.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic com:ironsand .
 
 com:ironsand.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic com:ironsand .
 
 com:ironsand.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic com:ironsand .
 
-lus:commodities dcterms:title "NZLUM commodities"@en .
+lus:commodities dct:title "NZLUM commodities"@en .
 
 com:ironsand a skos:Concept ;
     skos:inScheme lus:commodities ;

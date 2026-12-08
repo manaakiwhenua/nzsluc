@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -48,8 +48,8 @@
     {
       "@id": "luc:wastewater_treatment_land_application.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:wastewater_treatment_land_application.jsonld"
         },
@@ -64,7 +64,7 @@
     {
       "@id": "luc:wastewater_treatment_land_application.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:wastewater_treatment_land_application"
       }
@@ -72,7 +72,7 @@
     {
       "@id": "luc:wastewater_treatment_land_application.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:wastewater_treatment_land_application"
       }
@@ -80,7 +80,7 @@
     {
       "@id": "luc:wastewater_treatment_land_application.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:wastewater_treatment_land_application"
       }

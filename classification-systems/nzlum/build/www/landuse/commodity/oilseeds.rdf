@@ -1,59 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.rdf">
-    <foaf:primaryTopic>
-      <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds">
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/canola"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/sunflower"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/chia"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mustard"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/safflower"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/flaxseed"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/soybeans"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/peanuts"/>
-        <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/sesame"/>
-        <skos:prefLabel xml:lang="en">Oilseeds</skos:prefLabel>
-        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/commodities"/>
-        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.html"/>
-      </skos:Collection>
-    </foaf:primaryTopic>
-    <dcterms:format>application/rdf+xml</dcterms:format>
-  </foaf:Document>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.html">
-    <dcterms:format>text/html</dcterms:format>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.ttl">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds"/>
-        <dcterms:format>text/turtle</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.jsonld">
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds"/>
-        <dcterms:format>application/ld+json</dcterms:format>
-      </foaf:Document>
-    </dcterms:hasFormat>
-    <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.rdf"/>
-  </foaf:Document>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/peanuts">
-    <skos:notation>peanuts</skos:notation>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/canola">
+    <skos:notation>canola</skos:notation>
   </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/safflower">
-    <skos:notation>safflower</skos:notation>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/soybeans">
-    <skos:notation>soybeans</skos:notation>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/commodities">
-    <dcterms:title xml:lang="en">NZLUM commodities</dcterms:title>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/sunflower">
-    <skos:notation>sunflower</skos:notation>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/chia">
+    <skos:notation>chia</skos:notation>
   </rdf:Description>
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/flaxseed">
     <skos:notation>flaxseed</skos:notation>
@@ -61,13 +17,61 @@
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mustard">
     <skos:notation>mustard </skos:notation>
   </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/sesame">
-    <skos:notation>sesame</skos:notation>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/canola">
-    <skos:notation>canola</skos:notation>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/chia">
-    <skos:notation>chia</skos:notation>
-  </rdf:Description>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds">
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/commodities">
+        <dct:title xml:lang="en">NZLUM commodities</dct:title>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/canola"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/chia"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/flaxseed"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mustard"/>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/peanuts">
+        <skos:notation>peanuts</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/safflower">
+        <skos:notation>safflower</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/sesame">
+        <skos:notation>sesame</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/soybeans">
+        <skos:notation>soybeans</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/sunflower">
+        <skos:notation>sunflower</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Oilseeds</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/oilseeds"/>
+  </foaf:Document>
 </rdf:RDF>

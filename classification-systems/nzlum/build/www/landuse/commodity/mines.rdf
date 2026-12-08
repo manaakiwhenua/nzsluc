@@ -1,48 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dct="http://purl.org/dc/terms/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/alumina">
+    <skos:notation>alumina</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/aluminium">
+    <skos:notation>aluminium</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/bauxite">
+    <skos:notation>bauxite</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal">
+    <skos:notation>coal</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal_black">
+    <skos:notation>coal_black </skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal_brown">
+    <skos:notation>coal_brown </skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/copper">
+    <skos:notation>copper</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/diamonds_rough">
+    <skos:notation>diamonds_rough </skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/gold">
+    <skos:notation>gold</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/iron_ore">
+    <skos:notation>iron_ore</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/ironsand">
+    <skos:notation>ironsand</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/lead">
+    <skos:notation>lead</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/metal">
+    <skos:notation>metal</skos:notation>
+  </rdf:Description>
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mineral_sands">
     <skos:notation>mineral_sands </skos:notation>
   </rdf:Description>
   <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines">
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/zeolite">
-        <skos:notation>zeolite</skos:notation>
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/commodities">
+        <dct:title xml:lang="en">NZLUM commodities</dct:title>
       </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/uranium">
-        <skos:notation>uranium</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/ironsand">
-        <skos:notation>ironsand</skos:notation>
-      </rdf:Description>
-    </skos:member>
+    </skos:inScheme>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/alumina"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/aluminium"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/bauxite"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal_black"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal_brown"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/copper"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/diamonds_rough"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/gold"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/iron_ore"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/ironsand"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/lead"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/metal"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mineral_sands"/>
     <skos:member>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/nickel">
         <skos:notation>nickel</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/zinc">
-        <skos:notation>zinc</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/shingle">
-        <skos:notation>shingle</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mineral_sands"/>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/metal">
-        <skos:notation>metal</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:member>
@@ -51,43 +78,13 @@
       </rdf:Description>
     </skos:member>
     <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/copper">
-        <skos:notation>copper</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/salt">
+        <skos:notation>salt</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/alumina">
-        <skos:notation>alumina</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/iron_ore">
-        <skos:notation>iron_ore</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/aluminium">
-        <skos:notation>aluminium</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal_brown">
-        <skos:notation>coal_brown </skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/bauxite">
-        <skos:notation>bauxite</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/stone">
-        <skos:notation>stone</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/gold">
-        <skos:notation>gold</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/shingle">
+        <skos:notation>shingle</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:member>
@@ -96,55 +93,45 @@
       </rdf:Description>
     </skos:member>
     <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/salt">
-        <skos:notation>salt</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/stone">
+        <skos:notation>stone</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/diamonds_rough">
-        <skos:notation>diamonds_rough </skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/uranium">
+        <skos:notation>uranium</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal_black">
-        <skos:notation>coal_black </skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/zeolite">
+        <skos:notation>zeolite</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/coal">
-        <skos:notation>coal</skos:notation>
-      </rdf:Description>
-    </skos:member>
-    <skos:member>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/lead">
-        <skos:notation>lead</skos:notation>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/zinc">
+        <skos:notation>zinc</skos:notation>
       </rdf:Description>
     </skos:member>
     <skos:prefLabel xml:lang="en">Mines</skos:prefLabel>
-    <skos:inScheme>
-      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/commodities">
-        <dcterms:title xml:lang="en">NZLUM commodities</dcterms:title>
-      </rdf:Description>
-    </skos:inScheme>
     <foaf:isPrimaryTopicOf>
       <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.html">
-        <dcterms:format>text/html</dcterms:format>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.ttl"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.jsonld"/>
-        <dcterms:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.rdf"/>
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.ttl"/>
       </foaf:Document>
     </foaf:isPrimaryTopicOf>
   </skos:Collection>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.rdf">
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.jsonld">
+    <dct:format>application/ld+json</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines"/>
-    <dcterms:format>application/rdf+xml</dcterms:format>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines"/>
   </foaf:Document>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.ttl">
+    <dct:format>text/turtle</dct:format>
     <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines"/>
-    <dcterms:format>text/turtle</dcterms:format>
-  </foaf:Document>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines.jsonld">
-    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/commodity/mines"/>
-    <dcterms:format>application/ld+json</dcterms:format>
   </foaf:Document>
 </rdf:RDF>

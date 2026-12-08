@@ -1,6 +1,6 @@
 {
   "@context": {
-    "dcterms": "http://purl.org/dc/terms/",
+    "dct": "http://purl.org/dc/terms/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
     "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
@@ -109,8 +109,8 @@
     {
       "@id": "luc:production_agriculture_plantations.html",
       "@type": "foaf:Document",
-      "dcterms:format": "text/html",
-      "dcterms:hasFormat": [
+      "dct:format": "text/html",
+      "dct:hasFormat": [
         {
           "@id": "luc:production_agriculture_plantations.jsonld"
         },
@@ -125,7 +125,7 @@
     {
       "@id": "luc:production_agriculture_plantations.jsonld",
       "@type": "foaf:Document",
-      "dcterms:format": "application/ld+json",
+      "dct:format": "application/ld+json",
       "foaf:primaryTopic": {
         "@id": "luc:production_agriculture_plantations"
       }
@@ -133,7 +133,7 @@
     {
       "@id": "luc:production_agriculture_plantations.rdf",
       "@type": "foaf:Document",
-      "dcterms:format": "application/rdf+xml",
+      "dct:format": "application/rdf+xml",
       "foaf:primaryTopic": {
         "@id": "luc:production_agriculture_plantations"
       }
@@ -141,7 +141,7 @@
     {
       "@id": "luc:production_agriculture_plantations.ttl",
       "@type": "foaf:Document",
-      "dcterms:format": "text/turtle",
+      "dct:format": "text/turtle",
       "foaf:primaryTopic": {
         "@id": "luc:production_agriculture_plantations"
       }
@@ -191,7 +191,7 @@
       }
     },
     {
-      "@id": "lus:nzlum0.4.1",
+      "@id": "lus:nzlum0.5.0",
       "skos:hasTopConcept": {
         "@id": "luc:production_agriculture_plantations"
       }

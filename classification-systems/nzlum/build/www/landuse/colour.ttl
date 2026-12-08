@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -7,21 +7,21 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 lu:colour.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat lu:colour.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat lu:colour.jsonld,
         lu:colour.rdf,
         lu:colour.ttl .
 
 lu:colour.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic lu:colour .
 
 lu:colour.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic lu:colour .
 
 lu:colour.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic lu:colour .
 
 lu:colour a owl:DatatypeProperty ;

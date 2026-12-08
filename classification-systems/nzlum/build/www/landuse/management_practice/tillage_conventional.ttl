@@ -1,4 +1,4 @@
-@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
 @prefix mgmt: <https://nzlum.landcareresearch.co.nz/landuse/management_practice/> .
@@ -8,24 +8,24 @@ mgmt:crop skos:member mgmt:tillage_conventional ;
     skos:prefLabel "Crop"@en .
 
 mgmt:tillage_conventional.html a foaf:Document ;
-    dcterms:format "text/html" ;
-    dcterms:hasFormat mgmt:tillage_conventional.jsonld,
+    dct:format "text/html" ;
+    dct:hasFormat mgmt:tillage_conventional.jsonld,
         mgmt:tillage_conventional.rdf,
         mgmt:tillage_conventional.ttl .
 
 mgmt:tillage_conventional.jsonld a foaf:Document ;
-    dcterms:format "application/ld+json" ;
+    dct:format "application/ld+json" ;
     foaf:primaryTopic mgmt:tillage_conventional .
 
 mgmt:tillage_conventional.rdf a foaf:Document ;
-    dcterms:format "application/rdf+xml" ;
+    dct:format "application/rdf+xml" ;
     foaf:primaryTopic mgmt:tillage_conventional .
 
 mgmt:tillage_conventional.ttl a foaf:Document ;
-    dcterms:format "text/turtle" ;
+    dct:format "text/turtle" ;
     foaf:primaryTopic mgmt:tillage_conventional .
 
-lus:management_practices dcterms:title "NZLUM management practices"@en .
+lus:management_practices dct:title "NZLUM management practices"@en .
 
 mgmt:tillage_conventional a skos:Concept ;
     skos:inScheme lus:management_practices ;
