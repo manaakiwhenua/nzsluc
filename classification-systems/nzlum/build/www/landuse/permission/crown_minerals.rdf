@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals">
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions">
+        <dct:title xml:lang="en">NZLUM permissions</dct:title>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit">
+        <skos:notation>minerals permit</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit_exploration">
+        <skos:notation>minerals permit exploration</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit_mining">
+        <skos:notation>minerals permit mining</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/minerals_permit_prospecting">
+        <skos:notation>minerals permit prospecting</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit">
+        <skos:notation>petroleum permit</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit_exploration">
+        <skos:notation>petroleum permit exploration</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/petroleum_permit_mining">
+        <skos:notation>petroleum permit mining</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Crown minerals</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/crown_minerals"/>
+  </foaf:Document>
+</rdf:RDF>

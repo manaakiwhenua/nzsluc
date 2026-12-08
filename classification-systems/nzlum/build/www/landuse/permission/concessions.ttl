@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:concession skos:notation "concession" .
+
+perm:concession_grazing skos:notation "concession grazing" .
+
+perm:concessions.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:concessions.jsonld,
+        perm:concessions.rdf,
+        perm:concessions.ttl .
+
+perm:concessions.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:concessions .
+
+perm:concessions.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:concessions .
+
+perm:concessions.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:concessions .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:concessions a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:concession,
+        perm:concession_grazing ;
+    skos:prefLabel "Concessions"@en ;
+    foaf:isPrimaryTopicOf perm:concessions.html .
+

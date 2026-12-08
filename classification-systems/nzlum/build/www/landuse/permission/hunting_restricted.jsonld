@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:hunting",
+      "skos:notation": "hunting"
+    },
+    {
+      "@id": "perm:hunting_areas",
+      "skos:member": {
+        "@id": "perm:hunting_restricted"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Hunting areas"
+      }
+    },
+    {
+      "@id": "perm:hunting_restricted",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:hunting_restricted.html"
+      },
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A restricted hunting area on public conservation land: hunting requires a specific permit for that area (for example a small game or ballot permit) rather than the open area hunting permit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting restricted",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas. Restricted does not mean prohibited."
+      }
+    },
+    {
+      "@id": "perm:hunting_restricted.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:hunting_restricted.jsonld"
+        },
+        {
+          "@id": "perm:hunting_restricted.rdf"
+        },
+        {
+          "@id": "perm:hunting_restricted.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:hunting_restricted.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting_restricted"
+      }
+    },
+    {
+      "@id": "perm:hunting_restricted.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting_restricted"
+      }
+    },
+    {
+      "@id": "perm:hunting_restricted.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting_restricted"
+      }
+    }
+  ]
+}

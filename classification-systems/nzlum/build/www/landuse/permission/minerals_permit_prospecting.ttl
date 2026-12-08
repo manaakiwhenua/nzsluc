@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:crown_minerals skos:member perm:minerals_permit_prospecting ;
+    skos:prefLabel "Crown minerals"@en .
+
+perm:minerals_permit skos:notation "minerals permit" .
+
+perm:minerals_permit_prospecting.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:minerals_permit_prospecting.jsonld,
+        perm:minerals_permit_prospecting.rdf,
+        perm:minerals_permit_prospecting.ttl .
+
+perm:minerals_permit_prospecting.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:minerals_permit_prospecting .
+
+perm:minerals_permit_prospecting.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:minerals_permit_prospecting .
+
+perm:minerals_permit_prospecting.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:minerals_permit_prospecting .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:minerals_permit_prospecting a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals prospecting permit: identifying land likely to contain mineral deposits, by low-impact methods such as geological mapping, sampling and aerial survey."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit prospecting" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits."@en ;
+    foaf:isPrimaryTopicOf perm:minerals_permit_prospecting.html .
+

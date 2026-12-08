@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:concession",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:concession.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A concession under Part 3B of the Conservation Act 1987: a lease, licence, permit or easement granting a right to carry out an activity on public conservation land; the activity is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "concession",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation concessions. Covers activities such as grazing, guiding, filming, telecommunications and ski areas."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a specific term where one exists."
+      }
+    },
+    {
+      "@id": "perm:concession.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:concession.jsonld"
+        },
+        {
+          "@id": "perm:concession.rdf"
+        },
+        {
+          "@id": "perm:concession.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:concession.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:concession"
+      }
+    },
+    {
+      "@id": "perm:concession.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:concession"
+      }
+    },
+    {
+      "@id": "perm:concession.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:concession"
+      }
+    },
+    {
+      "@id": "perm:concessions",
+      "skos:member": {
+        "@id": "perm:concession"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Concessions"
+      }
+    }
+  ]
+}

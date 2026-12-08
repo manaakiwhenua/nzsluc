@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas">
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions">
+        <dct:title xml:lang="en">NZLUM permissions</dct:title>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary">
+        <skos:notation>fishing customary</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary_mataitai">
+        <skos:notation>fishing customary mātaitai</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary_taiapure">
+        <skos:notation>fishing customary taiāpure</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_no_take">
+        <skos:notation>fishing no-take</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Fishing areas</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas"/>
+  </foaf:Document>
+</rdf:RDF>

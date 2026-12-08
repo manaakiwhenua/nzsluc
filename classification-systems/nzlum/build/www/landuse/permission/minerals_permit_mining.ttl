@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:crown_minerals skos:member perm:minerals_permit_mining ;
+    skos:prefLabel "Crown minerals"@en .
+
+perm:minerals_permit skos:notation "minerals permit" .
+
+perm:minerals_permit_mining.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:minerals_permit_mining.jsonld,
+        perm:minerals_permit_mining.rdf,
+        perm:minerals_permit_mining.ttl .
+
+perm:minerals_permit_mining.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:minerals_permit_mining .
+
+perm:minerals_permit_mining.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:minerals_permit_mining .
+
+perm:minerals_permit_mining.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:minerals_permit_mining .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:minerals_permit_mining a skos:Concept ;
+    skos:broader perm:minerals_permit ;
+    skos:definition "A minerals mining permit: extracting Crown-owned minerals."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "minerals permit mining" ;
+    skos:scopeNote "Source: New Zealand Petroleum and Minerals minerals permits. Land that is actually being mined is classified as a mining land use; land within the permit that is not being mined is not."@en ;
+    foaf:isPrimaryTopicOf perm:minerals_permit_mining.html .
+

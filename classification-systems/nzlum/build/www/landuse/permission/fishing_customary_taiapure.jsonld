@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:fishing_areas",
+      "skos:member": {
+        "@id": "perm:fishing_customary_taiapure"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Fishing areas"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary",
+      "skos:notation": "fishing customary"
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:fishing_customary_taiapure.html"
+      },
+      "skos:broader": {
+        "@id": "perm:fishing_customary"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A taiāpure (local fishery): an estuarine or coastal area of special significance to iwi or hapū, managed by a committee that may recommend regulations for fishing within it."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing customary taiāpure",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Fisheries New Zealand customary fisheries management areas."
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:fishing_customary_taiapure.jsonld"
+        },
+        {
+          "@id": "perm:fishing_customary_taiapure.rdf"
+        },
+        {
+          "@id": "perm:fishing_customary_taiapure.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:fishing_customary_taiapure"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:fishing_customary_taiapure"
+      }
+    },
+    {
+      "@id": "perm:fishing_customary_taiapure.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:fishing_customary_taiapure"
+      }
+    }
+  ]
+}

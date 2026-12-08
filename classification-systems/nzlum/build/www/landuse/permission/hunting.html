@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>hunting · NZLUM</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/landuse/nzlum-ld.css">
+<link rel="canonical" href="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting">
+<link rel="alternate" type="text/turtle" href="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting.ttl" title="Turtle">
+<link rel="alternate" type="application/ld+json" href="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting.jsonld" title="JSON-LD">
+<link rel="alternate" type="application/rdf+xml" href="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting.rdf" title="RDF/XML">
+<script type="application/ld+json">{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:hunting",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:hunting.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Hunting is permitted; the type of hunting area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "hunting",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."
+      }
+    },
+    {
+      "@id": "perm:hunting.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:hunting.jsonld"
+        },
+        {
+          "@id": "perm:hunting.rdf"
+        },
+        {
+          "@id": "perm:hunting.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:hunting.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting"
+      }
+    },
+    {
+      "@id": "perm:hunting.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting"
+      }
+    },
+    {
+      "@id": "perm:hunting.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:hunting"
+      }
+    },
+    {
+      "@id": "perm:hunting_areas",
+      "skos:member": {
+        "@id": "perm:hunting"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Hunting areas"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-classes)"><h1>hunting</h1><div><span class="chip code">hunting</span><span class="chip kind" style="--k:var(--c-classes)">skos:Concept</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/permission/hunting</p></div><h2>Definition</h2><blockquote>Hunting is permitted; the type of hunting area is not specified.</blockquote><h2>Scope note</h2><blockquote>Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html).</blockquote><h2>Usage note</h2><blockquote>Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission.</blockquote><h2>Hierarchy</h2><dl><dt>Member of</dt><dd><a href="/landuse/permission/hunting_areas">Hunting areas</a></dd></dl><h2>In scheme</h2><ul class="plain"><li><a href="/landuse/scheme/permissions">NZLUM permissions</a></li></ul><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/permission/hunting.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/permission/hunting.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/permission/hunting.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+</body>
+</html>

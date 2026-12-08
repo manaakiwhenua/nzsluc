@@ -434,9 +434,9 @@ class Exporter:
 
 CSS = """
 :root{--fg:#1b1b1b;--bg:#fff;--muted:#5c5c5c;--line:#d9d9d9;--accent:#0b5d3b;--chip:#eef3f0;--card:#fafafa;--zebra:#f4f6f5;--warn:#fff4e5;--warnline:#e0a04f;
-  --c-classes:#2f7d4f;--c-commodity:#c47f17;--c-mgmt:#3b6fb6;--c-water:#2a9db5;--c-other:#8a8a8a;--c-scheme:#6b4fa0;--c-collection:#b0541c}
+  --c-classes:#2f7d4f;--c-commodity:#c47f17;--c-mgmt:#3b6fb6;--c-permission:#a0366b;--c-water:#2a9db5;--c-other:#8a8a8a;--c-scheme:#6b4fa0;--c-collection:#b0541c}
 @media (prefers-color-scheme:dark){:root{--fg:#e8e8e8;--bg:#161616;--muted:#a3a3a3;--line:#3a3a3a;--accent:#7fd1a6;--chip:#22302a;--card:#1d1d1d;--zebra:#1f2422;--warn:#3a2d16;--warnline:#9a6a1f;
-  --c-classes:#5fbf85;--c-commodity:#e0a040;--c-mgmt:#6f9fe0;--c-water:#5cc3d8;--c-other:#9a9a9a;--c-scheme:#a98be0;--c-collection:#e08a55}}
+  --c-classes:#5fbf85;--c-commodity:#e0a040;--c-mgmt:#6f9fe0;--c-permission:#d978a8;--c-water:#5cc3d8;--c-other:#9a9a9a;--c-scheme:#a98be0;--c-collection:#e08a55}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 .wrap{max-width:62rem;margin:0 auto;padding:0 16px}main{padding:.5rem 0 4rem}
@@ -469,7 +469,7 @@ blockquote{margin:.3rem 0 .8rem;padding:.2rem .9rem;border-left:3px solid var(--
 .card{border:1px solid var(--line);border-left:.45rem solid var(--c,var(--accent));border-radius:.6rem;padding:1rem 1.25rem 1.1rem;margin:1.4rem 0;background:var(--card)}
 .card>h2{margin:0 0 .7rem;border:0;padding:0;font-size:1.35rem;display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
 .card>h2 a{color:var(--c,var(--accent))}.card>p{margin:.2rem 0 .8rem}
-.card-classes{--c:var(--c-classes)}.card-commodity{--c:var(--c-commodity)}.card-mgmt{--c:var(--c-mgmt)}
+.card-classes{--c:var(--c-classes)}.card-commodity{--c:var(--c-commodity)}.card-mgmt{--c:var(--c-mgmt)}.card-permission{--c:var(--c-permission)}
 .card-water{--c:var(--c-water)}.card-other{--c:var(--c-other)}.card-schemes{--c:var(--c-scheme)}
 /* collapsible groups */
 details{margin:.35rem 0;border:1px solid var(--line);border-radius:.45rem;background:var(--bg)}
@@ -931,7 +931,7 @@ class HtmlWriter:
             colls = sorted((c for c in G.subjects(SKOS.inScheme, scheme) if is_a(G, c, SKOS.Collection)),
                            key=lambda c: str(label_of(G, c, self.base)))
             local = rel_path(scheme, self.base).split("/")[-1]
-            card = {"commodities": "card-commodity", "management_practices": "card-mgmt", "water_features": "card-water"}.get(local, "card-other")
+            card = {"commodities": "card-commodity", "management_practices": "card-mgmt", "permissions": "card-permission", "water_features": "card-water"}.get(local, "card-other")
             how = f"{len(concepts)} terms in {len(colls)} collections" if colls else f"{len(concepts)} terms"
             body += f'<section class="card {card}"><h2>{self.ref(scheme)} <span class="n">{how}</span></h2>'
             if colls:

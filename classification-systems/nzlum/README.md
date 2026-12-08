@@ -62,6 +62,7 @@ Potential attributes could include the following.
 
 - **Commodities**  (as in ALUM): captures information about crops and livestock that allows for further distinction within a land-use class and may be useful in the context of biosecurity, economic modelling, nutrient modelling, greenhouse gas estimation, site-selection, etc.
 - **Management practices** (as in ALUM): captures additional information not otherwise captured in the class hierarchy, such as irrigation, crop pasture rotations, free range stock, or wintering off of dairy stock. ALUM maintains a list of 44 management practices with agreed names (a controlled vocabulary, or enumeration – a set of named constants). This set of names was compiled from existing sources, such as the Australian Bureau of Statistics, Meat and Livestock Australia, Horticulture Innovation Australia, Grains Research and Development Corporation, and state and territory lists. NZLUM adoptis this list but allows some extensions. Management practices are expected to apply only to particular land-use codes, so they must be used in conjunction with stated codes.
+- **Permissions**: captures activities that are allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or similar legal instrument, independently of its land use: for example a hunting area, a marine reserve, a Crown minerals permit or a conservation concession. A management practice records what is done; a permission records what is allowed. See [Permissions](#permissions).
 - **Tenure**: relates to the potential for changes to land use and land-use management practices (because tenure may constrain possible land-use changes). Information relating to land tenure could be captured in two attributes: `land_estate` and `land_status`. How land is owned, and by whom, is an important consideration for how land may be used or managed. Recognising that tenure is an extension of the considerations of ALUM (on which this classification system is based), it is important to note that Boffa Miskell Limited (2023) identified the need for land tenure status as a requirement for a land information system to address the needs of councils to monitor and implement freshwater regulations, and to map urban growth.
 - **Zoning**: such as that described in the 2019 New Zealand Planning Standards (e.g. rural zone, Māori purpose zone) will help to identify future land-use changes and can be matched with additional information such as land-cover information to confirm current use. Once again, the need for zoning information as a dimension of land information was identified in Boffa Miskell 2023; it is especially relevant for councils considering patterns of urban expansion and intensification.
 - **Land cover**: this is particularly relevant in the context of identifying crop rotations within various primary production classes. These would probably be framed as land cover at the time of mapping. There would need to be further decisions regarding the appropriate land-cover terminology, so this idea has not progressed beyond an initial proposal.
@@ -132,6 +133,7 @@ This section specifies the proposed data structure for the attribution of land-u
 | commod_ancillary | (sorted set of) string | `pulpwood` | Commodity type(s) relating to the ancillary land use code(s) |
 | manage | (sorted set of) string | `irrigation spray,organic` | Management practices; multiple practices are to be specified with comma separation with optional whitespace characters |
 | manage_ancillary | string | `free standing` | Management practices relating to the ancillary use code(s)
+| permission | (sorted set of) string | `hunting open,minerals permit exploration` | Permissions (activities allowed, restricted or prohibited by a legal instrument), from the [permissions](#permissions) term list; multiple permissions are to be specified with comma separation with optional whitespace characters. Absent means unknown, not that there are none |
 | land_estate | string | `freehold` | Estate type |
 | land_status | string | [TBD] | Land status type (public–private continuum; terminology to be determined) |
 | water | string | `lake` | Water type (`null` for non-water) |
@@ -157,9 +159,26 @@ Accepted commodities are similar to those accepted for [use in ALUM v8, Table 2]
 
 Accepted management practices are those accepted for [use in ALUM v8, Table 3](https://www.agriculture.gov.au/abares/aclump/land-use/alum-classification) The term list is available as:
 
-- [Markdown table](build/management-practices.md)
-- [Excel spreadsheet](build/management-practices.xlsx)
+- [Markdown table](build/management_practices.md)
+- [Excel spreadsheet](build/management_practices.xlsx)
 - [RDF (Turtle)](rdf/term-lists/management-practices.ttl)
+
+## Permissions
+
+A permission is an activity that is allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or other legal instrument. It is independent of the land use: a sheep farm may lie within a minerals exploration permit, and a national park may be an open hunting area. The distinction from the `manage` attribute is that a management practice records what the land manager *does*, whereas a permission records what *may* (or may not) be done, often by someone other than the land manager, whether or not it actually occurs.
+
+Terms run from general to specific, as commodities do, so every prefix is itself a valid term (`minerals permit` where the permit type is unknown; `minerals permit exploration` where it is known). Each term names the authoritative dataset it should be taken from. The initial list covers:
+
+- Hunting areas on public conservation land (Department of Conservation): `hunting open`, `hunting restricted`, `hunting prohibited`
+- Marine reserves and customary fisheries management areas (Department of Conservation; Fisheries New Zealand): `fishing no-take`, `fishing customary mātaitai`, `fishing customary taiāpure`. Only mapped no-take and customary areas are recorded; where fishing is generally allowed subject to a licence or season, nothing is recorded.
+- Crown minerals and petroleum permits under the Crown Minerals Act 1991 (New Zealand Petroleum and Minerals): `minerals permit prospecting`, `minerals permit exploration`, `minerals permit mining`, `petroleum permit exploration`, `petroleum permit mining`
+- Concessions on public conservation land under the Conservation Act 1987 (Department of Conservation): `concession`, `concession grazing`
+
+The term list is available as:
+
+- [Markdown table](build/permissions.md)
+- [Excel spreadsheet](build/permissions.xlsx)
+- [RDF (Turtle)](rdf/term-lists/permissions.ttl)
 
 ## Tenure
 

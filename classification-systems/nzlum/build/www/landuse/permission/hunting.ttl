@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:hunting_areas skos:member perm:hunting ;
+    skos:prefLabel "Hunting areas"@en .
+
+perm:hunting.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:hunting.jsonld,
+        perm:hunting.rdf,
+        perm:hunting.ttl .
+
+perm:hunting.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:hunting .
+
+perm:hunting.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:hunting .
+
+perm:hunting.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:hunting .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:hunting a skos:Concept ;
+    skos:definition "Hunting is permitted; the type of hunting area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;
+    skos:usageNote "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."@en ;
+    foaf:isPrimaryTopicOf perm:hunting.html .
+

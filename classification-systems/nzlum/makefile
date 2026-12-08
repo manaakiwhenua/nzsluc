@@ -6,7 +6,7 @@ BUILD = build
 OUT = $(BUILD)/$(VERSION)
 WATER = rdf/term-lists/water-features.ttl
 WATER_SCHEME = https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features
-TERM_LISTS = rdf/term-lists/commodities.ttl rdf/term-lists/management-practices.ttl $(WATER)
+TERM_LISTS = rdf/term-lists/commodities.ttl rdf/term-lists/management-practices.ttl rdf/term-lists/permissions.ttl $(WATER)
 SITE = https://nzlum.landcareresearch.co.nz
 BASE = $(SITE)/landuse/
 WWW = $(BUILD)/www
@@ -105,7 +105,10 @@ collections-all:
 	  $(BUILD)/commodities.md $(BUILD)/commodities.xlsx ; \
 	echo "Generating management practices collection export..."; \
 	./scripts/export_collections.py rdf/term-lists/management-practices.ttl lus:management_practices \
-	  $(BUILD)/management_practices.md $(BUILD)/management_practices.xlsx
+	  $(BUILD)/management_practices.md $(BUILD)/management_practices.xlsx ; \
+	echo "Generating permissions collection export..."; \
+	./scripts/export_collections.py rdf/term-lists/permissions.ttl lus:permissions \
+	  $(BUILD)/permissions.md $(BUILD)/permissions.xlsx
 
 clean:
 	rm -rf $(BUILD)
