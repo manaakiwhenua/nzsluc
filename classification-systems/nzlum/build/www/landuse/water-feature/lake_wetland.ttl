@@ -1,0 +1,36 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
+
+lus:water_features dct:title "NZLUM water features"@en .
+
+wtr:lake skos:notation "lake" .
+
+wtr:lake_wetland.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat wtr:lake_wetland.jsonld,
+        wtr:lake_wetland.rdf,
+        wtr:lake_wetland.ttl .
+
+wtr:lake_wetland.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic wtr:lake_wetland .
+
+wtr:lake_wetland.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic wtr:lake_wetland .
+
+wtr:lake_wetland.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic wtr:lake_wetland .
+
+wtr:lake_wetland a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A lake that forms part of a wetland."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake wetland" ;
+    skos:scopeNote "FENZ wetland class WL."@en ;
+    foaf:isPrimaryTopicOf wtr:lake_wetland.html .
+

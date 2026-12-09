@@ -1,0 +1,79 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wtr": "https://nzlum.landcareresearch.co.nz/landuse/water-feature/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:water_features",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM water features"
+      }
+    },
+    {
+      "@id": "wtr:canal",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "wtr:canal.html"
+      },
+      "lu:colour": "#C3DFFF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "canal",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Distinguished from 'drain', which removes water from land."
+      }
+    },
+    {
+      "@id": "wtr:canal.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "wtr:canal.jsonld"
+        },
+        {
+          "@id": "wtr:canal.rdf"
+        },
+        {
+          "@id": "wtr:canal.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "wtr:canal.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "wtr:canal"
+      }
+    },
+    {
+      "@id": "wtr:canal.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "wtr:canal"
+      }
+    },
+    {
+      "@id": "wtr:canal.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "wtr:canal"
+      }
+    }
+  ]
+}

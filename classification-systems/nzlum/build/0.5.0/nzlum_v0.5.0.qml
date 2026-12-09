@@ -121,18 +121,19 @@
       <rule label="3.9.1 Brownfield development" symbol="lu116" filter="&quot;lu_code&quot; = '3.9.1' AND &quot;water&quot; IS NULL" key="{fb108f06-2212-59ed-aa49-718688d0f14f}" />
       <rule label="3.9.2 Greenfield development" symbol="lu117" filter="&quot;lu_code&quot; = '3.9.2' AND &quot;water&quot; IS NULL" key="{f9711d18-b80a-5dc4-84e3-0444028d053c}" />
       <rule label="3.9.3 Idle and derelict land" symbol="lu118" filter="&quot;lu_code&quot; = '3.9.3' AND &quot;water&quot; IS NULL" key="{0a3e6e0c-98d7-5720-aa51-5136e0a92454}" />
-      <rule label="drain" symbol="water0" filter="&quot;water&quot; = 'drain'" key="{79d3c0f9-d9a1-53d6-91b9-d1e79135eefe}" />
-      <rule label="ice" symbol="water1" filter="&quot;water&quot; = 'ice'" key="{2d538192-d4f8-59f7-b795-0dda4ffa850f}" />
-      <rule label="lagoon" symbol="water2" filter="&quot;water&quot; = 'lagoon'" key="{5ee75d0d-2e73-5e97-a2c4-fad5c43283e3}" />
-      <rule label="lake" symbol="water3" filter="&quot;water&quot; LIKE 'lake%'" key="{6fbe53d2-7d74-56b5-97a2-5aa7cb0f58cb}" />
-      <rule label="mangrove" symbol="water4" filter="&quot;water&quot; = 'mangrove'" key="{c2a6061a-7e79-5df7-ad0e-049fe9610eec}" />
-      <rule label="marine" symbol="water5" filter="&quot;water&quot; = 'marine'" key="{ee3ac803-ab64-5996-9d8d-f2f4a47c3485}" />
-      <rule label="mud" symbol="water6" filter="&quot;water&quot; = 'mud'" key="{01b2c281-b3c9-57f0-924c-ac137c3a87ae}" />
-      <rule label="pond" symbol="water7" filter="&quot;water&quot; = 'pond'" key="{3ecac54a-c6a4-5bdc-af9c-d99e28d56230}" />
-      <rule label="reef" symbol="water8" filter="&quot;water&quot; = 'reef'" key="{fb677b72-3f59-5568-ad85-914d56c04672}" />
-      <rule label="river" symbol="water9" filter="&quot;water&quot; = 'river'" key="{a46a2cc5-c474-5024-9a01-c7711f0bbf3a}" />
-      <rule label="sand" symbol="water10" filter="&quot;water&quot; = 'sand'" key="{5b436f12-007d-5802-bf10-be27b4daa928}" />
-      <rule label="swamp" symbol="water11" filter="&quot;water&quot; = 'swamp'" key="{d01a3f72-0c73-57d0-92c8-0b5a87cb6511}" />
+      <rule label="canal" symbol="water0" filter="&quot;water&quot; = 'canal'" key="{54afc4c5-c029-546a-9d91-e7e06207bef7}" />
+      <rule label="drain" symbol="water1" filter="&quot;water&quot; = 'drain'" key="{79d3c0f9-d9a1-53d6-91b9-d1e79135eefe}" />
+      <rule label="ice" symbol="water2" filter="&quot;water&quot; = 'ice'" key="{2d538192-d4f8-59f7-b795-0dda4ffa850f}" />
+      <rule label="lagoon" symbol="water3" filter="&quot;water&quot; = 'lagoon'" key="{5ee75d0d-2e73-5e97-a2c4-fad5c43283e3}" />
+      <rule label="lake" symbol="water4" filter="&quot;water&quot; LIKE 'lake%'" key="{6fbe53d2-7d74-56b5-97a2-5aa7cb0f58cb}" />
+      <rule label="mangrove" symbol="water5" filter="&quot;water&quot; = 'mangrove'" key="{c2a6061a-7e79-5df7-ad0e-049fe9610eec}" />
+      <rule label="marine" symbol="water6" filter="&quot;water&quot; = 'marine'" key="{ee3ac803-ab64-5996-9d8d-f2f4a47c3485}" />
+      <rule label="mud" symbol="water7" filter="&quot;water&quot; = 'mud'" key="{01b2c281-b3c9-57f0-924c-ac137c3a87ae}" />
+      <rule label="pond" symbol="water8" filter="&quot;water&quot; = 'pond'" key="{3ecac54a-c6a4-5bdc-af9c-d99e28d56230}" />
+      <rule label="reef" symbol="water9" filter="&quot;water&quot; = 'reef'" key="{fb677b72-3f59-5568-ad85-914d56c04672}" />
+      <rule label="river" symbol="water10" filter="&quot;water&quot; = 'river'" key="{a46a2cc5-c474-5024-9a01-c7711f0bbf3a}" />
+      <rule label="sand" symbol="water11" filter="&quot;water&quot; = 'sand'" key="{5b436f12-007d-5802-bf10-be27b4daa928}" />
+      <rule label="swamp" symbol="water12" filter="&quot;water&quot; = 'swamp'" key="{d01a3f72-0c73-57d0-92c8-0b5a87cb6511}" />
       <rule symbol="unclassified" filter="ELSE" key="{394936a8-01aa-5ddc-8525-22e4156daee1}" />
     </rules>
     <symbols>
@@ -3946,7 +3947,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{a7e61bf4-dcab-5fa9-ba23-4178e125f5ce}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="237,245,255,255,rgb:0.9294117647058824,0.9607843137254902,1.0,1" type="QString" name="color" />
+            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4056,7 +4057,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{2a3edec3-17d9-574c-85af-1c2268d21fb1}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
+            <Option value="237,245,255,255,rgb:0.9294117647058824,0.9607843137254902,1.0,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4276,7 +4277,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{6c23f6b4-91c2-593f-ba3d-bc5b2e44cb0e}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="131,176,158,255,rgb:0.5137254901960784,0.6901960784313725,0.6196078431372549,1" type="QString" name="color" />
+            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4386,7 +4387,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{5c1aecfb-8379-5954-97c5-74e0c2280b35}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
+            <Option value="131,176,158,255,rgb:0.5137254901960784,0.6901960784313725,0.6196078431372549,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4496,7 +4497,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{58d37b3f-ad72-5856-9020-010d7398c1d0}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="217,196,158,255,rgb:0.8509803921568627,0.7686274509803922,0.6196078431372549,1" type="QString" name="color" />
+            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4606,7 +4607,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{54d29092-8341-5d2f-a4e7-68a9ed1242a2}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
+            <Option value="217,196,158,255,rgb:0.8509803921568627,0.7686274509803922,0.6196078431372549,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4716,7 +4717,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{3fa2d584-0c3c-53f9-b967-e7d5b780f702}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="169,176,173,255,rgb:0.6627450980392157,0.6901960784313725,0.6784313725490196,1" type="QString" name="color" />
+            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4826,7 +4827,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{a4f5b598-0e26-5921-b267-9d7eea826373}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
+            <Option value="169,176,173,255,rgb:0.6627450980392157,0.6901960784313725,0.6784313725490196,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -4936,7 +4937,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{40bd3fa7-c908-5dc2-8915-51f765f9fe4e}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="255,250,186,255,rgb:1.0,0.9803921568627451,0.7294117647058823,1" type="QString" name="color" />
+            <Option value="195,223,255,255,rgb:0.7647058823529411,0.8745098039215686,1.0,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -5046,7 +5047,7 @@
         <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{70083475-fddb-5e3a-9280-95f98413814e}">
           <Option type="Map">
             <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
-            <Option value="131,176,158,255,rgb:0.5137254901960784,0.6901960784313725,0.6196078431372549,1" type="QString" name="color" />
+            <Option value="255,250,186,255,rgb:1.0,0.9803921568627451,0.7294117647058823,1" type="QString" name="color" />
             <Option value="bevel" type="QString" name="joinstyle" />
             <Option value="0,0" type="QString" name="offset" />
             <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
@@ -5099,6 +5100,116 @@
               </Option>
             </data_defined_properties>
             <layer locked="0" pass="0" class="SimpleLine" enabled="1" id="{c5942d08-057c-5d20-8d45-4ad380cb1bcb}">
+              <Option type="Map">
+                <Option value="0" type="QString" name="align_dash_pattern" />
+                <Option value="square" type="QString" name="capstyle" />
+                <Option value="5;2" type="QString" name="customdash" />
+                <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+                <Option value="MM" type="QString" name="customdash_unit" />
+                <Option value="0" type="QString" name="dash_pattern_offset" />
+                <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+                <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+                <Option value="0" type="QString" name="draw_inside_polygon" />
+                <Option value="bevel" type="QString" name="joinstyle" />
+                <Option value="200,200,200,255,rgb:0.7843137254901961,0.7843137254901961,0.7843137254901961,1" type="QString" name="line_color" />
+                <Option value="solid" type="QString" name="line_style" />
+                <Option value="0.3" type="QString" name="line_width" />
+                <Option value="MM" type="QString" name="line_width_unit" />
+                <Option value="0" type="QString" name="offset" />
+                <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+                <Option value="MM" type="QString" name="offset_unit" />
+                <Option value="0" type="QString" name="ring_filter" />
+                <Option value="0" type="QString" name="trim_distance_end" />
+                <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+                <Option value="MM" type="QString" name="trim_distance_end_unit" />
+                <Option value="0" type="QString" name="trim_distance_start" />
+                <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+                <Option value="MM" type="QString" name="trim_distance_start_unit" />
+                <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+                <Option value="0" type="QString" name="use_custom_dash" />
+                <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option value="" type="QString" name="name" />
+                  <Option type="Map" name="properties">
+                    <Option type="Map" name="outlineColor">
+                      <Option value="true" type="bool" name="active" />
+                      <Option value="CASE&#10;  WHEN &quot;lu_code&quot; = '1.0.0' THEN '#7B6DB5'&#10;  WHEN &quot;lu_code&quot; = '1.1.0' THEN '#6A51A3'&#10;  WHEN &quot;lu_code&quot; = '1.1.1' THEN '#3F007D'&#10;  WHEN &quot;lu_code&quot; = '1.1.2' THEN '#54278F'&#10;  WHEN &quot;lu_code&quot; = '1.1.3' THEN '#6A51A3'&#10;  WHEN &quot;lu_code&quot; = '1.1.4' THEN '#807DBA'&#10;  WHEN &quot;lu_code&quot; = '1.1.5' THEN '#9E9AC8'&#10;  WHEN &quot;lu_code&quot; = '1.1.6' THEN '#BCBDDC'&#10;  WHEN &quot;lu_code&quot; = '1.1.7' THEN '#DADAEB'&#10;  WHEN &quot;lu_code&quot; = '1.2.0' THEN '#AD2D4A'&#10;  WHEN &quot;lu_code&quot; = '1.2.1' THEN '#870330'&#10;  WHEN &quot;lu_code&quot; = '1.2.2' THEN '#AD2D4A'&#10;  WHEN &quot;lu_code&quot; = '1.2.3' THEN '#DD5A70'&#10;  WHEN &quot;lu_code&quot; = '1.3.0' THEN '#FFC77A'&#10;  WHEN &quot;lu_code&quot; = '1.3.1' THEN '#50816D'&#10;  WHEN &quot;lu_code&quot; = '1.3.2' THEN '#79AB96'&#10;  WHEN &quot;lu_code&quot; = '1.3.3' THEN '#FFD5B1'&#10;  WHEN &quot;lu_code&quot; = '1.3.4' THEN '#C6894C'&#10;  WHEN &quot;lu_code&quot; = '1.3.5' THEN '#A36B2E'&#10;  WHEN &quot;lu_code&quot; = '1.3.6' THEN '#FF9E17'&#10;  WHEN &quot;lu_code&quot; = '1.3.7' THEN '#FBB979'&#10;  WHEN &quot;lu_code&quot; = '1.3.8' THEN '#2E5E4B'&#10;  WHEN &quot;lu_code&quot; = '1.4.0' THEN '#C8C69F'&#10;  WHEN &quot;lu_code&quot; = '1.4.1' THEN '#B2AC8B'&#10;  WHEN &quot;lu_code&quot; = '1.4.2' THEN '#DFD8B6'&#10;  WHEN &quot;lu_code&quot; = '2.0.0' THEN '#6E8C44'&#10;  WHEN &quot;lu_code&quot; = '2.1.0' THEN '#122112'&#10;  WHEN &quot;lu_code&quot; = '2.1.1' THEN '#0F3D1A'&#10;  WHEN &quot;lu_code&quot; = '2.1.2' THEN '#23502B'&#10;  WHEN &quot;lu_code&quot; = '2.1.3' THEN '#37633D'&#10;  WHEN &quot;lu_code&quot; = '2.1.4' THEN '#4A774F'&#10;  WHEN &quot;lu_code&quot; = '2.2.0' THEN '#769B5C'&#10;  WHEN &quot;lu_code&quot; = '2.2.1' THEN '#5D8144'&#10;  WHEN &quot;lu_code&quot; = '2.2.2' THEN '#769B5C'&#10;  WHEN &quot;lu_code&quot; = '2.2.3' THEN '#91B675'&#10;  WHEN &quot;lu_code&quot; = '2.3.0' THEN '#C6A14D'&#10;  WHEN &quot;lu_code&quot; = '2.3.1' THEN '#A98734'&#10;  WHEN &quot;lu_code&quot; = '2.3.2' THEN '#C6A14D'&#10;  WHEN &quot;lu_code&quot; = '2.3.3' THEN '#E3BC67'&#10;  WHEN &quot;lu_code&quot; = '2.3.4' THEN '#FED57E'&#10;  WHEN &quot;lu_code&quot; = '2.4.0' THEN '#9EA083'&#10;  WHEN &quot;lu_code&quot; = '2.4.1' THEN '#818367'&#10;  WHEN &quot;lu_code&quot; = '2.4.2' THEN '#9EA083'&#10;  WHEN &quot;lu_code&quot; = '2.4.3' THEN '#BBBEA0'&#10;  WHEN &quot;lu_code&quot; = '2.5.0' THEN '#4A4C39'&#10;  WHEN &quot;lu_code&quot; = '2.5.1' THEN '#565126'&#10;  WHEN &quot;lu_code&quot; = '2.5.2' THEN '#797346'&#10;  WHEN &quot;lu_code&quot; = '2.6.0' THEN '#C79588'&#10;  WHEN &quot;lu_code&quot; = '2.6.1' THEN '#9A6C60'&#10;  WHEN &quot;lu_code&quot; = '2.6.2' THEN '#C79588'&#10;  WHEN &quot;lu_code&quot; = '2.6.3' THEN '#B08074'&#10;  WHEN &quot;lu_code&quot; = '2.6.4' THEN '#DDAA9D'&#10;  WHEN &quot;lu_code&quot; = '2.6.5' THEN '#F5C0B2'&#10;  WHEN &quot;lu_code&quot; = '2.7.0' THEN '#528582'&#10;  WHEN &quot;lu_code&quot; = '2.7.1' THEN '#528582'&#10;  WHEN &quot;lu_code&quot; = '2.7.2' THEN '#205351'&#10;  WHEN &quot;lu_code&quot; = '2.7.3' THEN '#396B69'&#10;  WHEN &quot;lu_code&quot; = '2.7.4' THEN '#6C9F9C'&#10;  WHEN &quot;lu_code&quot; = '2.7.5' THEN '#86BAB7'&#10;  WHEN &quot;lu_code&quot; = '2.8.0' THEN '#B6C8BC'&#10;  WHEN &quot;lu_code&quot; = '2.8.1' THEN '#B6C8BC'&#10;  WHEN &quot;lu_code&quot; = '2.8.2' THEN '#CADCD0'&#10;  WHEN &quot;lu_code&quot; = '2.8.3' THEN '#94A599'&#10;  WHEN &quot;lu_code&quot; = '2.8.4' THEN '#DBEDE0'&#10;  WHEN &quot;lu_code&quot; = '2.9.0' THEN '#E5D64F'&#10;  WHEN &quot;lu_code&quot; = '3.0.0' THEN '#8E7A78'&#10;  WHEN &quot;lu_code&quot; = '3.1.0' THEN '#815E5B'&#10;  WHEN &quot;lu_code&quot; = '3.1.1' THEN '#4C3B39'&#10;  WHEN &quot;lu_code&quot; = '3.1.2' THEN '#644E4C'&#10;  WHEN &quot;lu_code&quot; = '3.1.3' THEN '#815E5B'&#10;  WHEN &quot;lu_code&quot; = '3.1.4' THEN '#A87A76'&#10;  WHEN &quot;lu_code&quot; = '3.2.0' THEN '#C19878'&#10;  WHEN &quot;lu_code&quot; = '3.2.1' THEN '#C19878'&#10;  WHEN &quot;lu_code&quot; = '3.2.2' THEN '#958273'&#10;  WHEN &quot;lu_code&quot; = '3.2.3' THEN '#E09962'&#10;  WHEN &quot;lu_code&quot; = '3.3.0' THEN '#6E94BA'&#10;  WHEN &quot;lu_code&quot; = '3.3.1' THEN '#6E94BA'&#10;  WHEN &quot;lu_code&quot; = '3.3.2' THEN '#396285'&#10;  WHEN &quot;lu_code&quot; = '3.3.3' THEN '#A4CAF2'&#10;  WHEN &quot;lu_code&quot; = '3.3.4' THEN '#89AFD6'&#10;  WHEN &quot;lu_code&quot; = '3.3.5' THEN '#D0E5FC'&#10;  WHEN &quot;lu_code&quot; = '3.3.6' THEN '#547B9F'&#10;  WHEN &quot;lu_code&quot; = '3.4.0' THEN '#9598A8'&#10;  WHEN &quot;lu_code&quot; = '3.4.1' THEN '#9598A8'&#10;  WHEN &quot;lu_code&quot; = '3.4.2' THEN '#CED1E2'&#10;  WHEN &quot;lu_code&quot; = '3.4.3' THEN '#838695'&#10;  WHEN &quot;lu_code&quot; = '3.4.4' THEN '#A8AABB'&#10;  WHEN &quot;lu_code&quot; = '3.4.5' THEN '#E2E4F6'&#10;  WHEN &quot;lu_code&quot; = '3.4.6' THEN '#BBBDCE'&#10;  WHEN &quot;lu_code&quot; = '3.5.0' THEN '#955085'&#10;  WHEN &quot;lu_code&quot; = '3.5.1' THEN '#7652A3'&#10;  WHEN &quot;lu_code&quot; = '3.5.2' THEN '#9670C4'&#10;  WHEN &quot;lu_code&quot; = '3.5.3' THEN '#D6B2FD'&#10;  WHEN &quot;lu_code&quot; = '3.5.4' THEN '#B78FE5'&#10;  WHEN &quot;lu_code&quot; = '3.5.5' THEN '#955085'&#10;  WHEN &quot;lu_code&quot; = '3.5.6' THEN '#B36CA2'&#10;  WHEN &quot;lu_code&quot; = '3.5.7' THEN '#D289BF'&#10;  WHEN &quot;lu_code&quot; = '3.5.8' THEN '#F2A6DE'&#10;  WHEN &quot;lu_code&quot; = '3.6.0' THEN '#72737E'&#10;  WHEN &quot;lu_code&quot; = '3.6.1' THEN '#75777E'&#10;  WHEN &quot;lu_code&quot; = '3.6.2' THEN '#494B51'&#10;  WHEN &quot;lu_code&quot; = '3.6.3' THEN '#33353A'&#10;  WHEN &quot;lu_code&quot; = '3.6.4' THEN '#61636A'&#10;  WHEN &quot;lu_code&quot; = '3.7.0' THEN '#E1CEA7'&#10;  WHEN &quot;lu_code&quot; = '3.7.1' THEN '#836639'&#10;  WHEN &quot;lu_code&quot; = '3.7.2' THEN '#9E7E51'&#10;  WHEN &quot;lu_code&quot; = '3.7.3' THEN '#BA9869'&#10;  WHEN &quot;lu_code&quot; = '3.7.4' THEN '#FCD7A5'&#10;  WHEN &quot;lu_code&quot; = '3.7.5' THEN '#D7B383'&#10;  WHEN &quot;lu_code&quot; = '3.8.0' THEN '#E77148'&#10;  WHEN &quot;lu_code&quot; = '3.8.1' THEN '#AC3F25'&#10;  WHEN &quot;lu_code&quot; = '3.8.2' THEN '#E97453'&#10;  WHEN &quot;lu_code&quot; = '3.8.3' THEN '#CB593B'&#10;  WHEN &quot;lu_code&quot; = '3.8.4' THEN '#FF9475'&#10;  WHEN &quot;lu_code&quot; = '3.8.5' THEN '#FEBDAA'&#10;  WHEN &quot;lu_code&quot; = '3.9.0' THEN '#D69B97'&#10;  WHEN &quot;lu_code&quot; = '3.9.1' THEN '#87636E'&#10;  WHEN &quot;lu_code&quot; = '3.9.2' THEN '#AC8792'&#10;  WHEN &quot;lu_code&quot; = '3.9.3' THEN '#D3ACB7'&#10;  ELSE '#C8C8C8'&#10;END" type="QString" name="expression" />
+                      <Option value="3" type="int" name="type" />
+                    </Option>
+                  </Option>
+                  <Option value="collection" type="QString" name="type" />
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </layer>
+      </symbol>
+      <symbol alpha="1" type="fill" name="water12" force_rhr="0" is_animated="0" frame_rate="10" clip_to_extent="1">
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+        <layer locked="0" pass="0" class="SimpleFill" enabled="1" id="{41b75d4a-23a3-54fc-a875-ba30e2ad9643}">
+          <Option type="Map">
+            <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+            <Option value="131,176,158,255,rgb:0.5137254901960784,0.6901960784313725,0.6196078431372549,1" type="QString" name="color" />
+            <Option value="bevel" type="QString" name="joinstyle" />
+            <Option value="0,0" type="QString" name="offset" />
+            <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+            <Option value="MM" type="QString" name="offset_unit" />
+            <Option value="35,35,35,255,rgb:0.13725490196078433,0.13725490196078433,0.13725490196078433,1" type="QString" name="outline_color" />
+            <Option value="no" type="QString" name="outline_style" />
+            <Option value="0.26" type="QString" name="outline_width" />
+            <Option value="MM" type="QString" name="outline_width_unit" />
+            <Option value="solid" type="QString" name="style" />
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option value="" type="QString" name="name" />
+              <Option name="properties" />
+              <Option value="collection" type="QString" name="type" />
+            </Option>
+          </data_defined_properties>
+        </layer>
+        <layer locked="0" pass="0" class="LinePatternFill" enabled="1" id="{897bf871-51c9-5d18-b6bc-f4641f0341fd}">
+          <Option type="Map">
+            <Option value="45" type="QString" name="angle" />
+            <Option value="during_render" type="QString" name="clip_mode" />
+            <Option value="200,200,200,255,rgb:0.7843137254901961,0.7843137254901961,0.7843137254901961,1" type="QString" name="color" />
+            <Option value="feature" type="QString" name="coordinate_reference" />
+            <Option value="2" type="QString" name="distance" />
+            <Option value="3x:0,0,0,0,0,0" type="QString" name="distance_map_unit_scale" />
+            <Option value="MM" type="QString" name="distance_unit" />
+            <Option value="0.3" type="QString" name="line_width" />
+            <Option value="3x:0,0,0,0,0,0" type="QString" name="line_width_map_unit_scale" />
+            <Option value="MM" type="QString" name="line_width_unit" />
+            <Option value="0" type="QString" name="offset" />
+            <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+            <Option value="MM" type="QString" name="offset_unit" />
+            <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+            <Option value="MM" type="QString" name="outline_width_unit" />
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option value="" type="QString" name="name" />
+              <Option name="properties" />
+              <Option value="collection" type="QString" name="type" />
+            </Option>
+          </data_defined_properties>
+          <symbol alpha="1" type="line" name="@water12@1" force_rhr="0" is_animated="0" frame_rate="10" clip_to_extent="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option value="" type="QString" name="name" />
+                <Option name="properties" />
+                <Option value="collection" type="QString" name="type" />
+              </Option>
+            </data_defined_properties>
+            <layer locked="0" pass="0" class="SimpleLine" enabled="1" id="{e20bf07b-cd94-5b0f-82b7-ac119914121d}">
               <Option type="Map">
                 <Option value="0" type="QString" name="align_dash_pattern" />
                 <Option value="square" type="QString" name="capstyle" />
