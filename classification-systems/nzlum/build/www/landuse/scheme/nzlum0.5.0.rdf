@@ -258,8 +258,10 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
         <skos:changeNote xml:lang="en">Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0.</skos:changeNote>
+        <skos:changeNote xml:lang="en">Class 3.5.0 redefined at v0.5.0 to be limited to the land occupied by infrastructure. Natural water-collection areas, previously drawn into this class by 'land allocated to providing water', belong in 1.3.1.</skos:changeNote>
         <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/69"/>
-        <skos:definition xml:lang="en">Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure.</skos:definition>
+        <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/86"/>
+        <skos:definition xml:lang="en">Land occupied by infrastructure for generating, transmitting or distributing electricity; for treating, storing or transmitting gas; for extracting, treating, storing or transmitting water; or for navigation and communication.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/electricity_substations_transmission"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/fuel_powered_electricity_generation"/>
@@ -271,6 +273,7 @@
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/wind_electricity_generation"/>
         <skos:notation>3.5.0</skos:notation>
         <skos:prefLabel xml:lang="en">Utilities</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">Limited to the land that the infrastructure occupies. A catchment managed for water supply is 1.3.1 Surface water supply and an aquifer recharge zone is 1.3.2 Ground water, even where the works that serve them are 3.5.7.</skos:scopeNote>
         <lu:colour>#955085</lu:colour>
       </skos:Concept>
     </skos:narrower>
@@ -693,10 +696,13 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/hydroelectricity_generation">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
+    <skos:changeNote xml:lang="en">Scope note on dammed lakes added at v0.5.0, for consistency with 3.5.7.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/86"/>
     <skos:definition xml:lang="en">Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.2</skos:notation>
     <skos:prefLabel xml:lang="en">Hydroelectricity generation</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2.</skos:scopeNote>
     <skos:scopeNote xml:lang="en">Includes canals and other water conveyance infrastructure associated with hydroelectricity generation.</skos:scopeNote>
     <lu:colour>#9670C4</lu:colour>
   </skos:Concept>
@@ -1146,10 +1152,14 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/surface_water_supply">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
+    <skos:changeNote xml:lang="en">Scope notes added at v0.5.0 to make 1.3.1, not 3.5.0, the home of natural water-collection areas, and to settle precedence where a supply catchment is also a protected area.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/86"/>
     <skos:definition xml:lang="en">An area managed as a catchment for water supply.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.1</skos:notation>
     <skos:prefLabel xml:lang="en">Surface water supply</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes the whole catchment managed for water supply, whatever its vegetation cover. Where the catchment is also a protected area and access or land use is restricted for water quality, classify as 1.3.1 and record the protected-area class as an ancillary use; where no such restriction applies, classify under the protected-area class with 1.3.1 as an ancillary use.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">The reservoir and intake works within the catchment are 3.5.7 Water extraction and transmission. A reservoir impounded by a dam carries the water attribute 'lake dam'.</skos:scopeNote>
     <lu:colour>#50816D</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/tailings">
@@ -1227,11 +1237,15 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_extraction_transmission">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
-    <skos:definition xml:lang="en">Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs.</skos:definition>
+    <skos:changeNote xml:lang="en">Scope revised at v0.5.0: 'includes drinking water reservoirs' was read as including the catchment; the class is now limited to the works and the dammed water body, and the catchment is 1.3.1.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/86"/>
+    <skos:definition xml:lang="en">Facilities and infrastructure for extracting, purifying, treating, storing, and transporting water from natural sources to meet human needs.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.7</skos:notation>
     <skos:prefLabel xml:lang="en">Water extraction and transmission</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Includes drinking water reservoirs.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Includes a water supply reservoir that exists only because of a dam (water attribute 'lake dam'), as a hydro lake is 3.5.2. A natural lake from which water is drawn keeps its own classification; only the intake works are 3.5.7.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs.</skos:scopeNote>
     <lu:colour>#D289BF</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_treatment_land_application">

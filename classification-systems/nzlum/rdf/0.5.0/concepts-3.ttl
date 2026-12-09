@@ -286,7 +286,10 @@ luc:utilities a skos:Concept ;
   skos:notation "3.5.0" ;
   lu:colour "#955085" ;
   skos:prefLabel "Utilities"@en ;
-  skos:definition "Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure."@en ;
+  skos:definition "Land occupied by infrastructure for generating, transmitting or distributing electricity; for treating, storing or transmitting gas; for extracting, treating, storing or transmitting water; or for navigation and communication."@en ;
+  skos:scopeNote "Limited to the land that the infrastructure occupies. A catchment managed for water supply is 1.3.1 Surface water supply and an aquifer recharge zone is 1.3.2 Ground water, even where the works that serve them are 3.5.7."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/86> ;
+  skos:changeNote "Class 3.5.0 redefined at v0.5.0 to be limited to the land occupied by infrastructure. Natural water-collection areas, previously drawn into this class by 'land allocated to providing water', belong in 1.3.1."@en ;
   skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/69> ;
   skos:changeNote "Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0."@en ;
   skos:narrower
@@ -317,6 +320,9 @@ luc:hydroelectricity_generation a skos:Concept ;
   skos:prefLabel "Hydroelectricity generation"@en ;
   skos:definition "Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity."@en ;
   skos:scopeNote "Includes canals and other water conveyance infrastructure associated with hydroelectricity generation."@en ;
+  skos:scopeNote "Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/86> ;
+  skos:changeNote "Scope note on dammed lakes added at v0.5.0, for consistency with 3.5.7."@en ;
 .
 
 luc:wind_electricity_generation a skos:Concept ;
@@ -363,8 +369,12 @@ luc:water_extraction_transmission a skos:Concept ;
   skos:notation "3.5.7" ;
   lu:colour "#D289BF" ;
   skos:prefLabel "Water extraction and transmission"@en ;
-  skos:definition "Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs."@en ;
-  skos:scopeNote "Includes drinking water reservoirs."@en ;
+  skos:definition "Facilities and infrastructure for extracting, purifying, treating, storing, and transporting water from natural sources to meet human needs."@en ;
+  skos:scopeNote "Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs."@en ;
+  skos:scopeNote "Includes a water supply reservoir that exists only because of a dam (water attribute 'lake dam'), as a hydro lake is 3.5.2. A natural lake from which water is drawn keeps its own classification; only the intake works are 3.5.7."@en ;
+  skos:scopeNote "Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/86> ;
+  skos:changeNote "Scope revised at v0.5.0: 'includes drinking water reservoirs' was read as including the catchment; the class is now limited to the works and the dammed water body, and the catchment is 1.3.1."@en ;
 .
 
 luc:navigation_communication a skos:Concept ;

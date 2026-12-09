@@ -352,11 +352,23 @@ Land uses dedicated to production, processing, and industrial activities, contri
 
 ## 3.5.0 Utilities
 
-Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure.
+Land occupied by infrastructure for generating, transmitting or distributing electricity; for treating, storing or transmitting gas; for extracting, treating, storing or transmitting water; or for navigation and communication.
 
 <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOYGtAKAALoAWvZyuABAAAAAElFTkSuQmCC" width="14" height="14" alt="#955085" style="display:inline-block;vertical-align:text-bottom" /> `#955085`
 
 <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/utilities"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"}</code></a> · <a href="/landuse/concept/utilities.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/utilities.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/utilities.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Limited to the land that the infrastructure occupies. A catchment managed for water supply is 1.3.1 Surface water supply and an aquifer recharge zone is 1.3.2 Ground water, even where the works that serve them are 3.5.7.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/86
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  Class 3.5.0 redefined at v0.5.0 to be limited to the land occupied by infrastructure. Natural water-collection areas, previously drawn into this class by 'land allocated to providing water', belong in 1.3.1.
+</Aside>
 
 <Aside type="caution" title="Change note" icon="warning">
   https://github.com/manaakiwhenua/nzsluc/issues/69
@@ -386,6 +398,18 @@ Land allocated to providing electricity, gas, or water; or for navigation and co
 
 <Aside type="note" title="Scope note" icon="information">
   Includes canals and other water conveyance infrastructure associated with hydroelectricity generation.
+</Aside>
+
+<Aside type="note" title="Scope note" icon="information">
+  Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/86
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  Scope note on dammed lakes added at v0.5.0, for consistency with 3.5.7.
 </Aside>
 
   </TabItem>
@@ -437,12 +461,28 @@ Land allocated to providing electricity, gas, or water; or for navigation and co
   <TabItem label="3.5.7 Water extraction and transmission">
     <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO41LkfAARLAhv8XzOjAAAAAElFTkSuQmCC" width="14" height="14" alt="#D289BF" style="display:inline-block;vertical-align:text-bottom" /> `#D289BF`
 
-    Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs.
+    Facilities and infrastructure for extracting, purifying, treating, storing, and transporting water from natural sources to meet human needs.
 
     <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/water_extraction_transmission"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/water_extraction_transmission"}</code></a> · <a href="/landuse/concept/water_extraction_transmission.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/water_extraction_transmission.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/water_extraction_transmission.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
 
 <Aside type="note" title="Scope note" icon="information">
-  Includes drinking water reservoirs.
+  Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs.
+</Aside>
+
+<Aside type="note" title="Scope note" icon="information">
+  Includes a water supply reservoir that exists only because of a dam (water attribute 'lake dam'), as a hydro lake is 3.5.2. A natural lake from which water is drawn keeps its own classification; only the intake works are 3.5.7.
+</Aside>
+
+<Aside type="note" title="Scope note" icon="information">
+  Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/86
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  Scope revised at v0.5.0: 'includes drinking water reservoirs' was read as including the catchment; the class is now limited to the works and the dammed water body, and the catchment is 1.3.1.
 </Aside>
 
   </TabItem>

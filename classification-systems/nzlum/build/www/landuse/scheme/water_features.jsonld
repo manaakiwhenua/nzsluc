@@ -16,6 +16,10 @@
         "@type": "xsd:date",
         "@value": "2026-07-09"
       },
+      "dct:modified": {
+        "@type": "xsd:date",
+        "@value": "2026-12-09"
+      },
       "dct:title": {
         "@language": "en",
         "@value": "NZLUM water features"
@@ -65,6 +69,23 @@
       }
     },
     {
+      "@id": "wtr:canal",
+      "@type": "skos:Concept",
+      "lu:colour": "#C3DFFF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "canal",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Distinguished from 'drain', which removes water from land."
+      }
+    },
+    {
       "@id": "wtr:drain",
       "@type": "skos:Concept",
       "lu:colour": "#C3DFFF",
@@ -99,9 +120,279 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "lake",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."
+      },
       "skos:usageNote": {
         "@language": "en",
         "@value": "Matches any value prefixed with 'lake' (e.g. 'lake bed')."
+      }
+    },
+    {
+      "@id": "wtr:lake_aeolian",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by wind action, typically a dune lake dammed by wind-blown sand."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake aeolian",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class W."
+      }
+    },
+    {
+      "@id": "wtr:lake_barrier_bar",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed where a bar of sediment, such as a coastal barrier or river bar, has dammed a valley or embayment."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake barrier bar",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class B."
+      }
+    },
+    {
+      "@id": "wtr:lake_constructed",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial lake formed by excavation or embankment rather than by damming a watercourse."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake constructed",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class C."
+      }
+    },
+    {
+      "@id": "wtr:lake_dam",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake impounded or substantially raised by a dam, whatever its purpose (hydroelectricity, water supply, irrigation, flood control)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake dam",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class D. The water body is infrastructure: the land use is decided by the dam's purpose, 3.5.2 for hydroelectricity and 3.5.7 for water supply."
+      }
+    },
+    {
+      "@id": "wtr:lake_glacial",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by glacial action, occupying an ice-scoured basin or dammed by moraine."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake glacial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class G."
+      }
+    },
+    {
+      "@id": "wtr:lake_landslide",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed where a landslide has dammed a valley."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake landslide",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class L."
+      }
+    },
+    {
+      "@id": "wtr:lake_mine",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake occupying a disused mine or quarry pit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake mine",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class M."
+      }
+    },
+    {
+      "@id": "wtr:lake_phytogenic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by the growth of vegetation, such as a peat lake."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake phytogenic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class P."
+      }
+    },
+    {
+      "@id": "wtr:lake_riverine",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by river processes, such as an oxbow or floodplain lake."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake riverine",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class R."
+      }
+    },
+    {
+      "@id": "wtr:lake_solution",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by the dissolution of soluble rock such as limestone (karst)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake solution",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class S."
+      }
+    },
+    {
+      "@id": "wtr:lake_tectonic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by earth movement, such as faulting or subsidence."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake tectonic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class T."
+      }
+    },
+    {
+      "@id": "wtr:lake_volcanic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake occupying a volcanic crater or caldera, or a basin dammed by volcanic deposits."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake volcanic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class V."
+      }
+    },
+    {
+      "@id": "wtr:lake_wetland",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake that forms part of a wetland."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake wetland",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ wetland class WL."
+      }
+    },
+    {
+      "@id": "wtr:lake_wetland_complex",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake within a complex of wetlands."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake wetland complex",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ wetland class WC."
       }
     },
     {

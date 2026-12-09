@@ -6,14 +6,22 @@
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/drain">
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/canal">
+    <skos:definition xml:lang="en">An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation.</skos:definition>
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features">
         <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-07-09</dct:issued>
+        <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dct:modified>
         <dct:title xml:lang="en">NZLUM water features</dct:title>
         <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features.html"/>
       </skos:ConceptScheme>
     </skos:inScheme>
+    <skos:notation>canal</skos:notation>
+    <skos:scopeNote xml:lang="en">Distinguished from 'drain', which removes water from land.</skos:scopeNote>
+    <lu:colour>#C3DFFF</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/drain">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
     <skos:notation>drain</skos:notation>
     <lu:colour>#C3DFFF</lu:colour>
   </skos:Concept>
@@ -27,11 +35,111 @@
     <skos:notation>lagoon</skos:notation>
     <lu:colour>#C3DFFF</lu:colour>
   </skos:Concept>
-  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake">
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_aeolian">
+    <skos:broader>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake">
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+        <skos:notation>lake</skos:notation>
+        <skos:scopeNote xml:lang="en">Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Matches any value prefixed with 'lake' (e.g. 'lake bed').</skos:usageNote>
+        <lu:colour>#C3DFFF</lu:colour>
+      </skos:Concept>
+    </skos:broader>
+    <skos:definition xml:lang="en">A natural lake formed by wind action, typically a dune lake dammed by wind-blown sand.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
-    <skos:notation>lake</skos:notation>
-    <skos:usageNote xml:lang="en">Matches any value prefixed with 'lake' (e.g. 'lake bed').</skos:usageNote>
-    <lu:colour>#C3DFFF</lu:colour>
+    <skos:notation>lake aeolian</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class W.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_barrier_bar">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed where a bar of sediment, such as a coastal barrier or river bar, has dammed a valley or embayment.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake barrier bar</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class B.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_constructed">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">An artificial lake formed by excavation or embankment rather than by damming a watercourse.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake constructed</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ artificial class C.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_dam">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A lake impounded or substantially raised by a dam, whatever its purpose (hydroelectricity, water supply, irrigation, flood control).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake dam</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ artificial class D. The water body is infrastructure: the land use is decided by the dam's purpose, 3.5.2 for hydroelectricity and 3.5.7 for water supply.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_glacial">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed by glacial action, occupying an ice-scoured basin or dammed by moraine.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake glacial</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class G.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_landslide">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed where a landslide has dammed a valley.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake landslide</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class L.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_mine">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A lake occupying a disused mine or quarry pit.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake mine</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ artificial class M.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_phytogenic">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed by the growth of vegetation, such as a peat lake.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake phytogenic</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class P.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_riverine">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed by river processes, such as an oxbow or floodplain lake.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake riverine</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class R.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_solution">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed by the dissolution of soluble rock such as limestone (karst).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake solution</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class S.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_tectonic">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake formed by earth movement, such as faulting or subsidence.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake tectonic</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class T.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_volcanic">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A natural lake occupying a volcanic crater or caldera, or a basin dammed by volcanic deposits.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake volcanic</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ geomorphic class V.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_wetland">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A lake that forms part of a wetland.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake wetland</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ wetland class WL.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake_wetland_complex">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/lake"/>
+    <skos:definition xml:lang="en">A lake within a complex of wetlands.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:notation>lake wetland complex</skos:notation>
+    <skos:scopeNote xml:lang="en">FENZ wetland class WC.</skos:scopeNote>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/mangrove">
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>

@@ -26,6 +26,10 @@
         "@type": "xsd:date",
         "@value": "2026-07-09"
       },
+      "dct:modified": {
+        "@type": "xsd:date",
+        "@value": "2026-12-09"
+      },
       "dct:title": {
         "@language": "en",
         "@value": "NZLUM water features"
@@ -75,6 +79,23 @@
       }
     },
     {
+      "@id": "wtr:canal",
+      "@type": "skos:Concept",
+      "lu:colour": "#C3DFFF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "canal",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Distinguished from 'drain', which removes water from land."
+      }
+    },
+    {
       "@id": "wtr:drain",
       "@type": "skos:Concept",
       "lu:colour": "#C3DFFF",
@@ -109,9 +130,279 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "lake",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."
+      },
       "skos:usageNote": {
         "@language": "en",
         "@value": "Matches any value prefixed with 'lake' (e.g. 'lake bed')."
+      }
+    },
+    {
+      "@id": "wtr:lake_aeolian",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by wind action, typically a dune lake dammed by wind-blown sand."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake aeolian",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class W."
+      }
+    },
+    {
+      "@id": "wtr:lake_barrier_bar",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed where a bar of sediment, such as a coastal barrier or river bar, has dammed a valley or embayment."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake barrier bar",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class B."
+      }
+    },
+    {
+      "@id": "wtr:lake_constructed",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An artificial lake formed by excavation or embankment rather than by damming a watercourse."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake constructed",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class C."
+      }
+    },
+    {
+      "@id": "wtr:lake_dam",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake impounded or substantially raised by a dam, whatever its purpose (hydroelectricity, water supply, irrigation, flood control)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake dam",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class D. The water body is infrastructure: the land use is decided by the dam's purpose, 3.5.2 for hydroelectricity and 3.5.7 for water supply."
+      }
+    },
+    {
+      "@id": "wtr:lake_glacial",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by glacial action, occupying an ice-scoured basin or dammed by moraine."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake glacial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class G."
+      }
+    },
+    {
+      "@id": "wtr:lake_landslide",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed where a landslide has dammed a valley."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake landslide",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class L."
+      }
+    },
+    {
+      "@id": "wtr:lake_mine",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake occupying a disused mine or quarry pit."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake mine",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ artificial class M."
+      }
+    },
+    {
+      "@id": "wtr:lake_phytogenic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by the growth of vegetation, such as a peat lake."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake phytogenic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class P."
+      }
+    },
+    {
+      "@id": "wtr:lake_riverine",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by river processes, such as an oxbow or floodplain lake."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake riverine",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class R."
+      }
+    },
+    {
+      "@id": "wtr:lake_solution",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by the dissolution of soluble rock such as limestone (karst)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake solution",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class S."
+      }
+    },
+    {
+      "@id": "wtr:lake_tectonic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake formed by earth movement, such as faulting or subsidence."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake tectonic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class T."
+      }
+    },
+    {
+      "@id": "wtr:lake_volcanic",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A natural lake occupying a volcanic crater or caldera, or a basin dammed by volcanic deposits."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake volcanic",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ geomorphic class V."
+      }
+    },
+    {
+      "@id": "wtr:lake_wetland",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake that forms part of a wetland."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake wetland",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ wetland class WL."
+      }
+    },
+    {
+      "@id": "wtr:lake_wetland_complex",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "wtr:lake"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lake within a complex of wetlands."
+      },
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:notation": "lake wetland complex",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "FENZ wetland class WC."
       }
     },
     {
@@ -191,6 +482,6 @@
 </script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM water features</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features</p></div><h2>About</h2><dl><dt>Issued</dt><dd>2026-07-09<span class="lang">xsd:date</span></dd></dl><h2>Concepts (12)</h2><ul class="plain cols"><li><a href="/landuse/water-feature/drain">drain</a></li><li><a href="/landuse/water-feature/ice">ice</a></li><li><a href="/landuse/water-feature/lagoon">lagoon</a></li><li><a href="/landuse/water-feature/lake">lake</a></li><li><a href="/landuse/water-feature/mangrove">mangrove</a></li><li><a href="/landuse/water-feature/marine">marine</a></li><li><a href="/landuse/water-feature/mud">mud</a></li><li><a href="/landuse/water-feature/pond">pond</a></li><li><a href="/landuse/water-feature/reef">reef</a></li><li><a href="/landuse/water-feature/river">river</a></li><li><a href="/landuse/water-feature/sand">sand</a></li><li><a href="/landuse/water-feature/swamp">swamp</a></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/water_features.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/water_features.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/water_features.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM water features</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features</p></div><h2>About</h2><dl><dt>Issued</dt><dd>2026-07-09<span class="lang">xsd:date</span></dd></dl><h2>Concepts (27)</h2><ul class="plain cols"><li><a href="/landuse/water-feature/canal">canal</a></li><li><a href="/landuse/water-feature/drain">drain</a></li><li><a href="/landuse/water-feature/ice">ice</a></li><li><a href="/landuse/water-feature/lagoon">lagoon</a></li><li><a href="/landuse/water-feature/lake">lake</a><ul class="plain"><li><a href="/landuse/water-feature/lake_aeolian">lake aeolian</a></li><li><a href="/landuse/water-feature/lake_barrier_bar">lake barrier bar</a></li><li><a href="/landuse/water-feature/lake_constructed">lake constructed</a></li><li><a href="/landuse/water-feature/lake_dam">lake dam</a></li><li><a href="/landuse/water-feature/lake_glacial">lake glacial</a></li><li><a href="/landuse/water-feature/lake_landslide">lake landslide</a></li><li><a href="/landuse/water-feature/lake_mine">lake mine</a></li><li><a href="/landuse/water-feature/lake_phytogenic">lake phytogenic</a></li><li><a href="/landuse/water-feature/lake_riverine">lake riverine</a></li><li><a href="/landuse/water-feature/lake_solution">lake solution</a></li><li><a href="/landuse/water-feature/lake_tectonic">lake tectonic</a></li><li><a href="/landuse/water-feature/lake_volcanic">lake volcanic</a></li><li><a href="/landuse/water-feature/lake_wetland">lake wetland</a></li><li><a href="/landuse/water-feature/lake_wetland_complex">lake wetland complex</a></li></ul></li><li><a href="/landuse/water-feature/mangrove">mangrove</a></li><li><a href="/landuse/water-feature/marine">marine</a></li><li><a href="/landuse/water-feature/mud">mud</a></li><li><a href="/landuse/water-feature/pond">pond</a></li><li><a href="/landuse/water-feature/reef">reef</a></li><li><a href="/landuse/water-feature/river">river</a></li><li><a href="/landuse/water-feature/sand">sand</a></li><li><a href="/landuse/water-feature/swamp">swamp</a></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:modified</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/water_features.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/water_features.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/water_features.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
 </body>
 </html>

@@ -59,6 +59,11 @@
 
     - **1.3.1 Surface water supply** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMIaMwFAAJjAT8tZBExAAAAAElFTkSuQmCC" width="16" height="16" alt="#50816D"> `#50816D`
       An area managed as a catchment for water supply.
+      > [!NOTE]
+      > Includes the whole catchment managed for water supply, whatever its vegetation cover. Where the catchment is also a protected area and access or land use is restricted for water quality, classify as 1.3.1 and record the protected-area class as an ancillary use; where no such restriction applies, classify under the protected-area class with 1.3.1 as an ancillary use.
+      
+      > [!NOTE]
+      > The reservoir and intake works within the catchment are 3.5.7 Water extraction and transmission. A reservoir impounded by a dam carries the water attribute 'lake dam'.
 
     - **1.3.2 Ground water** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOoXD0NAANbAbueDOkuAAAAAElFTkSuQmCC" width="16" height="16" alt="#79AB96"> `#79AB96`
       An area managed as an aquifer recharge zone.
@@ -513,7 +518,9 @@
       Areas with specialised improvements for the slaughter of stock and the preparation of meat for the wholesale market.
 
   - **3.5.0 Utilities** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOYGtAKAALoAWvZyuABAAAAAElFTkSuQmCC" width="16" height="16" alt="#955085"> `#955085`
-    Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure.
+    Land occupied by infrastructure for generating, transmitting or distributing electricity; for treating, storing or transmitting gas; for extracting, treating, storing or transmitting water; or for navigation and communication.
+    > [!NOTE]
+    > Limited to the land that the infrastructure occupies. A catchment managed for water supply is 1.3.1 Surface water supply and an aquifer recharge zone is 1.3.2 Ground water, even where the works that serve them are 3.5.7.
 
     - **3.5.1 Fuel powered electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMoC1oMAAKtAWwztZ0AAAAAAElFTkSuQmCC" width="16" height="16" alt="#7652A3"> `#7652A3`
       Facilities that produce electricity by burning fossil fuels such as coal, oil, and natural gas.
@@ -522,6 +529,9 @@
       Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity.
       > [!NOTE]
       > Includes canals and other water conveyance infrastructure associated with hydroelectricity generation.
+      
+      > [!NOTE]
+      > Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2.
 
     - **3.5.3 Wind electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO4tukvAATnAoYX4jGCAAAAAElFTkSuQmCC" width="16" height="16" alt="#D6B2FD"> `#D6B2FD`
       Power generation from wind, including wind farms.
@@ -542,9 +552,15 @@
       > Treatment plants, storage facilities, pipelines.
 
     - **3.5.7 Water extraction and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO41LkfAARLAhv8XzOjAAAAAElFTkSuQmCC" width="16" height="16" alt="#D289BF"> `#D289BF`
-      Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs.
+      Facilities and infrastructure for extracting, purifying, treating, storing, and transporting water from natural sources to meet human needs.
       > [!NOTE]
-      > Includes drinking water reservoirs.
+      > Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs.
+      
+      > [!NOTE]
+      > Includes a water supply reservoir that exists only because of a dam (water attribute 'lake dam'), as a hydro lake is 3.5.2. A natural lake from which water is drawn keeps its own classification; only the intake works are 3.5.7.
+      
+      > [!NOTE]
+      > Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply.
 
     - **3.5.8 Navigation and communication** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4tOweAAUEAnfP6QVBAAAAAElFTkSuQmCC" width="16" height="16" alt="#F2A6DE"> `#F2A6DE`
       Navigation and communication infrastructure.

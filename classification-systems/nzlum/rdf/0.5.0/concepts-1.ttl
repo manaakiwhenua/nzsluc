@@ -187,6 +187,10 @@ luc:surface_water_supply a skos:Concept ;
   lu:colour "#50816D" ;
   skos:prefLabel "Surface water supply"@en ;
   skos:definition "An area managed as a catchment for water supply."@en ;
+  skos:scopeNote "Includes the whole catchment managed for water supply, whatever its vegetation cover. Where the catchment is also a protected area and access or land use is restricted for water quality, classify as 1.3.1 and record the protected-area class as an ancillary use; where no such restriction applies, classify under the protected-area class with 1.3.1 as an ancillary use."@en ;
+  skos:scopeNote "The reservoir and intake works within the catchment are 3.5.7 Water extraction and transmission. A reservoir impounded by a dam carries the water attribute 'lake dam'."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/86> ;
+  skos:changeNote "Scope notes added at v0.5.0 to make 1.3.1, not 3.5.0, the home of natural water-collection areas, and to settle precedence where a supply catchment is also a protected area."@en ;
 .
 
 luc:ground_water a skos:Concept ;

@@ -28,6 +28,7 @@ wtr:lake.ttl a foaf:Document ;
 wtr:lake a skos:Concept ;
     skos:inScheme lus:water_features ;
     skos:notation "lake" ;
+    skos:scopeNote "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."@en ;
     skos:usageNote "Matches any value prefixed with 'lake' (e.g. 'lake bed')."@en ;
     foaf:isPrimaryTopicOf wtr:lake.html ;
     lu:colour "#C3DFFF" .
