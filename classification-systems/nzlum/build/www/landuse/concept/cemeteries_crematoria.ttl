@@ -1,0 +1,42 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:cemeteries_crematoria.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:cemeteries_crematoria.jsonld,
+        luc:cemeteries_crematoria.rdf,
+        luc:cemeteries_crematoria.ttl .
+
+luc:cemeteries_crematoria.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:cemeteries_crematoria .
+
+luc:cemeteries_crematoria.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:cemeteries_crematoria .
+
+luc:cemeteries_crematoria.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:cemeteries_crematoria .
+
+luc:community_services skos:notation "3.2.3" ;
+    skos:prefLabel "Community services"@en .
+
+luc:cemeteries_crematoria a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land set apart for burial or cremation."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Cemeteries, urupā, crematoria, natural burial grounds."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.7" ;
+    skos:prefLabel "Cemeteries and crematoria"@en ;
+    skos:scopeNote "An urupā or cemetery that is set apart, reserved or administered as a burial ground, for example as a Māori reservation or a council cemetery, is 3.10.7, whether or not it is open to further burials. Where it is also recorded as a heritage site, 1.2.1 Indigenous cultural heritage or 1.2.2 Cultural heritage is recorded as an ancillary use. A burial place known only through heritage or archaeological records, such as one within a historic pā site, is 1.2.1 or 1.2.2."@en ;
+    foaf:isPrimaryTopicOf luc:cemeteries_crematoria.html ;
+    lu:colour "#FFA8C2" .
+

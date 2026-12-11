@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services">
+    <skos:notation>3.2.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
+  </rdf:Description>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used for emergency response, policing, courts and corrections.</skos:definition>
+    <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
+    <skos:example xml:lang="en">Fire stations, police stations, ambulance stations, courts, prisons and other places of detention.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Emergency services and justice</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+    <lu:colour>#A4546E</lu:colour>
+  </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice"/>
+  </foaf:Document>
+</rdf:RDF>

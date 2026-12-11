@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:civic_cultural",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:civic_cultural.html"
+      },
+      "lu:colour": "#BA6882",
+      "skos:broader": {
+        "@id": "luc:community_services"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/89"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land used for government services that the public visits in person, and for public cultural institutions."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Council service centres, community halls and centres, libraries, museums, galleries, war memorials."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.10.4",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Civic and cultural"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Administrative offices, including those of central and local government, are 3.3.2 Office. A public-facing service in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0). Theatres and concert venues are 3.3.4 Entertainment."
+      }
+    },
+    {
+      "@id": "luc:civic_cultural.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:civic_cultural.jsonld"
+        },
+        {
+          "@id": "luc:civic_cultural.rdf"
+        },
+        {
+          "@id": "luc:civic_cultural.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:civic_cultural.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:civic_cultural"
+      }
+    },
+    {
+      "@id": "luc:civic_cultural.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:civic_cultural"
+      }
+    },
+    {
+      "@id": "luc:civic_cultural.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:civic_cultural"
+      }
+    },
+    {
+      "@id": "luc:community_services",
+      "skos:notation": "3.2.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Community services"
+      }
+    }
+  ]
+}

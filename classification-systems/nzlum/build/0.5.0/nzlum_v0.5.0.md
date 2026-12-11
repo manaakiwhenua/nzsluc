@@ -56,15 +56,13 @@
 |  |  |  |  |  |  | 3.1.3 | Detached housing | #815E5B |
 |  |  |  |  |  |  | 3.1.4 | Rural residential | #A87A76 |
 |  |  |  |  |  |  | 3.1.5 | Communal residential | #C8A29D |
-|  |  |  | 3.2.0 | Public recreation and services | #C19878 | 3.2.1 | Outdoor recreation | #C19878 |
+|  |  |  | 3.2.0 | Recreation | #C19878 | 3.2.1 | Outdoor recreation | #C19878 |
 |  |  |  |  |  |  | 3.2.2 | Indoor recreation | #958273 |
-|  |  |  |  |  |  | 3.2.3 | Community services | #E09962 |
 |  |  |  | 3.3.0 | Commercial | #6E94BA | 3.3.1 | Retail | #6E94BA |
 |  |  |  |  |  |  | 3.3.2 | Office | #396285 |
 |  |  |  |  |  |  | 3.3.3 | Hospitality | #A4CAF2 |
 |  |  |  |  |  |  | 3.3.4 | Entertainment | #89AFD6 |
-|  |  |  |  |  |  | 3.3.5 | Healthcare | #D0E5FC |
-|  |  |  |  |  |  | 3.3.6 | Transportation & warehousing | #547B9F |
+|  |  |  |  |  |  | 3.3.5 | Transportation & warehousing | #547B9F |
 |  |  |  | 3.4.0 | Manufacturing and industrial | #9598A8 | 3.4.1 | General purpose factory | #9598A8 |
 |  |  |  |  |  |  | 3.4.2 | Food processing factory | #CED1E2 |
 |  |  |  |  |  |  | 3.4.3 | Major industrial complex | #838695 |
@@ -96,3 +94,11 @@
 |  |  |  | 3.9.0 | Vacant and transitioning land | #D69B97 | 3.9.1 | Brownfield development | #87636E |
 |  |  |  |  |  |  | 3.9.2 | Greenfield development | #AC8792 |
 |  |  |  |  |  |  | 3.9.3 | Idle and derelict land | #D3ACB7 |
+|  |  |  | 3.10.0 | Community services | #BA6882 | 3.10.1 | Education | #782C48 |
+|  |  |  |  |  |  | 3.10.2 | Health | #8E405B |
+|  |  |  |  |  |  | 3.10.3 | Emergency services and justice | #A4546E |
+|  |  |  |  |  |  | 3.10.4 | Civic and cultural | #BA6882 |
+|  |  |  |  |  |  | 3.10.5 | Religious | #D17D97 |
+|  |  |  |  |  |  | 3.10.6 | Marae | #E892AC |
+|  |  |  |  |  |  | 3.10.7 | Cemeteries and crematoria | #FFA8C2 |
+|  |  |  |  |  |  | 3.10.8 | Defence facilities | #F9CBD8 |
