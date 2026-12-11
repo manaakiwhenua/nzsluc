@@ -356,6 +356,62 @@ com:vegetables_and_herbs a skos:Collection ;
         com:zucchini ;
     skos:prefLabel "Vegetables and herbs"@en .
 
+luc:apartment_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0, replacing 'High-density residential' at the same notation."@en ;
+    skos:definition "Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Apartment blocks and towers, walk-up blocks of flats, residential floors above shops."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.1" ;
+    skos:prefLabel "Apartments"@en ;
+    skos:scopeNote "A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use."@en ;
+    lu:colour "#4C3B39" .
+
+luc:attached_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0, replacing 'Medium-density residential' at the same notation. The class is defined by building form rather than dwellings per hectare; low-rise apartments, formerly an example here, are now 3.1.1."@en ;
+    skos:definition "Land occupied by dwellings that share one or more walls with a neighbouring dwelling, where each dwelling has its own ground floor and its own entrance."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Terraced houses, townhouses, semi-detached houses and duplexes, single-storey units joined in a row."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.2" ;
+    skos:prefLabel "Attached housing"@en ;
+    skos:scopeNote "Joined dwellings with one stacked above another are 3.1.1 Apartments."@en ;
+    lu:colour "#644E4C" .
+
+luc:communal_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential."@en ;
+    skos:definition "Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.5" ;
+    skos:prefLabel "Communal residential"@en ;
+    skos:scopeNote "A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it."@en,
+        "Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5."@en,
+        "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."@en,
+        "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."@en ;
+    lu:colour "#C8A29D" .
+
+luc:detached_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0, replacing 'Low-density residential' at the same notation. The class is defined by building form rather than by lot size or zone; large-lot and low-density zoning is recorded in the zone attribute."@en ;
+    skos:definition "Land occupied by buildings that each hold one dwelling and stand apart from neighbouring dwellings, in an urban or settlement setting."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Houses, baches and holiday homes, cottages."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.3" ;
+    skos:prefLabel "Detached housing"@en ;
+    skos:scopeNote "A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential."@en,
+        "May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3."@en ;
+    lu:colour "#815E5B" .
+
 luc:permanent_carbon_forest a skos:Concept ;
     owl:deprecated true ;
     skos:broader luc:plantation_forests ;
@@ -2815,16 +2871,6 @@ perm:petroleum_permit_mining a skos:Concept ;
     skos:notation "petroleum permit mining" ;
     skos:scopeNote "Source: New Zealand Petroleum and Minerals petroleum permits."@en .
 
-lus:nzlum0.5.0 a skos:ConceptScheme ;
-    dct:created "2026-12-09"^^xsd:date ;
-    dct:isVersionOf lus:nzlum ;
-    owl:versionInfo "0.5.0" ;
-    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
-    skos:hasTopConcept luc:built_environment,
-        luc:conservation,
-        luc:production_agriculture_plantations ;
-    adms:status lu_status:draft .
-
 lu_status:draft a rdfs:Resource ;
     rdfs:label "Draft"@en .
 
@@ -3097,20 +3143,6 @@ com:sheep a skos:Concept ;
     skos:notation "sheep" ;
     skos:usageNote "Specify meat, dairy, stud or wool where appropriate."@en .
 
-luc:residential a skos:Concept ;
-    skos:broader luc:built_environment ;
-    skos:definition "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
-    skos:narrower luc:high_density_residential,
-        luc:low_density_residential,
-        luc:medium_density_residential,
-        luc:rural_residential ;
-    skos:notation "3.1.0" ;
-    skos:prefLabel "Residential"@en ;
-    skos:scopeNote "The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’"@en ;
-    skos:usageNote "Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification."@en ;
-    lu:colour "#815E5B" .
-
 luc:short_rotation_seasonal_cropping a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/65>,
@@ -3158,6 +3190,16 @@ luc:vacant_and_transitioning_land a skos:Concept ;
     skos:prefLabel "Vacant and transitioning land"@en ;
     skos:scopeNote "In the case of greenfield development where land use is transitioning to a built-environment category, classify under 3.9.0 Vacant and transitioning land (or a subclass) rather than 2.8.0."@en ;
     lu:colour "#BCBFE1" .
+
+lus:nzlum0.5.0 a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:isVersionOf lus:nzlum ;
+    owl:versionInfo "0.5.0" ;
+    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
+    skos:hasTopConcept luc:built_environment,
+        luc:conservation,
+        luc:production_agriculture_plantations ;
+    adms:status lu_status:draft .
 
 luc:intensive_animal_production a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
@@ -3299,6 +3341,20 @@ luc:minimal_use_relatively_natural a skos:Concept ;
     skos:prefLabel "Minimal use from relatively natural environments"@en ;
     skos:scopeNote "Where native grasses have been deliberately and extensively replaced with other species, the land use should not be classified under class 1."@en ;
     lu:colour "#FFC77A" .
+
+luc:residential a skos:Concept ;
+    skos:broader luc:built_environment ;
+    skos:definition "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities."@en ;
+    skos:inScheme lus:nzlum0.4.0 ;
+    skos:narrower luc:high_density_residential,
+        luc:low_density_residential,
+        luc:medium_density_residential,
+        luc:rural_residential ;
+    skos:notation "3.1.0" ;
+    skos:prefLabel "Residential"@en ;
+    skos:scopeNote "The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’"@en ;
+    skos:usageNote "Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification."@en ;
+    lu:colour "#815E5B" .
 
 luc:utilities a skos:Concept ;
     skos:broader luc:built_environment ;

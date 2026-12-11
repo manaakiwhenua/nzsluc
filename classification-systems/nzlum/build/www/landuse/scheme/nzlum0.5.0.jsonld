@@ -155,6 +155,43 @@
       }
     },
     {
+      "@id": "luc:apartment_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#4C3B39",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'High-density residential' at the same notation."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Apartment blocks and towers, walk-up blocks of flats, residential floors above shops."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Apartments"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use."
+      }
+    },
+    {
       "@id": "luc:aquaculture",
       "@type": "skos:Concept",
       "lu:colour": "#F5C0B2",
@@ -224,6 +261,43 @@
       "skos:usageNote": {
         "@language": "en",
         "@value": "The specific commodity or commodities should be noted if known."
+      }
+    },
+    {
+      "@id": "luc:attached_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#644E4C",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'Medium-density residential' at the same notation. The class is defined by building form rather than dwellings per hectare; low-rise apartments, formerly an example here, are now 3.1.1."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by dwellings that share one or more walls with a neighbouring dwelling, where each dwelling has its own ground floor and its own entrance."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Terraced houses, townhouses, semi-detached houses and duplexes, single-storey units joined in a row."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Attached housing"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Joined dwellings with one stacked above another are 3.1.1 Apartments."
       }
     },
     {
@@ -367,6 +441,57 @@
         "@language": "en",
         "@value": "Central government offices when these are privately rented should be captured in this category, even if they are public-facing."
       }
+    },
+    {
+      "@id": "luc:communal_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#C8A29D",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.5",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Communal residential"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it."
+        },
+        {
+          "@language": "en",
+          "@value": "Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5."
+        },
+        {
+          "@language": "en",
+          "@value": "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."
+        },
+        {
+          "@language": "en",
+          "@value": "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."
+        }
+      ]
     },
     {
       "@id": "luc:community_services",
@@ -604,6 +729,49 @@
         "@language": "en",
         "@value": "Can include contaminated land."
       }
+    },
+    {
+      "@id": "luc:detached_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#815E5B",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'Low-density residential' at the same notation. The class is defined by building form rather than by lot size or zone; large-lot and low-density zoning is recorded in the zone attribute."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by buildings that each hold one dwelling and stand apart from neighbouring dwellings, in an urban or settlement setting."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Houses, baches and holiday homes, cottages."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Detached housing"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential."
+        },
+        {
+          "@language": "en",
+          "@value": "May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3."
+        }
+      ]
     },
     {
       "@id": "luc:effluent_pond",
@@ -1114,26 +1282,6 @@
       }
     },
     {
-      "@id": "luc:high_density_residential",
-      "@type": "skos:Concept",
-      "lu:colour": "#4C3B39",
-      "skos:broader": {
-        "@id": "luc:residential"
-      },
-      "skos:definition": {
-        "@language": "en",
-        "@value": "Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density."
-      },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.5.0"
-      },
-      "skos:notation": "3.1.1",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "High-density residential"
-      }
-    },
-    {
       "@id": "luc:horse_studs",
       "@type": "skos:Concept",
       "lu:colour": "#DDAA9D",
@@ -1492,26 +1640,6 @@
       ]
     },
     {
-      "@id": "luc:low_density_residential",
-      "@type": "skos:Concept",
-      "lu:colour": "#815E5B",
-      "skos:broader": {
-        "@id": "luc:residential"
-      },
-      "skos:definition": {
-        "@language": "en",
-        "@value": "Residential properties within urban boundaries that fall within large-lot or low-density residential zones and are often single-family, one- to two- storey houses with yards and landscaping and lower population density."
-      },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.5.0"
-      },
-      "skos:notation": "3.1.3",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Low-density residential"
-      }
-    },
-    {
       "@id": "luc:major_industrial_complex",
       "@type": "skos:Concept",
       "lu:colour": "#838695",
@@ -1573,34 +1701,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Manufacturing and industrial"
-      }
-    },
-    {
-      "@id": "luc:medium_density_residential",
-      "@type": "skos:Concept",
-      "lu:colour": "#644E4C",
-      "skos:broader": {
-        "@id": "luc:residential"
-      },
-      "skos:definition": {
-        "@language": "en",
-        "@value": "Areas featuring a moderate concentration of housing units per unit of land area, often in suburban or semi-urban settings."
-      },
-      "skos:example": {
-        "@language": "en",
-        "@value": "Townhouses, terraced housing, low-rise apartments."
-      },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.5.0"
-      },
-      "skos:notation": "3.1.2",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Medium-density residential"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Alignment to the Medium Density Residential Standards (MfE 2022) should be considered."
       }
     },
     {
@@ -2463,22 +2563,34 @@
       "skos:broader": {
         "@id": "luc:built_environment"
       },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "At v0.5.0 the tertiary classes became a housing typology. 3.1.1 High-density, 3.1.2 Medium-density and 3.1.3 Low-density residential were replaced by 3.1.1 Apartments, 3.1.2 Attached housing and 3.1.3 Detached housing, and 3.1.5 Communal residential was added. The notations are kept but the classes do not correspond one-to-one, so 0.4 data should not be relabelled by code."
+        }
+      ],
       "skos:definition": {
         "@language": "en",
-        "@value": "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities."
+        "@value": "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types."
       },
       "skos:inScheme": {
         "@id": "lus:nzlum0.5.0"
       },
       "skos:narrower": [
         {
-          "@id": "luc:high_density_residential"
+          "@id": "luc:apartment_residential"
         },
         {
-          "@id": "luc:low_density_residential"
+          "@id": "luc:attached_residential"
         },
         {
-          "@id": "luc:medium_density_residential"
+          "@id": "luc:communal_residential"
+        },
+        {
+          "@id": "luc:detached_residential"
         },
         {
           "@id": "luc:rural_residential"
@@ -2489,14 +2601,26 @@
         "@language": "en",
         "@value": "Residential"
       },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’"
-      },
-      "skos:usageNote": {
-        "@language": "en",
-        "@value": "Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification."
-      }
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’"
+        },
+        {
+          "@language": "en",
+          "@value": "The tertiary classes 3.1.1 to 3.1.3 describe the form of the housing, not necessarily its density."
+        }
+      ],
+      "skos:usageNote": [
+        {
+          "@language": "en",
+          "@value": "3.1.4 Rural residential is decided by setting and lot size which takes precedence over 3.1.1 to 3.1.3. Communal accommodation is 3.1.5 Communal residential in any setting. Where a site holds housing of more than one form, classify it by the form that occupies most of its residential area."
+        },
+        {
+          "@language": "en",
+          "@value": "Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification."
+        }
+      ]
     },
     {
       "@id": "luc:retail",

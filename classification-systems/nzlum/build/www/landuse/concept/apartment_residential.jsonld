@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:apartment_residential",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:apartment_residential.html"
+      },
+      "lu:colour": "#4C3B39",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'High-density residential' at the same notation."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Apartment blocks and towers, walk-up blocks of flats, residential floors above shops."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Apartments"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use."
+      }
+    },
+    {
+      "@id": "luc:apartment_residential.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:apartment_residential.jsonld"
+        },
+        {
+          "@id": "luc:apartment_residential.rdf"
+        },
+        {
+          "@id": "luc:apartment_residential.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:apartment_residential.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:apartment_residential"
+      }
+    },
+    {
+      "@id": "luc:apartment_residential.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:apartment_residential"
+      }
+    },
+    {
+      "@id": "luc:apartment_residential.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:apartment_residential"
+      }
+    },
+    {
+      "@id": "luc:residential",
+      "skos:notation": "3.1.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Residential"
+      }
+    }
+  ]
+}

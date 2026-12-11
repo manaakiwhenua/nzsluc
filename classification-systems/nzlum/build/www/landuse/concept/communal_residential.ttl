@@ -1,0 +1,45 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:communal_residential.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:communal_residential.jsonld,
+        luc:communal_residential.rdf,
+        luc:communal_residential.ttl .
+
+luc:communal_residential.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:communal_residential .
+
+luc:communal_residential.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:communal_residential .
+
+luc:communal_residential.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:communal_residential .
+
+luc:residential skos:notation "3.1.0" ;
+    skos:prefLabel "Residential"@en .
+
+luc:communal_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential."@en ;
+    skos:definition "Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.5" ;
+    skos:prefLabel "Communal residential"@en ;
+    skos:scopeNote "A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it."@en,
+        "Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5."@en,
+        "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."@en,
+        "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."@en ;
+    foaf:isPrimaryTopicOf luc:communal_residential.html ;
+    lu:colour "#C8A29D" .
+

@@ -1,0 +1,42 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:apartment_residential.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:apartment_residential.jsonld,
+        luc:apartment_residential.rdf,
+        luc:apartment_residential.ttl .
+
+luc:apartment_residential.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:apartment_residential .
+
+luc:apartment_residential.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:apartment_residential .
+
+luc:apartment_residential.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:apartment_residential .
+
+luc:residential skos:notation "3.1.0" ;
+    skos:prefLabel "Residential"@en .
+
+luc:apartment_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0, replacing 'High-density residential' at the same notation."@en ;
+    skos:definition "Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Apartment blocks and towers, walk-up blocks of flats, residential floors above shops."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.1" ;
+    skos:prefLabel "Apartments"@en ;
+    skos:scopeNote "A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use."@en ;
+    foaf:isPrimaryTopicOf luc:apartment_residential.html ;
+    lu:colour "#4C3B39" .
+

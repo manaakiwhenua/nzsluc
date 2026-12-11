@@ -51,10 +51,11 @@
 |  |  |  |  |  |  | 2.8.3 | Degraded land | #94A599 |
 |  |  |  |  |  |  | 2.8.4 | No defined use | #DBEDE0 |
 |  |  |  | 2.9.0 | Smallholder farm | #E5D64F |  |  |  |
-| 3.0.0 | Built environment | #8E7A78 | 3.1.0 | Residential | #815E5B | 3.1.1 | High-density residential | #4C3B39 |
-|  |  |  |  |  |  | 3.1.2 | Medium-density residential | #644E4C |
-|  |  |  |  |  |  | 3.1.3 | Low-density residential | #815E5B |
+| 3.0.0 | Built environment | #8E7A78 | 3.1.0 | Residential | #815E5B | 3.1.1 | Apartments | #4C3B39 |
+|  |  |  |  |  |  | 3.1.2 | Attached housing | #644E4C |
+|  |  |  |  |  |  | 3.1.3 | Detached housing | #815E5B |
 |  |  |  |  |  |  | 3.1.4 | Rural residential | #A87A76 |
+|  |  |  |  |  |  | 3.1.5 | Communal residential | #C8A29D |
 |  |  |  | 3.2.0 | Public recreation and services | #C19878 | 3.2.1 | Outdoor recreation | #C19878 |
 |  |  |  |  |  |  | 3.2.2 | Indoor recreation | #958273 |
 |  |  |  |  |  |  | 3.2.3 | Community services | #E09962 |
