@@ -1,0 +1,42 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:community_services skos:notation "3.2.3" ;
+    skos:prefLabel "Community services"@en .
+
+luc:health_services.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:health_services.jsonld,
+        luc:health_services.rdf,
+        luc:health_services.ttl .
+
+luc:health_services.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:health_services .
+
+luc:health_services.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:health_services .
+
+luc:health_services.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:health_services .
+
+luc:health_services a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0. Brings together public health facilities, formerly in 3.2.3 Community services, and private ones, formerly 3.3.5 Healthcare, which was retired."@en ;
+    skos:definition "Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.2" ;
+    skos:prefLabel "Health"@en ;
+    skos:scopeNote "Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0)."@en ;
+    foaf:isPrimaryTopicOf luc:health_services.html ;
+    lu:colour "#8E405B" .
+

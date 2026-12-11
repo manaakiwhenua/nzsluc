@@ -45,6 +45,8 @@
 
     - **1.2.1 Indigenous cultural heritage** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNoZzYAAAHPALsJ/QuPAAAAAElFTkSuQmCC" width="16" height="16" alt="#870330"> `#870330`
       Indigenous cultural heritage sites and areas (e.g. historical pā sites, New Zealand land wars sites, and other indigenous heritage sites).
+      > [!NOTE]
+      > An urupā set apart, reserved or administered as a burial ground is 3.10.7 Cemeteries and crematoria, with this class recorded as an ancillary use where it is also a heritage site. A burial place known only through heritage or archaeological records remains in this class.
 
     - **1.2.2 Cultural heritage** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYq+sFAAKvASXE0oHfAAAAAElFTkSuQmCC" width="16" height="16" alt="#AD2D4A"> `#AD2D4A`
       Cultural heritage areas (e.g. historical mining sites, selected DOC 'iconic sites', Toru Whenua and other cultural landmarks).
@@ -87,7 +89,7 @@
     - **1.3.6 Defence land** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4P08cAARUAbVwdE2/AAAAAElFTkSuQmCC" width="16" height="16" alt="#FF9E17"> `#FF9E17`
       Natural areas allocated to field training, weapons testing, and other field defence uses, predominantly in rural areas.
       > [!NOTE]
-      > Areas associated with buildings or more built environments on defence land are captured under an urban class.
+      > Built-up areas on defence land, such as camps, bases and airfields, are 3.10.8 Defence facilities.
       
       > [!TIP]
       > **Example**
@@ -95,7 +97,7 @@
       
       > [!TIP]
       > **Example**
-      > Waiouru Military Camp
+      > Waiouru Military Training Area
 
     - **1.3.7 Environmental & infrastructure protection** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4vbMSAATgAi52GbEGAAAAAElFTkSuQmCC" width="16" height="16" alt="#FBB979"> `#FBB979`
       Land, usually under vegetative cover, used for non-production or environmental purposes (e.g. prevention of land degradation, windbreaks, shade, shelter). Includes land with a primary purpose of flood management (e.g. stop banks, spillways).
@@ -445,17 +447,17 @@
       > A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it.
       
       > [!NOTE]
-      > Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare.
+      > Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is 3.10.2 Health.
       
       > [!NOTE]
-      > Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.
+      > Excludes prisons and other places of detention, which are 3.10.3 Emergency services and justice, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.
       
       > [!TIP]
       > **Example**
       > Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges.
 
-  - **3.2.0 Public recreation and services** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4OKMCAAPvAdK4oDXVAAAAAElFTkSuQmCC" width="16" height="16" alt="#C19878"> `#C19878`
-    Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population.
+  - **3.2.0 Recreation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4OKMCAAPvAdK4oDXVAAAAAElFTkSuQmCC" width="16" height="16" alt="#C19878"> `#C19878`
+    Land designated for recreational facilities, serving the recreational needs of the population.
 
     - **3.2.1 Outdoor recreation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4OKMCAAPvAdK4oDXVAAAAAElFTkSuQmCC" width="16" height="16" alt="#C19878"> `#C19878`
       Land areas dedicated to leisure activities conducted in natural or semi-natural settings, typically with considerable unsealed vegetated areas.
@@ -475,28 +477,28 @@
       > **Example**
       > Sports centres, gyms, swimming pools, indoor arenas.
 
-    - **3.2.3 Community services** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4MDMJAAQ4AdzCcZ2TAAAAAElFTkSuQmCC" width="16" height="16" alt="#E09962"> `#E09962`
-      Land used for providing essential services and facilities to support the local community.
-      > [!TIP]
-      > **Example**
-      > Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.
-
   - **3.3.0 Commercial** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPIm7ILAAMwAb236t5WAAAAAElFTkSuQmCC" width="16" height="16" alt="#6E94BA"> `#6E94BA`
-    Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing.
+    Land in a built environment context used for economic activities that sell goods or services, including retail, office, hospitality, entertainment, transportation, and warehousing.
     > [!TIP]
-    > Central government offices when these are privately rented should be captured in this category, even if they are public-facing.
+    > Classify by function, not by who owns or rents the premises. A public service occupying a tenancy within a commercial building, such as a government service centre in an office block or a medical centre in a shopping mall, takes the building's class with the service recorded as an ancillary use; on a site of its own it takes its 3.10 Community services class.
 
     - **3.3.1 Retail** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPIm7ILAAMwAb236t5WAAAAAElFTkSuQmCC" width="16" height="16" alt="#6E94BA"> `#6E94BA`
       Areas used for the sale of goods and services directly to consumers.
+      > [!NOTE]
+      > Includes premises selling services directly to the public, such as hairdressers, pharmacies and veterinary clinics.
+      
       > [!TIP]
       > **Example**
       > Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets.
 
     - **3.3.2 Office** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOwTGoFAAH4ASGeYzzQAAAAAElFTkSuQmCC" width="16" height="16" alt="#396285"> `#396285`
       Land and buildings primarily used for administrative, professional, or managerial activities.
+      > [!NOTE]
+      > Includes the administrative offices of central and local government. A council service centre or other public-facing government service on a site of its own is 3.10.4 Civic and cultural; within an office building it takes this class, with 3.10.4 recorded as an ancillary use.
+      
       > [!TIP]
       > **Example**
-      > Corporate offices, professional services, banks, government buildings, business parks, coworking spaces.
+      > Corporate offices, professional services, banks, government administrative offices, business parks, coworking spaces.
 
     - **3.3.3 Hospitality** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYcuoTAAR2AmFT14HzAAAAAElFTkSuQmCC" width="16" height="16" alt="#A4CAF2"> `#A4CAF2`
       Land and buildings providing accommodation, food, and beverage services to the public.
@@ -510,13 +512,7 @@
       > **Example**
       > Cinemas, theatres, amusement parks, casinos, concert venues.
 
-    - **3.3.5 Healthcare** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO48PQPAAU6ArLl7DdjAAAAAElFTkSuQmCC" width="16" height="16" alt="#D0E5FC"> `#D0E5FC`
-      Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury.
-      > [!TIP]
-      > **Example**
-      > Hospitals, specialist clinics, physiotherapists, medical offices, laboratories
-
-    - **3.3.6 Transportation & warehousing** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMIqZ4PAAKVAW9Um9P2AAAAAElFTkSuQmCC" width="16" height="16" alt="#547B9F"> `#547B9F`
+    - **3.3.5 Transportation & warehousing** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMIqZ4PAAKVAW9Um9P2AAAAAElFTkSuQmCC" width="16" height="16" alt="#547B9F"> `#547B9F`
       Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots.
       > [!NOTE]
       > Excludes airports, ports, roads, and train stations (captured under 3.6.0)
@@ -703,3 +699,82 @@
 
     - **3.9.3 Idle and derelict land** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO4vGY7AASMAjeY31AHAAAAAElFTkSuQmCC" width="16" height="16" alt="#D3ACB7"> `#D3ACB7`
       Derelict land and developed land that is idle.
+
+  - **3.10.0 Community services** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYldEEAAOEAaWUk6QiAAAAAElFTkSuQmCC" width="16" height="16" alt="#BA6882"> `#BA6882`
+    Land used to provide public and community services other than recreation, whether to a local community or nationally.
+    > [!NOTE]
+    > Classified by function rather than ownership: a private school, hospital or clinic belongs here as a public one does.
+    
+    > [!NOTE]
+    > Facilities on one site that serve one institution take that institution's class, with any other class recorded as an ancillary use. For example, halls of residence on a campus are 3.10.1 Education with 3.1.5 Communal residential ancillary.
+    
+    > [!TIP]
+    > Use 3.10.0 when a site is known to provide a community service but its kind is not known.
+
+    - **3.10.1 Education** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOo0PEAAAIMAO1n5wVKAAAAAElFTkSuQmCC" width="16" height="16" alt="#782C48"> `#782C48`
+      Land used for teaching and learning, from early childhood education to tertiary institutions.
+      > [!NOTE]
+      > Halls of residence on a campus and school boarding houses are part of this class, with 3.1.5 Communal residential recorded as an ancillary use.
+      
+      > [!TIP]
+      > **Example**
+      > Early childhood centres, kōhanga reo, primary and secondary schools, kura kaupapa Māori, polytechnics, universities.
+
+    - **3.10.2 Health** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPoc4gGAAKJASrJ+y/+AAAAAElFTkSuQmCC" width="16" height="16" alt="#8E405B"> `#8E405B`
+      Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated.
+      > [!NOTE]
+      > Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0).
+      
+      > [!TIP]
+      > **Example**
+      > Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories.
+
+    - **3.10.3 Emergency services and justice** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYEpIHAAMGAWfPlFmWAAAAAElFTkSuQmCC" width="16" height="16" alt="#A4546E"> `#A4546E`
+      Land used for emergency response, policing, courts and corrections.
+      > [!TIP]
+      > **Example**
+      > Fire stations, police stations, ambulance stations, courts, prisons and other places of detention.
+
+    - **3.10.4 Civic and cultural** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYldEEAAOEAaWUk6QiAAAAAElFTkSuQmCC" width="16" height="16" alt="#BA6882"> `#BA6882`
+      Land used for government services that the public visits in person, and for public cultural institutions.
+      > [!NOTE]
+      > Administrative offices, including those of central and local government, are 3.3.2 Office. A public-facing service in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0). Theatres and concert venues are 3.3.4 Entertainment.
+      
+      > [!TIP]
+      > **Example**
+      > Council service centres, community halls and centres, libraries, museums, galleries, war memorials.
+
+    - **3.10.5 Religious** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO4WDsdAAQIAeYwdxcdAAAAAElFTkSuQmCC" width="16" height="16" alt="#D17D97"> `#D17D97`
+      Land used for religious worship and associated religious community facilities.
+      > [!NOTE]
+      > A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6.
+      
+      > [!TIP]
+      > **Example**
+      > Churches, chapels, temples, mosques, gurdwaras, synagogues.
+
+    - **3.10.6 Marae** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4MWkNAASMAifR+kd5AAAAAElFTkSuQmCC" width="16" height="16" alt="#E892AC"> `#E892AC`
+      Land used as a marae: the ātea and the buildings around it, such as the wharenui and wharekai, where a hapū or iwi gathers for hui, tangihanga and other occasions.
+      > [!NOTE]
+      > Sleeping accommodation in a wharenui is part of marae use. Papakāinga housing around a marae is residential, classified by building form. An urupā is 3.10.7 Cemeteries and crematoria.
+
+    - **3.10.7 Cemeteries and crematoria** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4v+IQAAUTAmqC2doWAAAAAElFTkSuQmCC" width="16" height="16" alt="#FFA8C2"> `#FFA8C2`
+      Land set apart for burial or cremation.
+      > [!NOTE]
+      > An urupā or cemetery that is set apart, reserved or administered as a burial ground, for example as a Māori reservation or a council cemetery, is 3.10.7, whether or not it is open to further burials. Where it is also recorded as a heritage site, 1.2.1 Indigenous cultural heritage or 1.2.2 Cultural heritage is recorded as an ancillary use. A burial place known only through heritage or archaeological records, such as one within a historic pā site, is 1.2.1 or 1.2.2.
+      
+      > [!TIP]
+      > **Example**
+      > Cemeteries, urupā, crematoria, natural burial grounds.
+
+    - **3.10.8 Defence facilities** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4efoGAAVdAp3mc2D8AAAAAElFTkSuQmCC" width="16" height="16" alt="#F9CBD8"> `#F9CBD8`
+      Built land used by the defence forces: bases, camps, airfields, naval bases, depots and stores, and the built-up parts of training areas.
+      > [!NOTE]
+      > Natural or semi-natural land used for field training and weapons ranges is 1.3.6 Defence land.
+      
+      > [!NOTE]
+      > Airfields, wharves, housing and other uses within a base are part of this class, with the relevant class recorded as an ancillary use, for example 3.6.1 Airports/aerodromes, or 3.1.5 Communal residential for barracks. Defence housing outside a base is residential.
+      
+      > [!TIP]
+      > **Example**
+      > Linton Military Camp, Burnham Military Camp, Trentham Military Camp, Waiouru Military Camp, RNZAF Base Ohakea, RNZAF Base Auckland (Whenuapai), Devonport Naval Base.
