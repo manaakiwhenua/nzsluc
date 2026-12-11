@@ -165,6 +165,43 @@
       }
     },
     {
+      "@id": "luc:apartment_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#4C3B39",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'High-density residential' at the same notation."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Apartment blocks and towers, walk-up blocks of flats, residential floors above shops."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Apartments"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use."
+      }
+    },
+    {
       "@id": "luc:aquaculture",
       "@type": "skos:Concept",
       "lu:colour": "#F5C0B2",
@@ -234,6 +271,43 @@
       "skos:usageNote": {
         "@language": "en",
         "@value": "The specific commodity or commodities should be noted if known."
+      }
+    },
+    {
+      "@id": "luc:attached_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#644E4C",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'Medium-density residential' at the same notation. The class is defined by building form rather than dwellings per hectare; low-rise apartments, formerly an example here, are now 3.1.1."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by dwellings that share one or more walls with a neighbouring dwelling, where each dwelling has its own ground floor and its own entrance."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Terraced houses, townhouses, semi-detached houses and duplexes, single-storey units joined in a row."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Attached housing"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Joined dwellings with one stacked above another are 3.1.1 Apartments."
       }
     },
     {
@@ -377,6 +451,57 @@
         "@language": "en",
         "@value": "Central government offices when these are privately rented should be captured in this category, even if they are public-facing."
       }
+    },
+    {
+      "@id": "luc:communal_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#C8A29D",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.5",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Communal residential"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it."
+        },
+        {
+          "@language": "en",
+          "@value": "Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5."
+        },
+        {
+          "@language": "en",
+          "@value": "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."
+        },
+        {
+          "@language": "en",
+          "@value": "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."
+        }
+      ]
     },
     {
       "@id": "luc:community_services",
@@ -614,6 +739,49 @@
         "@language": "en",
         "@value": "Can include contaminated land."
       }
+    },
+    {
+      "@id": "luc:detached_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#815E5B",
+      "skos:broader": {
+        "@id": "luc:residential"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'Low-density residential' at the same notation. The class is defined by building form rather than by lot size or zone; large-lot and low-density zoning is recorded in the zone attribute."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land occupied by buildings that each hold one dwelling and stand apart from neighbouring dwellings, in an urban or settlement setting."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Houses, baches and holiday homes, cottages."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.1.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Detached housing"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential."
+        },
+        {
+          "@language": "en",
+          "@value": "May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3."
+        }
+      ]
     },
     {
       "@id": "luc:effluent_pond",
@@ -1124,26 +1292,6 @@
       }
     },
     {
-      "@id": "luc:high_density_residential",
-      "@type": "skos:Concept",
-      "lu:colour": "#4C3B39",
-      "skos:broader": {
-        "@id": "luc:residential"
-      },
-      "skos:definition": {
-        "@language": "en",
-        "@value": "Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density."
-      },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.5.0"
-      },
-      "skos:notation": "3.1.1",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "High-density residential"
-      }
-    },
-    {
       "@id": "luc:horse_studs",
       "@type": "skos:Concept",
       "lu:colour": "#DDAA9D",
@@ -1502,26 +1650,6 @@
       ]
     },
     {
-      "@id": "luc:low_density_residential",
-      "@type": "skos:Concept",
-      "lu:colour": "#815E5B",
-      "skos:broader": {
-        "@id": "luc:residential"
-      },
-      "skos:definition": {
-        "@language": "en",
-        "@value": "Residential properties within urban boundaries that fall within large-lot or low-density residential zones and are often single-family, one- to two- storey houses with yards and landscaping and lower population density."
-      },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.5.0"
-      },
-      "skos:notation": "3.1.3",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Low-density residential"
-      }
-    },
-    {
       "@id": "luc:major_industrial_complex",
       "@type": "skos:Concept",
       "lu:colour": "#838695",
@@ -1583,34 +1711,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Manufacturing and industrial"
-      }
-    },
-    {
-      "@id": "luc:medium_density_residential",
-      "@type": "skos:Concept",
-      "lu:colour": "#644E4C",
-      "skos:broader": {
-        "@id": "luc:residential"
-      },
-      "skos:definition": {
-        "@language": "en",
-        "@value": "Areas featuring a moderate concentration of housing units per unit of land area, often in suburban or semi-urban settings."
-      },
-      "skos:example": {
-        "@language": "en",
-        "@value": "Townhouses, terraced housing, low-rise apartments."
-      },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.5.0"
-      },
-      "skos:notation": "3.1.2",
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Medium-density residential"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Alignment to the Medium Density Residential Standards (MfE 2022) should be considered."
       }
     },
     {
@@ -2473,22 +2573,34 @@
       "skos:broader": {
         "@id": "luc:built_environment"
       },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/87"
+        },
+        {
+          "@language": "en",
+          "@value": "At v0.5.0 the tertiary classes became a housing typology. 3.1.1 High-density, 3.1.2 Medium-density and 3.1.3 Low-density residential were replaced by 3.1.1 Apartments, 3.1.2 Attached housing and 3.1.3 Detached housing, and 3.1.5 Communal residential was added. The notations are kept but the classes do not correspond one-to-one, so 0.4 data should not be relabelled by code."
+        }
+      ],
       "skos:definition": {
         "@language": "en",
-        "@value": "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities."
+        "@value": "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types."
       },
       "skos:inScheme": {
         "@id": "lus:nzlum0.5.0"
       },
       "skos:narrower": [
         {
-          "@id": "luc:high_density_residential"
+          "@id": "luc:apartment_residential"
         },
         {
-          "@id": "luc:low_density_residential"
+          "@id": "luc:attached_residential"
         },
         {
-          "@id": "luc:medium_density_residential"
+          "@id": "luc:communal_residential"
+        },
+        {
+          "@id": "luc:detached_residential"
         },
         {
           "@id": "luc:rural_residential"
@@ -2499,14 +2611,26 @@
         "@language": "en",
         "@value": "Residential"
       },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’"
-      },
-      "skos:usageNote": {
-        "@language": "en",
-        "@value": "Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification."
-      }
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’"
+        },
+        {
+          "@language": "en",
+          "@value": "The tertiary classes 3.1.1 to 3.1.3 describe the form of the housing, not necessarily its density."
+        }
+      ],
+      "skos:usageNote": [
+        {
+          "@language": "en",
+          "@value": "3.1.4 Rural residential is decided by setting and lot size which takes precedence over 3.1.1 to 3.1.3. Communal accommodation is 3.1.5 Communal residential in any setting. Where a site holds housing of more than one form, classify it by the form that occupies most of its residential area."
+        },
+        {
+          "@language": "en",
+          "@value": "Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification."
+        }
+      ]
     },
     {
       "@id": "luc:retail",
@@ -3702,6 +3826,6 @@
 </script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>New Zealand Land Use and Management classification system v0.5.0</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0</p></div><h2>Change note</h2><blockquote>Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress.</blockquote><h2>About</h2><dl><dt>Version</dt><dd>0.5.0</dd><dt>Status</dt><dd><a href="/landuse/status/draft">Draft</a></dd><dt>Version of</dt><dd><a href="/landuse/scheme/nzlum">New Zealand Land Use and Management classification system</a></dd></dl><h2>Hierarchy</h2><ul class="plain"><li style="padding-left:0.0rem"><code>1.0.0</code> <a href="/landuse/concept/conservation">Conservation and Minimal Use</a></li><li><ul class="plain"><li style="padding-left:1.2rem"><code>1.1.0</code> <a href="/landuse/concept/nature_cons">Nature conservation</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.1.1</code> <a href="/landuse/concept/strict_nature_res">Strict nature reserve</a></li><li style="padding-left:2.4rem"><code>1.1.2</code> <a href="/landuse/concept/wilderness">Wilderness area</a></li><li style="padding-left:2.4rem"><code>1.1.3</code> <a href="/landuse/concept/national_park">National Park</a></li><li style="padding-left:2.4rem"><code>1.1.4</code> <a href="/landuse/concept/natural_feature_protection">Natural feature protection</a></li><li style="padding-left:2.4rem"><code>1.1.5</code> <a href="/landuse/concept/habitat_or_species_management">Habitat or species management area</a></li><li style="padding-left:2.4rem"><code>1.1.6</code> <a href="/landuse/concept/protected_landscape">Protected landscape</a></li><li style="padding-left:2.4rem"><code>1.1.7</code> <a href="/landuse/concept/other_conserved_area">Other conserved area</a></li></ul></li><li style="padding-left:1.2rem"><code>1.2.0</code> <a href="/landuse/concept/cultural_natural_heritage">Cultural and natural heritage</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.2.1</code> <a href="/landuse/concept/indigenous_cultural_heritage">Indigenous cultural heritage</a></li><li style="padding-left:2.4rem"><code>1.2.2</code> <a href="/landuse/concept/cultural_heritage">Cultural heritage</a></li><li style="padding-left:2.4rem"><code>1.2.3</code> <a href="/landuse/concept/natural_heritage">Natural heritage</a></li></ul></li><li style="padding-left:1.2rem"><code>1.3.0</code> <a href="/landuse/concept/minimal_use_relatively_natural">Minimal use from relatively natural environments</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.3.1</code> <a href="/landuse/concept/surface_water_supply">Surface water supply</a></li><li style="padding-left:2.4rem"><code>1.3.2</code> <a href="/landuse/concept/ground_water">Ground water</a></li><li style="padding-left:2.4rem"><code>1.3.3</code> <a href="/landuse/concept/grazing_native_vegetation">Grazing native vegetation</a></li><li style="padding-left:2.4rem"><code>1.3.4</code> <a href="/landuse/concept/production_from_indigenous_vegetation">Production from indigenous vegetation</a></li><li style="padding-left:2.4rem"><code>1.3.5</code> <a href="/landuse/concept/customary_use">Customary use</a></li><li style="padding-left:2.4rem"><code>1.3.6</code> <a href="/landuse/concept/defence_land_natural_areas">Defence land</a></li><li style="padding-left:2.4rem"><code>1.3.7</code> <a href="/landuse/concept/environmental_infrastructure_protection">Environmental &amp; infrastructure protection</a></li><li style="padding-left:2.4rem"><code>1.3.8</code> <a href="/landuse/concept/carbon_forest_retained">Carbon forest</a></li></ul></li><li style="padding-left:1.2rem"><code>1.4.0</code> <a href="/landuse/concept/unused_and_transitioning">Unused and transitioning land</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.4.1</code> <a href="/landuse/concept/rehabilitating_land">Rehabilitating land</a></li><li style="padding-left:2.4rem"><code>1.4.2</code> <a href="/landuse/concept/unused_land">Unused land</a></li></ul></li></ul></li><li style="padding-left:0.0rem"><code>2.0.0</code> <a href="/landuse/concept/production_agriculture_plantations">Production agriculture and plantations</a></li><li><ul class="plain"><li style="padding-left:1.2rem"><code>2.1.0</code> <a href="/landuse/concept/plantation_forests">Plantation forests</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.1.1</code> <a href="/landuse/concept/exotic_plantation_forestry">Exotic plantation forestry</a></li><li style="padding-left:2.4rem"><code>2.1.2</code> <a href="/landuse/concept/indigenous_plantation_forestry">Indigenous plantation forestry</a></li><li style="padding-left:2.4rem"><code>2.1.3</code> <a href="/landuse/concept/other_production_plantations">Other production uses</a></li><li style="padding-left:2.4rem"><code>2.1.4</code> <a href="/landuse/concept/planted_environmental_infrastructure_protection">Planted environmental &amp; infrastructure protection</a></li></ul></li><li style="padding-left:1.2rem"><code>2.2.0</code> <a href="/landuse/concept/grazing_modified_pasture_systems">Grazing modified pasture systems</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.2.1</code> <a href="/landuse/concept/dairy">Dairy</a></li><li style="padding-left:2.4rem"><code>2.2.2</code> <a href="/landuse/concept/intensive_dry_stock">Intensive dry stock</a></li><li style="padding-left:2.4rem"><code>2.2.3</code> <a href="/landuse/concept/extensive_dry_stock">Extensive dry stock</a></li></ul></li><li style="padding-left:1.2rem"><code>2.3.0</code> <a href="/landuse/concept/short_rotation_seasonal_cropping">Short-rotation and seasonal cropping</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.3.1</code> <a href="/landuse/concept/arable_cropping">Arable cropping</a></li><li style="padding-left:2.4rem"><code>2.3.2</code> <a href="/landuse/concept/arable_mixed_livestock_cropping">Arable and mixed livestock cropping</a></li><li style="padding-left:2.4rem"><code>2.3.3</code> <a href="/landuse/concept/short_rotation_horticulture">Short-rotation horticulture</a></li><li style="padding-left:2.4rem"><code>2.3.4</code> <a href="/landuse/concept/seasonal_flowers_bulbs_turf">Seasonal flowers and bulbs, and turf farming</a></li></ul></li><li style="padding-left:1.2rem"><code>2.4.0</code> <a href="/landuse/concept/perennial_horticulture">Perennial horticulture</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.4.1</code> <a href="/landuse/concept/tree_crops">Tree crops</a></li><li style="padding-left:2.4rem"><code>2.4.2</code> <a href="/landuse/concept/vine_fruits">Vine fruits</a></li><li style="padding-left:2.4rem"><code>2.4.3</code> <a href="/landuse/concept/other_perennial_horticulture">Other perennial horticulture</a></li></ul></li><li style="padding-left:1.2rem"><code>2.5.0</code> <a href="/landuse/concept/intensive_horticulture">Intensive horticulture</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.5.1</code> <a href="/landuse/concept/production_nurseries">Production nurseries</a></li><li style="padding-left:2.4rem"><code>2.5.2</code> <a href="/landuse/concept/glasshouses_shadehouses">Glasshouses/shadehouses</a></li></ul></li><li style="padding-left:1.2rem"><code>2.6.0</code> <a href="/landuse/concept/intensive_animal_production">Intensive animal production</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.6.1</code> <a href="/landuse/concept/intensive_animal_containment">Intensive animal containment</a></li><li style="padding-left:2.4rem"><code>2.6.2</code> <a href="/landuse/concept/poultry_farms">Poultry farms</a></li><li style="padding-left:2.4rem"><code>2.6.3</code> <a href="/landuse/concept/piggeries">Piggeries</a></li><li style="padding-left:2.4rem"><code>2.6.4</code> <a href="/landuse/concept/horse_studs">Horse studs</a></li><li style="padding-left:2.4rem"><code>2.6.5</code> <a href="/landuse/concept/aquaculture">Aquaculture</a></li></ul></li><li style="padding-left:1.2rem"><code>2.7.0</code> <a href="/landuse/concept/water_wastewater_agriculture">Water and wastewater</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.7.1</code> <a href="/landuse/concept/stock_water">Stock water</a></li><li style="padding-left:2.4rem"><code>2.7.2</code> <a href="/landuse/concept/effluent_pond">Effluent pond</a></li><li style="padding-left:2.4rem"><code>2.7.3</code> <a href="/landuse/concept/water_treatment_land_application">Water treatment – land application</a></li><li style="padding-left:2.4rem"><code>2.7.4</code> <a href="/landuse/concept/water_treatment_wetland">Water treatment – wetland</a></li><li style="padding-left:2.4rem"><code>2.7.5</code> <a href="/landuse/concept/irrigation_reservoirs_canals">Irrigation reservoirs and canals</a></li></ul></li><li style="padding-left:1.2rem"><code>2.8.0</code> <a href="/landuse/concept/vacant_and_transitioning_land">Vacant and transitioning land</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.8.1</code> <a href="/landuse/concept/rehabilitating_land_ag">Rehabilitating land</a></li><li style="padding-left:2.4rem"><code>2.8.2</code> <a href="/landuse/concept/abandoned_land_ag">Abandoned land</a></li><li style="padding-left:2.4rem"><code>2.8.3</code> <a href="/landuse/concept/degraded_land_ag">Degraded land</a></li><li style="padding-left:2.4rem"><code>2.8.4</code> <a href="/landuse/concept/no_defined_use_ag">No defined use</a></li></ul></li><li style="padding-left:1.2rem"><code>2.9.0</code> <a href="/landuse/concept/smallholder_farm">Smallholder farm</a></li></ul></li><li style="padding-left:0.0rem"><code>3.0.0</code> <a href="/landuse/concept/built_environment">Built environment</a></li><li><ul class="plain"><li style="padding-left:1.2rem"><code>3.1.0</code> <a href="/landuse/concept/residential">Residential</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.1.1</code> <a href="/landuse/concept/high_density_residential">High-density residential</a></li><li style="padding-left:2.4rem"><code>3.1.2</code> <a href="/landuse/concept/medium_density_residential">Medium-density residential</a></li><li style="padding-left:2.4rem"><code>3.1.3</code> <a href="/landuse/concept/low_density_residential">Low-density residential</a></li><li style="padding-left:2.4rem"><code>3.1.4</code> <a href="/landuse/concept/rural_residential">Rural residential</a></li></ul></li><li style="padding-left:1.2rem"><code>3.2.0</code> <a href="/landuse/concept/public_recreation_services">Public recreation and services</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.2.1</code> <a href="/landuse/concept/outdoor_recreation">Outdoor recreation</a></li><li style="padding-left:2.4rem"><code>3.2.2</code> <a href="/landuse/concept/indoor_recreation">Indoor recreation</a></li><li style="padding-left:2.4rem"><code>3.2.3</code> <a href="/landuse/concept/community_services">Community services</a></li></ul></li><li style="padding-left:1.2rem"><code>3.3.0</code> <a href="/landuse/concept/commercial">Commercial</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.3.1</code> <a href="/landuse/concept/retail">Retail</a></li><li style="padding-left:2.4rem"><code>3.3.2</code> <a href="/landuse/concept/office">Office</a></li><li style="padding-left:2.4rem"><code>3.3.3</code> <a href="/landuse/concept/hospitality">Hospitality</a></li><li style="padding-left:2.4rem"><code>3.3.4</code> <a href="/landuse/concept/entertainment">Entertainment</a></li><li style="padding-left:2.4rem"><code>3.3.5</code> <a href="/landuse/concept/healthcare">Healthcare</a></li><li style="padding-left:2.4rem"><code>3.3.6</code> <a href="/landuse/concept/transportation_warehousing_commercial">Transportation &amp; warehousing</a></li></ul></li><li style="padding-left:1.2rem"><code>3.4.0</code> <a href="/landuse/concept/manufacturing_industrial">Manufacturing and industrial</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.4.1</code> <a href="/landuse/concept/general_purpose_factory">General purpose factory</a></li><li style="padding-left:2.4rem"><code>3.4.2</code> <a href="/landuse/concept/food_processing_factory">Food processing factory</a></li><li style="padding-left:2.4rem"><code>3.4.3</code> <a href="/landuse/concept/major_industrial_complex">Major industrial complex</a></li><li style="padding-left:2.4rem"><code>3.4.4</code> <a href="/landuse/concept/sawmill">Sawmill</a></li><li style="padding-left:2.4rem"><code>3.4.5</code> <a href="/landuse/concept/farm_buildings_infrastructure">Farm buildings/infrastructure</a></li><li style="padding-left:2.4rem"><code>3.4.6</code> <a href="/landuse/concept/abattoirs">Abattoirs</a></li></ul></li><li style="padding-left:1.2rem"><code>3.5.0</code> <a href="/landuse/concept/utilities">Utilities</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.5.1</code> <a href="/landuse/concept/fuel_powered_electricity_generation">Fuel powered electricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.2</code> <a href="/landuse/concept/hydroelectricity_generation">Hydroelectricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.3</code> <a href="/landuse/concept/wind_electricity_generation">Wind electricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.4</code> <a href="/landuse/concept/solar_electricity_generation">Solar electricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.5</code> <a href="/landuse/concept/electricity_substations_transmission">Electricity substations and transmission</a></li><li style="padding-left:2.4rem"><code>3.5.6</code> <a href="/landuse/concept/gas_treatment_storage_transmission">Gas treatment, storage, and transmission</a></li><li style="padding-left:2.4rem"><code>3.5.7</code> <a href="/landuse/concept/water_extraction_transmission">Water extraction and transmission</a></li><li style="padding-left:2.4rem"><code>3.5.8</code> <a href="/landuse/concept/navigation_communication">Navigation and communication</a></li></ul></li><li style="padding-left:1.2rem"><code>3.6.0</code> <a href="/landuse/concept/transport">Transportation</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.6.1</code> <a href="/landuse/concept/airports_aerodromes">Airports/aerodromes</a></li><li style="padding-left:2.4rem"><code>3.6.2</code> <a href="/landuse/concept/roads">Roads</a></li><li style="padding-left:2.4rem"><code>3.6.3</code> <a href="/landuse/concept/railways">Railways</a></li><li style="padding-left:2.4rem"><code>3.6.4</code> <a href="/landuse/concept/ports_water_transport">Ports and water transport</a></li></ul></li><li style="padding-left:1.2rem"><code>3.7.0</code> <a href="/landuse/concept/mining">Mining</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.7.1</code> <a href="/landuse/concept/mines">Mines</a></li><li style="padding-left:2.4rem"><code>3.7.2</code> <a href="/landuse/concept/quarries">Quarries</a></li><li style="padding-left:2.4rem"><code>3.7.3</code> <a href="/landuse/concept/tailings">Tailings</a></li><li style="padding-left:2.4rem"><code>3.7.4</code> <a href="/landuse/concept/evaporation_basins">Evaporation basins</a></li><li style="padding-left:2.4rem"><code>3.7.5</code> <a href="/landuse/concept/extractive_industry_not_in_use">Extractive industry not in use</a></li></ul></li><li style="padding-left:1.2rem"><code>3.8.0</code> <a href="/landuse/concept/waste_treatment_disposal">Waste treatment and disposal</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.8.1</code> <a href="/landuse/concept/landfills">Landfills</a></li><li style="padding-left:2.4rem"><code>3.8.2</code> <a href="/landuse/concept/transfer_stations_recycling">Transfer stations and recycling facilities</a></li><li style="padding-left:2.4rem"><code>3.8.3</code> <a href="/landuse/concept/municipal_wastewater">Municipal wastewater</a></li><li style="padding-left:2.4rem"><code>3.8.4</code> <a href="/landuse/concept/wastewater_treatment_land_application">Wastewater treatment – land application</a></li><li style="padding-left:2.4rem"><code>3.8.5</code> <a href="/landuse/concept/stormwater_management">Stormwater management</a></li></ul></li><li style="padding-left:1.2rem"><code>3.9.0</code> <a href="/landuse/concept/vacant_transitioning_land_urban">Vacant and transitioning land</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.9.1</code> <a href="/landuse/concept/brownfield_development">Brownfield development</a></li><li style="padding-left:2.4rem"><code>3.9.2</code> <a href="/landuse/concept/greenfield_development">Greenfield development</a></li><li style="padding-left:2.4rem"><code>3.9.3</code> <a href="/landuse/concept/vacant_land">Idle and derelict land</a></li></ul></li></ul></li></ul><p>Codes in this version: <a href="/landuse/code/nzlum0.5.0/">code table</a>.</p><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:created</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/nzlum0.5.0.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/nzlum0.5.0.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/nzlum0.5.0.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>New Zealand Land Use and Management classification system v0.5.0</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0</p></div><h2>Change note</h2><blockquote>Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress.</blockquote><h2>About</h2><dl><dt>Version</dt><dd>0.5.0</dd><dt>Status</dt><dd><a href="/landuse/status/draft">Draft</a></dd><dt>Version of</dt><dd><a href="/landuse/scheme/nzlum">New Zealand Land Use and Management classification system</a></dd></dl><h2>Hierarchy</h2><ul class="plain"><li style="padding-left:0.0rem"><code>1.0.0</code> <a href="/landuse/concept/conservation">Conservation and Minimal Use</a></li><li><ul class="plain"><li style="padding-left:1.2rem"><code>1.1.0</code> <a href="/landuse/concept/nature_cons">Nature conservation</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.1.1</code> <a href="/landuse/concept/strict_nature_res">Strict nature reserve</a></li><li style="padding-left:2.4rem"><code>1.1.2</code> <a href="/landuse/concept/wilderness">Wilderness area</a></li><li style="padding-left:2.4rem"><code>1.1.3</code> <a href="/landuse/concept/national_park">National Park</a></li><li style="padding-left:2.4rem"><code>1.1.4</code> <a href="/landuse/concept/natural_feature_protection">Natural feature protection</a></li><li style="padding-left:2.4rem"><code>1.1.5</code> <a href="/landuse/concept/habitat_or_species_management">Habitat or species management area</a></li><li style="padding-left:2.4rem"><code>1.1.6</code> <a href="/landuse/concept/protected_landscape">Protected landscape</a></li><li style="padding-left:2.4rem"><code>1.1.7</code> <a href="/landuse/concept/other_conserved_area">Other conserved area</a></li></ul></li><li style="padding-left:1.2rem"><code>1.2.0</code> <a href="/landuse/concept/cultural_natural_heritage">Cultural and natural heritage</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.2.1</code> <a href="/landuse/concept/indigenous_cultural_heritage">Indigenous cultural heritage</a></li><li style="padding-left:2.4rem"><code>1.2.2</code> <a href="/landuse/concept/cultural_heritage">Cultural heritage</a></li><li style="padding-left:2.4rem"><code>1.2.3</code> <a href="/landuse/concept/natural_heritage">Natural heritage</a></li></ul></li><li style="padding-left:1.2rem"><code>1.3.0</code> <a href="/landuse/concept/minimal_use_relatively_natural">Minimal use from relatively natural environments</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.3.1</code> <a href="/landuse/concept/surface_water_supply">Surface water supply</a></li><li style="padding-left:2.4rem"><code>1.3.2</code> <a href="/landuse/concept/ground_water">Ground water</a></li><li style="padding-left:2.4rem"><code>1.3.3</code> <a href="/landuse/concept/grazing_native_vegetation">Grazing native vegetation</a></li><li style="padding-left:2.4rem"><code>1.3.4</code> <a href="/landuse/concept/production_from_indigenous_vegetation">Production from indigenous vegetation</a></li><li style="padding-left:2.4rem"><code>1.3.5</code> <a href="/landuse/concept/customary_use">Customary use</a></li><li style="padding-left:2.4rem"><code>1.3.6</code> <a href="/landuse/concept/defence_land_natural_areas">Defence land</a></li><li style="padding-left:2.4rem"><code>1.3.7</code> <a href="/landuse/concept/environmental_infrastructure_protection">Environmental &amp; infrastructure protection</a></li><li style="padding-left:2.4rem"><code>1.3.8</code> <a href="/landuse/concept/carbon_forest_retained">Carbon forest</a></li></ul></li><li style="padding-left:1.2rem"><code>1.4.0</code> <a href="/landuse/concept/unused_and_transitioning">Unused and transitioning land</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>1.4.1</code> <a href="/landuse/concept/rehabilitating_land">Rehabilitating land</a></li><li style="padding-left:2.4rem"><code>1.4.2</code> <a href="/landuse/concept/unused_land">Unused land</a></li></ul></li></ul></li><li style="padding-left:0.0rem"><code>2.0.0</code> <a href="/landuse/concept/production_agriculture_plantations">Production agriculture and plantations</a></li><li><ul class="plain"><li style="padding-left:1.2rem"><code>2.1.0</code> <a href="/landuse/concept/plantation_forests">Plantation forests</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.1.1</code> <a href="/landuse/concept/exotic_plantation_forestry">Exotic plantation forestry</a></li><li style="padding-left:2.4rem"><code>2.1.2</code> <a href="/landuse/concept/indigenous_plantation_forestry">Indigenous plantation forestry</a></li><li style="padding-left:2.4rem"><code>2.1.3</code> <a href="/landuse/concept/other_production_plantations">Other production uses</a></li><li style="padding-left:2.4rem"><code>2.1.4</code> <a href="/landuse/concept/planted_environmental_infrastructure_protection">Planted environmental &amp; infrastructure protection</a></li></ul></li><li style="padding-left:1.2rem"><code>2.2.0</code> <a href="/landuse/concept/grazing_modified_pasture_systems">Grazing modified pasture systems</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.2.1</code> <a href="/landuse/concept/dairy">Dairy</a></li><li style="padding-left:2.4rem"><code>2.2.2</code> <a href="/landuse/concept/intensive_dry_stock">Intensive dry stock</a></li><li style="padding-left:2.4rem"><code>2.2.3</code> <a href="/landuse/concept/extensive_dry_stock">Extensive dry stock</a></li></ul></li><li style="padding-left:1.2rem"><code>2.3.0</code> <a href="/landuse/concept/short_rotation_seasonal_cropping">Short-rotation and seasonal cropping</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.3.1</code> <a href="/landuse/concept/arable_cropping">Arable cropping</a></li><li style="padding-left:2.4rem"><code>2.3.2</code> <a href="/landuse/concept/arable_mixed_livestock_cropping">Arable and mixed livestock cropping</a></li><li style="padding-left:2.4rem"><code>2.3.3</code> <a href="/landuse/concept/short_rotation_horticulture">Short-rotation horticulture</a></li><li style="padding-left:2.4rem"><code>2.3.4</code> <a href="/landuse/concept/seasonal_flowers_bulbs_turf">Seasonal flowers and bulbs, and turf farming</a></li></ul></li><li style="padding-left:1.2rem"><code>2.4.0</code> <a href="/landuse/concept/perennial_horticulture">Perennial horticulture</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.4.1</code> <a href="/landuse/concept/tree_crops">Tree crops</a></li><li style="padding-left:2.4rem"><code>2.4.2</code> <a href="/landuse/concept/vine_fruits">Vine fruits</a></li><li style="padding-left:2.4rem"><code>2.4.3</code> <a href="/landuse/concept/other_perennial_horticulture">Other perennial horticulture</a></li></ul></li><li style="padding-left:1.2rem"><code>2.5.0</code> <a href="/landuse/concept/intensive_horticulture">Intensive horticulture</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.5.1</code> <a href="/landuse/concept/production_nurseries">Production nurseries</a></li><li style="padding-left:2.4rem"><code>2.5.2</code> <a href="/landuse/concept/glasshouses_shadehouses">Glasshouses/shadehouses</a></li></ul></li><li style="padding-left:1.2rem"><code>2.6.0</code> <a href="/landuse/concept/intensive_animal_production">Intensive animal production</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.6.1</code> <a href="/landuse/concept/intensive_animal_containment">Intensive animal containment</a></li><li style="padding-left:2.4rem"><code>2.6.2</code> <a href="/landuse/concept/poultry_farms">Poultry farms</a></li><li style="padding-left:2.4rem"><code>2.6.3</code> <a href="/landuse/concept/piggeries">Piggeries</a></li><li style="padding-left:2.4rem"><code>2.6.4</code> <a href="/landuse/concept/horse_studs">Horse studs</a></li><li style="padding-left:2.4rem"><code>2.6.5</code> <a href="/landuse/concept/aquaculture">Aquaculture</a></li></ul></li><li style="padding-left:1.2rem"><code>2.7.0</code> <a href="/landuse/concept/water_wastewater_agriculture">Water and wastewater</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.7.1</code> <a href="/landuse/concept/stock_water">Stock water</a></li><li style="padding-left:2.4rem"><code>2.7.2</code> <a href="/landuse/concept/effluent_pond">Effluent pond</a></li><li style="padding-left:2.4rem"><code>2.7.3</code> <a href="/landuse/concept/water_treatment_land_application">Water treatment – land application</a></li><li style="padding-left:2.4rem"><code>2.7.4</code> <a href="/landuse/concept/water_treatment_wetland">Water treatment – wetland</a></li><li style="padding-left:2.4rem"><code>2.7.5</code> <a href="/landuse/concept/irrigation_reservoirs_canals">Irrigation reservoirs and canals</a></li></ul></li><li style="padding-left:1.2rem"><code>2.8.0</code> <a href="/landuse/concept/vacant_and_transitioning_land">Vacant and transitioning land</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>2.8.1</code> <a href="/landuse/concept/rehabilitating_land_ag">Rehabilitating land</a></li><li style="padding-left:2.4rem"><code>2.8.2</code> <a href="/landuse/concept/abandoned_land_ag">Abandoned land</a></li><li style="padding-left:2.4rem"><code>2.8.3</code> <a href="/landuse/concept/degraded_land_ag">Degraded land</a></li><li style="padding-left:2.4rem"><code>2.8.4</code> <a href="/landuse/concept/no_defined_use_ag">No defined use</a></li></ul></li><li style="padding-left:1.2rem"><code>2.9.0</code> <a href="/landuse/concept/smallholder_farm">Smallholder farm</a></li></ul></li><li style="padding-left:0.0rem"><code>3.0.0</code> <a href="/landuse/concept/built_environment">Built environment</a></li><li><ul class="plain"><li style="padding-left:1.2rem"><code>3.1.0</code> <a href="/landuse/concept/residential">Residential</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.1.1</code> <a href="/landuse/concept/apartment_residential">Apartments</a></li><li style="padding-left:2.4rem"><code>3.1.2</code> <a href="/landuse/concept/attached_residential">Attached housing</a></li><li style="padding-left:2.4rem"><code>3.1.3</code> <a href="/landuse/concept/detached_residential">Detached housing</a></li><li style="padding-left:2.4rem"><code>3.1.4</code> <a href="/landuse/concept/rural_residential">Rural residential</a></li><li style="padding-left:2.4rem"><code>3.1.5</code> <a href="/landuse/concept/communal_residential">Communal residential</a></li></ul></li><li style="padding-left:1.2rem"><code>3.2.0</code> <a href="/landuse/concept/public_recreation_services">Public recreation and services</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.2.1</code> <a href="/landuse/concept/outdoor_recreation">Outdoor recreation</a></li><li style="padding-left:2.4rem"><code>3.2.2</code> <a href="/landuse/concept/indoor_recreation">Indoor recreation</a></li><li style="padding-left:2.4rem"><code>3.2.3</code> <a href="/landuse/concept/community_services">Community services</a></li></ul></li><li style="padding-left:1.2rem"><code>3.3.0</code> <a href="/landuse/concept/commercial">Commercial</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.3.1</code> <a href="/landuse/concept/retail">Retail</a></li><li style="padding-left:2.4rem"><code>3.3.2</code> <a href="/landuse/concept/office">Office</a></li><li style="padding-left:2.4rem"><code>3.3.3</code> <a href="/landuse/concept/hospitality">Hospitality</a></li><li style="padding-left:2.4rem"><code>3.3.4</code> <a href="/landuse/concept/entertainment">Entertainment</a></li><li style="padding-left:2.4rem"><code>3.3.5</code> <a href="/landuse/concept/healthcare">Healthcare</a></li><li style="padding-left:2.4rem"><code>3.3.6</code> <a href="/landuse/concept/transportation_warehousing_commercial">Transportation &amp; warehousing</a></li></ul></li><li style="padding-left:1.2rem"><code>3.4.0</code> <a href="/landuse/concept/manufacturing_industrial">Manufacturing and industrial</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.4.1</code> <a href="/landuse/concept/general_purpose_factory">General purpose factory</a></li><li style="padding-left:2.4rem"><code>3.4.2</code> <a href="/landuse/concept/food_processing_factory">Food processing factory</a></li><li style="padding-left:2.4rem"><code>3.4.3</code> <a href="/landuse/concept/major_industrial_complex">Major industrial complex</a></li><li style="padding-left:2.4rem"><code>3.4.4</code> <a href="/landuse/concept/sawmill">Sawmill</a></li><li style="padding-left:2.4rem"><code>3.4.5</code> <a href="/landuse/concept/farm_buildings_infrastructure">Farm buildings/infrastructure</a></li><li style="padding-left:2.4rem"><code>3.4.6</code> <a href="/landuse/concept/abattoirs">Abattoirs</a></li></ul></li><li style="padding-left:1.2rem"><code>3.5.0</code> <a href="/landuse/concept/utilities">Utilities</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.5.1</code> <a href="/landuse/concept/fuel_powered_electricity_generation">Fuel powered electricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.2</code> <a href="/landuse/concept/hydroelectricity_generation">Hydroelectricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.3</code> <a href="/landuse/concept/wind_electricity_generation">Wind electricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.4</code> <a href="/landuse/concept/solar_electricity_generation">Solar electricity generation</a></li><li style="padding-left:2.4rem"><code>3.5.5</code> <a href="/landuse/concept/electricity_substations_transmission">Electricity substations and transmission</a></li><li style="padding-left:2.4rem"><code>3.5.6</code> <a href="/landuse/concept/gas_treatment_storage_transmission">Gas treatment, storage, and transmission</a></li><li style="padding-left:2.4rem"><code>3.5.7</code> <a href="/landuse/concept/water_extraction_transmission">Water extraction and transmission</a></li><li style="padding-left:2.4rem"><code>3.5.8</code> <a href="/landuse/concept/navigation_communication">Navigation and communication</a></li></ul></li><li style="padding-left:1.2rem"><code>3.6.0</code> <a href="/landuse/concept/transport">Transportation</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.6.1</code> <a href="/landuse/concept/airports_aerodromes">Airports/aerodromes</a></li><li style="padding-left:2.4rem"><code>3.6.2</code> <a href="/landuse/concept/roads">Roads</a></li><li style="padding-left:2.4rem"><code>3.6.3</code> <a href="/landuse/concept/railways">Railways</a></li><li style="padding-left:2.4rem"><code>3.6.4</code> <a href="/landuse/concept/ports_water_transport">Ports and water transport</a></li></ul></li><li style="padding-left:1.2rem"><code>3.7.0</code> <a href="/landuse/concept/mining">Mining</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.7.1</code> <a href="/landuse/concept/mines">Mines</a></li><li style="padding-left:2.4rem"><code>3.7.2</code> <a href="/landuse/concept/quarries">Quarries</a></li><li style="padding-left:2.4rem"><code>3.7.3</code> <a href="/landuse/concept/tailings">Tailings</a></li><li style="padding-left:2.4rem"><code>3.7.4</code> <a href="/landuse/concept/evaporation_basins">Evaporation basins</a></li><li style="padding-left:2.4rem"><code>3.7.5</code> <a href="/landuse/concept/extractive_industry_not_in_use">Extractive industry not in use</a></li></ul></li><li style="padding-left:1.2rem"><code>3.8.0</code> <a href="/landuse/concept/waste_treatment_disposal">Waste treatment and disposal</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.8.1</code> <a href="/landuse/concept/landfills">Landfills</a></li><li style="padding-left:2.4rem"><code>3.8.2</code> <a href="/landuse/concept/transfer_stations_recycling">Transfer stations and recycling facilities</a></li><li style="padding-left:2.4rem"><code>3.8.3</code> <a href="/landuse/concept/municipal_wastewater">Municipal wastewater</a></li><li style="padding-left:2.4rem"><code>3.8.4</code> <a href="/landuse/concept/wastewater_treatment_land_application">Wastewater treatment – land application</a></li><li style="padding-left:2.4rem"><code>3.8.5</code> <a href="/landuse/concept/stormwater_management">Stormwater management</a></li></ul></li><li style="padding-left:1.2rem"><code>3.9.0</code> <a href="/landuse/concept/vacant_transitioning_land_urban">Vacant and transitioning land</a></li><li><ul class="plain"><li style="padding-left:2.4rem"><code>3.9.1</code> <a href="/landuse/concept/brownfield_development">Brownfield development</a></li><li style="padding-left:2.4rem"><code>3.9.2</code> <a href="/landuse/concept/greenfield_development">Greenfield development</a></li><li style="padding-left:2.4rem"><code>3.9.3</code> <a href="/landuse/concept/vacant_land">Idle and derelict land</a></li></ul></li></ul></li></ul><p>Codes in this version: <a href="/landuse/code/nzlum0.5.0/">code table</a>.</p><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:created</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/nzlum0.5.0.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/nzlum0.5.0.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/nzlum0.5.0.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
 </body>
 </html>

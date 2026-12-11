@@ -1480,9 +1480,9 @@
           </se:PolygonSymbolizer>
         </se:Rule>
         <se:Rule>
-          <se:Name>3.1.1 High-density residential</se:Name>
+          <se:Name>3.1.1 Apartments</se:Name>
           <se:Description>
-            <se:Title>3.1.1 High-density residential</se:Title>
+            <se:Title>3.1.1 Apartments</se:Title>
           </se:Description>
           <ogc:Filter>
             <ogc:And>
@@ -1502,9 +1502,9 @@
           </se:PolygonSymbolizer>
         </se:Rule>
         <se:Rule>
-          <se:Name>3.1.2 Medium-density residential</se:Name>
+          <se:Name>3.1.2 Attached housing</se:Name>
           <se:Description>
-            <se:Title>3.1.2 Medium-density residential</se:Title>
+            <se:Title>3.1.2 Attached housing</se:Title>
           </se:Description>
           <ogc:Filter>
             <ogc:And>
@@ -1524,9 +1524,9 @@
           </se:PolygonSymbolizer>
         </se:Rule>
         <se:Rule>
-          <se:Name>3.1.3 Low-density residential</se:Name>
+          <se:Name>3.1.3 Detached housing</se:Name>
           <se:Description>
-            <se:Title>3.1.3 Low-density residential</se:Title>
+            <se:Title>3.1.3 Detached housing</se:Title>
           </se:Description>
           <ogc:Filter>
             <ogc:And>
@@ -1564,6 +1564,28 @@
           <se:PolygonSymbolizer>
             <se:Fill>
               <se:SvgParameter name="fill">#A87A76</se:SvgParameter>
+            </se:Fill>
+          </se:PolygonSymbolizer>
+        </se:Rule>
+        <se:Rule>
+          <se:Name>3.1.5 Communal residential</se:Name>
+          <se:Description>
+            <se:Title>3.1.5 Communal residential</se:Title>
+          </se:Description>
+          <ogc:Filter>
+            <ogc:And>
+              <ogc:PropertyIsEqualTo>
+                <ogc:PropertyName>lu_code</ogc:PropertyName>
+                <ogc:Literal>3.1.5</ogc:Literal>
+              </ogc:PropertyIsEqualTo>
+              <ogc:PropertyIsNull>
+                <ogc:PropertyName>water</ogc:PropertyName>
+              </ogc:PropertyIsNull>
+            </ogc:And>
+          </ogc:Filter>
+          <se:PolygonSymbolizer>
+            <se:Fill>
+              <se:SvgParameter name="fill">#C8A29D</se:SvgParameter>
             </se:Fill>
           </se:PolygonSymbolizer>
         </se:Rule>

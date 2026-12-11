@@ -1807,6 +1807,88 @@
     </skos:member>
     <skos:prefLabel xml:lang="en">Vegetables and herbs</skos:prefLabel>
   </skos:Collection>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/apartment_residential">
+    <skos:broader>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+        <skos:definition xml:lang="en">Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/rural_residential"/>
+        <skos:notation>3.1.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Residential</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification.</skos:usageNote>
+        <lu:colour>#815E5B</lu:colour>
+      </skos:Concept>
+    </skos:broader>
+    <skos:changeNote xml:lang="en">New at v0.5.0, replacing 'High-density residential' at the same notation.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/87"/>
+    <skos:definition xml:lang="en">Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts.</skos:definition>
+    <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
+    <skos:example xml:lang="en">Apartment blocks and towers, walk-up blocks of flats, residential floors above shops.</skos:example>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dct:created>
+        <dct:isVersionOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum"/>
+        <owl:versionInfo>0.5.0</owl:versionInfo>
+        <skos:changeNote xml:lang="en">Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress.</skos:changeNote>
+        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
+        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
+        <adms:status rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/status/draft"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:notation>3.1.1</skos:notation>
+    <skos:prefLabel xml:lang="en">Apartments</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use.</skos:scopeNote>
+    <lu:colour>#4C3B39</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/attached_residential">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0, replacing 'Medium-density residential' at the same notation. The class is defined by building form rather than dwellings per hectare; low-rise apartments, formerly an example here, are now 3.1.1.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/87"/>
+    <skos:definition xml:lang="en">Land occupied by dwellings that share one or more walls with a neighbouring dwelling, where each dwelling has its own ground floor and its own entrance.</skos:definition>
+    <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
+    <skos:example xml:lang="en">Terraced houses, townhouses, semi-detached houses and duplexes, single-storey units joined in a row.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.1.2</skos:notation>
+    <skos:prefLabel xml:lang="en">Attached housing</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Joined dwellings with one stacked above another are 3.1.1 Apartments.</skos:scopeNote>
+    <lu:colour>#644E4C</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/communal_residential">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/87"/>
+    <skos:definition xml:lang="en">Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site.</skos:definition>
+    <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
+    <skos:example xml:lang="en">Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.1.5</skos:notation>
+    <skos:prefLabel xml:lang="en">Communal residential</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare.</skos:scopeNote>
+    <lu:colour>#C8A29D</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/detached_residential">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0, replacing 'Low-density residential' at the same notation. The class is defined by building form rather than by lot size or zone; large-lot and low-density zoning is recorded in the zone attribute.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/87"/>
+    <skos:definition xml:lang="en">Land occupied by buildings that each hold one dwelling and stand apart from neighbouring dwellings, in an urban or settlement setting.</skos:definition>
+    <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
+    <skos:example xml:lang="en">Houses, baches and holiday homes, cottages.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.1.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Detached housing</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3.</skos:scopeNote>
+    <lu:colour>#815E5B</lu:colour>
+  </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/permanent_carbon_forest">
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:broader>
@@ -3145,22 +3227,7 @@
     <lu:colour>#C9CAE3</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential">
-    <skos:broader>
-      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
-        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-        <skos:definition xml:lang="en">Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities.</skos:definition>
-        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/rural_residential"/>
-        <skos:notation>3.1.0</skos:notation>
-        <skos:prefLabel xml:lang="en">Residential</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’</skos:scopeNote>
-        <skos:usageNote xml:lang="en">Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification.</skos:usageNote>
-        <lu:colour>#815E5B</lu:colour>
-      </skos:Concept>
-    </skos:broader>
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
     <skos:definition xml:lang="en">Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>3.1.1</skos:notation>
@@ -3748,18 +3815,7 @@
   <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum">
     <dct:hasVersion rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <dct:hasVersion rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-    <dct:hasVersion>
-      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0">
-        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dct:created>
-        <dct:isVersionOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum"/>
-        <owl:versionInfo>0.5.0</owl:versionInfo>
-        <skos:changeNote xml:lang="en">Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress.</skos:changeNote>
-        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
-        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
-        <adms:status rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/status/draft"/>
-      </skos:ConceptScheme>
-    </dct:hasVersion>
+    <dct:hasVersion rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <dct:relation rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/doc/proverb/kotahi_te_aho"/>
     <dct:title xml:lang="en">New Zealand Land Use and Management classification system</dct:title>
     <doap:repository rdf:resource="https://github.com/manaakiwhenua/nzsluc"/>

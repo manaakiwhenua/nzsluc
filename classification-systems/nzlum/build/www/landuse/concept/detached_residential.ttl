@@ -1,0 +1,43 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:detached_residential.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:detached_residential.jsonld,
+        luc:detached_residential.rdf,
+        luc:detached_residential.ttl .
+
+luc:detached_residential.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:detached_residential .
+
+luc:detached_residential.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:detached_residential .
+
+luc:detached_residential.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:detached_residential .
+
+luc:residential skos:notation "3.1.0" ;
+    skos:prefLabel "Residential"@en .
+
+luc:detached_residential a skos:Concept ;
+    skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
+        "New at v0.5.0, replacing 'Low-density residential' at the same notation. The class is defined by building form rather than by lot size or zone; large-lot and low-density zoning is recorded in the zone attribute."@en ;
+    skos:definition "Land occupied by buildings that each hold one dwelling and stand apart from neighbouring dwellings, in an urban or settlement setting."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Houses, baches and holiday homes, cottages."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.1.3" ;
+    skos:prefLabel "Detached housing"@en ;
+    skos:scopeNote "A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential."@en,
+        "May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3."@en ;
+    foaf:isPrimaryTopicOf luc:detached_residential.html ;
+    lu:colour "#815E5B" .
+

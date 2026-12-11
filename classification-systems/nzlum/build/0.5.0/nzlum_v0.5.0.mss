@@ -346,17 +346,17 @@
       polygon-fill: #815E5B;
     }
 
-    // 3.1.1 High-density residential
+    // 3.1.1 Apartments
     [lu_code = '3.1.1'] {
       polygon-fill: #4C3B39;
     }
 
-    // 3.1.2 Medium-density residential
+    // 3.1.2 Attached housing
     [lu_code = '3.1.2'] {
       polygon-fill: #644E4C;
     }
 
-    // 3.1.3 Low-density residential
+    // 3.1.3 Detached housing
     [lu_code = '3.1.3'] {
       polygon-fill: #815E5B;
     }
@@ -364,6 +364,11 @@
     // 3.1.4 Rural residential
     [lu_code = '3.1.4'] {
       polygon-fill: #A87A76;
+    }
+
+    // 3.1.5 Communal residential
+    [lu_code = '3.1.5'] {
+      polygon-fill: #C8A29D;
     }
 
     // 3.2.0 Public recreation and services

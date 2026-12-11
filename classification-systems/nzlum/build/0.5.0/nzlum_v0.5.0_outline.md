@@ -382,27 +382,48 @@
   > Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character.
 
   - **3.1.0 Residential** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNojIsGAAKeATvL1KbNAAAAAElFTkSuQmCC" width="16" height="16" alt="#815E5B"> `#815E5B`
-    Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities.
+    Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types.
     > [!NOTE]
     > The class includes holidays homes, retirement villages, student hostels and other forms of low-turnover or longer-term accommodation, even if these are run commercially. Shorter- term forms of accommodation (motels, hotels, holiday parks, etc.) are captured under ‘3.3.0 Commercial’ or ‘3.3.3 Hospitality’
     
+    > [!NOTE]
+    > The tertiary classes 3.1.1 to 3.1.3 describe the form of the housing, not necessarily its density.
+    
     > [!TIP]
     > Some alignment with the National Planning Standards (Zone Framework Standard) (MfE 2019) has been considered in the development of the subclasses. This information (as at time of classification) should be captured in the zone attribute to allow for some reclassification and specification.
+    
+    > [!TIP]
+    > 3.1.4 Rural residential is decided by setting and lot size which takes precedence over 3.1.1 to 3.1.3. Communal accommodation is 3.1.5 Communal residential in any setting. Where a site holds housing of more than one form, classify it by the form that occupies most of its residential area.
 
-    - **3.1.1 High-density residential** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPwsbYEAAGXAMF5Otv8AAAAAElFTkSuQmCC" width="16" height="16" alt="#4C3B39"> `#4C3B39`
-      Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density.
-
-    - **3.1.2 Medium-density residential** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNI8fMBAAIYAP/cWF4BAAAAAElFTkSuQmCC" width="16" height="16" alt="#644E4C"> `#644E4C`
-      Areas featuring a moderate concentration of housing units per unit of land area, often in suburban or semi-urban settings.
+    - **3.1.1 Apartments** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPwsbYEAAGXAMF5Otv8AAAAAElFTkSuQmCC" width="16" height="16" alt="#4C3B39"> `#4C3B39`
+      Land occupied by buildings in which dwellings are stacked on separate floors, one above another, reached by shared entrances, stairs or lifts.
       > [!NOTE]
-      > Alignment to the Medium Density Residential Standards (MfE 2022) should be considered.
+      > A building with apartments above shops or offices is 3.1.1 if residential is its major use; otherwise it takes the commercial class, with 3.1.1 recorded as an ancillary use.
       
       > [!TIP]
       > **Example**
-      > Townhouses, terraced housing, low-rise apartments.
+      > Apartment blocks and towers, walk-up blocks of flats, residential floors above shops.
 
-    - **3.1.3 Low-density residential** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNojIsGAAKeATvL1KbNAAAAAElFTkSuQmCC" width="16" height="16" alt="#815E5B"> `#815E5B`
-      Residential properties within urban boundaries that fall within large-lot or low-density residential zones and are often single-family, one- to two- storey houses with yards and landscaping and lower population density.
+    - **3.1.2 Attached housing** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNI8fMBAAIYAP/cWF4BAAAAAElFTkSuQmCC" width="16" height="16" alt="#644E4C"> `#644E4C`
+      Land occupied by dwellings that share one or more walls with a neighbouring dwelling, where each dwelling has its own ground floor and its own entrance.
+      > [!NOTE]
+      > Joined dwellings with one stacked above another are 3.1.1 Apartments.
+      
+      > [!TIP]
+      > **Example**
+      > Terraced houses, townhouses, semi-detached houses and duplexes, single-storey units joined in a row.
+
+    - **3.1.3 Detached housing** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNojIsGAAKeATvL1KbNAAAAAElFTkSuQmCC" width="16" height="16" alt="#815E5B"> `#815E5B`
+      Land occupied by buildings that each hold one dwelling and stand apart from neighbouring dwellings, in an urban or settlement setting.
+      > [!NOTE]
+      > May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3.
+      
+      > [!NOTE]
+      > A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential.
+      
+      > [!TIP]
+      > **Example**
+      > Houses, baches and holiday homes, cottages.
 
     - **3.1.4 Rural residential** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYUVUGAANmAZm4svoDAAAAAElFTkSuQmCC" width="16" height="16" alt="#A87A76"> `#A87A76`
       Residential properties with low-intensity (non-commercial) land management practices on land in rural or peri-urban areas.
@@ -414,6 +435,24 @@
       
       > [!TIP]
       > Properties in this size interval and without a dwelling could be in transition to residential.
+
+    - **3.1.5 Communal residential** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4sWguAAQ9AggUURT2AAAAAElFTkSuQmCC" width="16" height="16" alt="#C8A29D"> `#C8A29D`
+      Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site.
+      > [!NOTE]
+      > Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5.
+      
+      > [!NOTE]
+      > A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it.
+      
+      > [!NOTE]
+      > Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare.
+      
+      > [!NOTE]
+      > Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.
+      
+      > [!TIP]
+      > **Example**
+      > Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges.
 
   - **3.2.0 Public recreation and services** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4OKMCAAPvAdK4oDXVAAAAAElFTkSuQmCC" width="16" height="16" alt="#C19878"> `#C19878`
     Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population.
