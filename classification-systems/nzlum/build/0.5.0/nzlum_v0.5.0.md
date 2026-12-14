@@ -50,7 +50,10 @@
 |  |  |  |  |  |  | 2.8.2 | Abandoned land | #CADCD0 |
 |  |  |  |  |  |  | 2.8.3 | Degraded land | #94A599 |
 |  |  |  |  |  |  | 2.8.4 | No defined use | #DBEDE0 |
-|  |  |  | 2.9.0 | Smallholder farm | #E5D64F |  |  |  |
+|  |  |  | 2.9.0 | Smallholder farm | #E5D64F | 2.9.1 | Smallholder farm – small | #A59B01 |
+|  |  |  |  |  |  | 2.9.2 | Smallholder farm – medium | #BBAF24 |
+|  |  |  |  |  |  | 2.9.3 | Smallholder farm – large | #CFC23A |
+|  |  |  |  |  |  | 2.9.4 | Smallholder farm – very large | #E5D64F |
 | 3.0.0 | Built environment | #8E7A78 | 3.1.0 | Residential | #815E5B | 3.1.1 | Apartments | #4C3B39 |
 |  |  |  |  |  |  | 3.1.2 | Attached housing | #644E4C |
 |  |  |  |  |  |  | 3.1.3 | Detached housing | #815E5B |

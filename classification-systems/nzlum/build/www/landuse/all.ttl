@@ -538,6 +538,58 @@ luc:religious a skos:Concept ;
     skos:scopeNote "A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6."@en ;
     lu:colour "#D17D97" .
 
+luc:smallholder_farm_large a skos:Concept ;
+    skos:altLabel "Smallholder farm 8–20 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.3" ;
+    skos:prefLabel "Smallholder farm – large"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#CFC23A" .
+
+luc:smallholder_farm_medium a skos:Concept ;
+    skos:altLabel "Smallholder farm 4–8 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.2" ;
+    skos:prefLabel "Smallholder farm – medium"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#BBAF24" .
+
+luc:smallholder_farm_small a skos:Concept ;
+    skos:altLabel "Smallholder farm 2–4 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.1" ;
+    skos:prefLabel "Smallholder farm – small"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#A59B01" .
+
+luc:smallholder_farm_very_large a skos:Concept ;
+    skos:altLabel "Smallholder farm 20–40 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.4" ;
+    skos:prefLabel "Smallholder farm – very large"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#E5D64F" .
+
 luc:transport_communication a skos:Concept ;
     owl:deprecated true ;
     skos:broader luc:built_environment ;
@@ -2533,19 +2585,6 @@ luc:short_rotation_horticulture a skos:Concept ;
     skos:scopeNote "May include livestock rotations, but this is considered less likely"@en ;
     skos:usageNote "The specific commodity or commodities should be noted if known."@en .
 
-luc:smallholder_farm a skos:Concept ;
-    skos:broader luc:production_agriculture_plantations ;
-    skos:changeNote "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."@en ;
-    skos:definition "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
-    skos:notation "2.9.0" ;
-    skos:prefLabel "Smallholder farm"@en ;
-    skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
-        "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."@en ;
-    skos:usageNote "As a subclass of 2.0.0, commodities and management practices may still be recorded."@en,
-        "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area in the range 2–40 ha. Properties substantially exceeding 40 ha with lifestyle NDVR codes should typically be excluded, in favour of classification under 2.2.2 or 2.2.3."@en ;
-    lu:colour "#E5D64F" .
-
 luc:solar_electricity_generation a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities that harness sunlight using photovoltaic cells or solar thermal systems to generate electricity."@en ;
@@ -3268,6 +3307,19 @@ luc:short_rotation_seasonal_cropping a skos:Concept ;
     skos:usageNote "If the type of crop is known, record this in the commodity field. For mixed arable and livestock operations, both commodities should be captured as the primary commodity (neither is ancillary)."@en ;
     lu:colour "#7F7F54" .
 
+luc:smallholder_farm a skos:Concept ;
+    skos:broader luc:production_agriculture_plantations ;
+    skos:changeNote "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."@en ;
+    skos:definition "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."@en ;
+    skos:inScheme lus:nzlum0.4.0 ;
+    skos:notation "2.9.0" ;
+    skos:prefLabel "Smallholder farm"@en ;
+    skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
+        "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."@en ;
+    skos:usageNote "As a subclass of 2.0.0, commodities and management practices may still be recorded."@en,
+        "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area in the range 2–40 ha. Properties substantially exceeding 40 ha with lifestyle NDVR codes should typically be excluded, in favour of classification under 2.2.2 or 2.2.3."@en ;
+    lu:colour "#E5D64F" .
+
 luc:transport a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/69>,
@@ -3525,6 +3577,13 @@ luc:built_environment a skos:Concept ;
     skos:scopeNote "Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character."@en ;
     skos:topConceptOf lus:nzlum0.4.0 .
 
+wtr:lake a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake" ;
+    skos:scopeNote "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."@en ;
+    skos:usageNote "Matches any value prefixed with 'lake' (e.g. 'lake bed')."@en ;
+    lu:colour "#C3DFFF" .
+
 lus:nzlum0.5.0 a skos:ConceptScheme ;
     dct:created "2026-12-09"^^xsd:date ;
     dct:isVersionOf lus:nzlum ;
@@ -3534,13 +3593,6 @@ lus:nzlum0.5.0 a skos:ConceptScheme ;
         luc:conservation,
         luc:production_agriculture_plantations ;
     adms:status lu_status:draft .
-
-wtr:lake a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake" ;
-    skos:scopeNote "Subtypes follow the artificial, wetland and geomorphic (origin) classes of the FENZ Lakes dataset (Freshwater Ecosystems of New Zealand, Ministry for the Environment), in that order of precedence: a dammed lake is 'lake dam' whatever its origin. Use plain 'lake' where the subtype is unknown."@en ;
-    skos:usageNote "Matches any value prefixed with 'lake' (e.g. 'lake bed')."@en ;
-    lu:colour "#C3DFFF" .
 
 lus:permissions a skos:ConceptScheme ;
     dct:created "2026-12-09"^^xsd:date ;
