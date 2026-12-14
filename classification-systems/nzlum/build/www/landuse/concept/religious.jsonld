@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:community_services",
+      "skos:notation": "3.2.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Community services"
+      }
+    },
+    {
+      "@id": "luc:religious",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:religious.html"
+      },
+      "lu:colour": "#D17D97",
+      "skos:broader": {
+        "@id": "luc:community_services"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/89"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land used for religious worship and associated religious community facilities."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Churches, chapels, temples, mosques, gurdwaras, synagogues."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.10.5",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Religious"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6."
+      }
+    },
+    {
+      "@id": "luc:religious.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:religious.jsonld"
+        },
+        {
+          "@id": "luc:religious.rdf"
+        },
+        {
+          "@id": "luc:religious.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:religious.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:religious"
+      }
+    },
+    {
+      "@id": "luc:religious.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:religious"
+      }
+    },
+    {
+      "@id": "luc:religious.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:religious"
+      }
+    }
+  ]
+}

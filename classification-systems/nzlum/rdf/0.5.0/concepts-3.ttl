@@ -18,14 +18,15 @@ luc:built_environment a skos:Concept ;
   skos:scopeNote "Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character."@en ;
   skos:narrower
     luc:residential,
-    luc:public_recreation_services,
+    luc:recreation,
     luc:commercial,
     luc:manufacturing_industrial,
     luc:utilities,
     luc:transport,
     luc:mining,
     luc:waste_treatment_disposal,
-    luc:vacant_transitioning_land_urban ;
+    luc:vacant_transitioning_land_urban,
+    luc:community_services ;
 .
 
 luc:residential a skos:Concept ;
@@ -111,26 +112,28 @@ luc:communal_residential a skos:Concept ;
   skos:definition "Land used for long-term accommodation in which residents share living facilities and are housed as a group by an operator rather than as separate households, where the accommodation is the main use of the site."@en ;
   skos:scopeNote "Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5."@en ;
   skos:scopeNote "A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it."@en ;
-  skos:scopeNote "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."@en ;
-  skos:scopeNote "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."@en ;
+  skos:scopeNote "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is 3.10.2 Health."@en ;
+  skos:scopeNote "Excludes prisons and other places of detention, which are 3.10.3 Emergency services and justice, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."@en ;
   skos:example "Rest homes, retirement villages, halls of residence, boarding houses, convents and monasteries, transitional and emergency housing, women's refuges."@en ;
   skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87> ;
   skos:changeNote "New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential."@en ;
 .
 
-luc:public_recreation_services a skos:Concept ;
+luc:recreation a skos:Concept ;
   skos:inScheme lus:nzlum0.5.0 ;
   skos:broader luc:built_environment ;
   skos:notation "3.2.0" ;
   lu:colour "#C19878" ;
-  skos:prefLabel "Public recreation and services"@en ;
-  skos:definition "Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population."@en ;
-  skos:narrower luc:outdoor_recreation, luc:indoor_recreation, luc:community_services ;
+  skos:prefLabel "Recreation"@en ;
+  skos:definition "Land designated for recreational facilities, serving the recreational needs of the population."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0, replacing 'Public recreation and services' at the same notation. Community services moved to the new secondary class 3.10.0, so this class now covers recreation only."@en ;
+  skos:narrower luc:outdoor_recreation, luc:indoor_recreation ;
 .
 
 luc:outdoor_recreation a skos:Concept ;
   skos:inScheme lus:nzlum0.5.0 ;
-  skos:broader luc:public_recreation_services ;
+  skos:broader luc:recreation ;
   skos:notation "3.2.1" ;
   lu:colour "#C19878" ;
   skos:prefLabel "Outdoor recreation"@en ;
@@ -142,22 +145,12 @@ luc:outdoor_recreation a skos:Concept ;
 
 luc:indoor_recreation a skos:Concept ;
   skos:inScheme lus:nzlum0.5.0 ;
-  skos:broader luc:public_recreation_services ;
+  skos:broader luc:recreation ;
   skos:notation "3.2.2" ;
   lu:colour "#958273" ;
   skos:prefLabel "Indoor recreation"@en ;
   skos:definition "Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures."@en ;
   skos:example "Sports centres, gyms, swimming pools, indoor arenas."@en ;
-.
-
-luc:community_services a skos:Concept ;
-  skos:inScheme lus:nzlum0.5.0 ;
-  skos:broader luc:public_recreation_services ;
-  skos:notation "3.2.3" ;
-  lu:colour "#E09962" ;
-  skos:prefLabel "Community services"@en ;
-  skos:definition "Land used for providing essential services and facilities to support the local community."@en ;
-  skos:example "Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries."@en ;
 .
 
 luc:commercial a skos:Concept ;
@@ -166,14 +159,16 @@ luc:commercial a skos:Concept ;
   skos:notation "3.3.0" ;
   lu:colour "#6E94BA" ;
   skos:prefLabel "Commercial"@en ;
-  skos:definition "Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing."@en ;
-  skos:usageNote "Central government offices when these are privately rented should be captured in this category, even if they are public-facing."@en ;
+  skos:definition "Land in a built environment context used for economic activities that sell goods or services, including retail, office, hospitality, entertainment, transportation, and warehousing."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "3.3.5 Healthcare was retired at v0.5.0, and Transportation and warehousing moved from 3.3.6 to 3.3.5. Health services, public or private, are now 3.10.2 Health; data coded 3.3.5 under 0.4 maps to 3.10.2."@en ;
+  skos:usageNote "Classify by function, not by who owns or rents the premises. A public service occupying a tenancy within a commercial building, such as a government service centre in an office block or a medical centre in a shopping mall, takes the building's class with the service recorded as an ancillary use; on a site of its own it takes its 3.10 Community services class."@en ;
+  skos:changeNote "At v0.5.0 the definition dropped 'private-sector', and the usage note keeping government offices in privately rented premises in this class was replaced by a rule based on function and the building's major use."@en ;
   skos:narrower
     luc:retail,
     luc:office,
     luc:hospitality,
     luc:entertainment,
-    luc:healthcare,
     luc:transportation_warehousing_commercial ;
 .
 
@@ -185,6 +180,9 @@ luc:retail a skos:Concept ;
   skos:prefLabel "Retail"@en ;
   skos:definition "Areas used for the sale of goods and services directly to consumers."@en ;
   skos:example "Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets."@en ;
+  skos:scopeNote "Includes premises selling services directly to the public, such as hairdressers, pharmacies and veterinary clinics."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "Scope note added at v0.5.0, when 3.3.5 Healthcare was retired, to place pharmacies and veterinary clinics."@en ;
 .
 
 luc:office a skos:Concept ;
@@ -194,7 +192,10 @@ luc:office a skos:Concept ;
   lu:colour "#396285" ;
   skos:prefLabel "Office"@en ;
   skos:definition "Land and buildings primarily used for administrative, professional, or managerial activities."@en ;
-  skos:example "Corporate offices, professional services, banks, government buildings, business parks, coworking spaces."@en ;
+  skos:example "Corporate offices, professional services, banks, government administrative offices, business parks, coworking spaces."@en ;
+  skos:scopeNote "Includes the administrative offices of central and local government. A council service centre or other public-facing government service on a site of its own is 3.10.4 Civic and cultural; within an office building it takes this class, with 3.10.4 recorded as an ancillary use."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "Scope note added at v0.5.0 to separate government administrative offices from civic buildings, now in 3.10.4."@en ;
 .
 
 luc:hospitality a skos:Concept ;
@@ -217,24 +218,16 @@ luc:entertainment a skos:Concept ;
   skos:example "Cinemas, theatres, amusement parks, casinos, concert venues."@en ;
 .
 
-luc:healthcare a skos:Concept ;
-  skos:inScheme lus:nzlum0.5.0 ;
-  skos:broader luc:commercial ;
-  skos:notation "3.3.5" ;
-  lu:colour "#D0E5FC" ;
-  skos:prefLabel "Healthcare"@en ;
-  skos:definition "Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury."@en ;
-  skos:example "Hospitals, specialist clinics, physiotherapists, medical offices, laboratories"@en ;
-.
-
 luc:transportation_warehousing_commercial a skos:Concept ;
   skos:inScheme lus:nzlum0.5.0 ;
   skos:broader luc:commercial ;
-  skos:notation "3.3.6" ;
+  skos:notation "3.3.5" ;
   lu:colour "#547B9F" ;
   skos:prefLabel "Transportation & warehousing"@en ;
   skos:definition "Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots."@en ;
   skos:scopeNote "Excludes airports, ports, roads, and train stations (captured under 3.6.0)"@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "Notation changed from 3.3.6 to 3.3.5 at v0.5.0, when 3.3.5 Healthcare was retired."@en ;
 .
 
 luc:manufacturing_industrial a skos:Concept ;
@@ -642,4 +635,130 @@ luc:vacant_land a skos:Concept ;
   skos:prefLabel "Idle and derelict land"@en ;
   skos:definition "Derelict land and developed land that is idle."@en ;
   skos:changeNote "Notation changed from 3.9.1 to 3.9.3 at v0.4.0" ;
+.
+
+luc:community_services a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:built_environment ;
+  skos:notation "3.10.0" ;
+  lu:colour "#BA6882" ;
+  skos:prefLabel "Community services"@en ;
+  skos:definition "Land used to provide public and community services other than recreation, whether to a local community or nationally."@en ;
+  skos:scopeNote "Classified by function rather than ownership: a private school, hospital or clinic belongs here as a public one does."@en ;
+  skos:scopeNote "Facilities on one site that serve one institution take that institution's class, with any other class recorded as an ancillary use. For example, halls of residence on a campus are 3.10.1 Education with 3.1.5 Communal residential ancillary."@en ;
+  skos:usageNote "Use 3.10.0 when a site is known to provide a community service but its kind is not known."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New secondary class at v0.5.0, replacing the tertiary 3.2.3 Community services and keeping its identifier. Data coded 3.2.3 under 0.4 maps to 3.10.0 or one of its tertiaries. The definition no longer limits the class to the local community, so that defence and national services such as prisons are included."@en ;
+  skos:narrower
+    luc:education,
+    luc:health_services,
+    luc:emergency_services_justice,
+    luc:civic_cultural,
+    luc:religious,
+    luc:marae,
+    luc:cemeteries_crematoria,
+    luc:defence_facilities ;
+.
+
+luc:education a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.1" ;
+  lu:colour "#782C48" ;
+  skos:prefLabel "Education"@en ;
+  skos:definition "Land used for teaching and learning, from early childhood education to tertiary institutions."@en ;
+  skos:scopeNote "Halls of residence on a campus and school boarding houses are part of this class, with 3.1.5 Communal residential recorded as an ancillary use."@en ;
+  skos:example "Early childhood centres, kōhanga reo, primary and secondary schools, kura kaupapa Māori, polytechnics, universities."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0."@en ;
+.
+
+luc:health_services a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.2" ;
+  lu:colour "#8E405B" ;
+  skos:prefLabel "Health"@en ;
+  skos:definition "Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated."@en ;
+  skos:scopeNote "Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0)."@en ;
+  skos:example "Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0. Brings together public health facilities, formerly in 3.2.3 Community services, and private ones, formerly 3.3.5 Healthcare, which was retired."@en ;
+.
+
+luc:emergency_services_justice a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.3" ;
+  lu:colour "#A4546E" ;
+  skos:prefLabel "Emergency services and justice"@en ;
+  skos:definition "Land used for emergency response, policing, courts and corrections."@en ;
+  skos:example "Fire stations, police stations, ambulance stations, courts, prisons and other places of detention."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0."@en ;
+.
+
+luc:civic_cultural a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.4" ;
+  lu:colour "#BA6882" ;
+  skos:prefLabel "Civic and cultural"@en ;
+  skos:definition "Land used for government services that the public visits in person, and for public cultural institutions."@en ;
+  skos:scopeNote "Administrative offices, including those of central and local government, are 3.3.2 Office. A public-facing service in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0). Theatres and concert venues are 3.3.4 Entertainment."@en ;
+  skos:example "Council service centres, community halls and centres, libraries, museums, galleries, war memorials."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0."@en ;
+.
+
+luc:religious a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.5" ;
+  lu:colour "#D17D97" ;
+  skos:prefLabel "Religious"@en ;
+  skos:definition "Land used for religious worship and associated religious community facilities."@en ;
+  skos:scopeNote "A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6."@en ;
+  skos:example "Churches, chapels, temples, mosques, gurdwaras, synagogues."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0."@en ;
+.
+
+luc:marae a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.6" ;
+  lu:colour "#E892AC" ;
+  skos:prefLabel "Marae"@en ;
+  skos:definition "Land used as a marae: the ātea and the buildings around it, such as the wharenui and wharekai, where a hapū or iwi gathers for hui, tangihanga and other occasions."@en ;
+  skos:scopeNote "Sleeping accommodation in a wharenui is part of marae use. Papakāinga housing around a marae is residential, classified by building form. An urupā is 3.10.7 Cemeteries and crematoria."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0."@en ;
+.
+
+luc:cemeteries_crematoria a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.7" ;
+  lu:colour "#FFA8C2" ;
+  skos:prefLabel "Cemeteries and crematoria"@en ;
+  skos:definition "Land set apart for burial or cremation."@en ;
+  skos:scopeNote "An urupā or cemetery that is set apart, reserved or administered as a burial ground, for example as a Māori reservation or a council cemetery, is 3.10.7, whether or not it is open to further burials. Where it is also recorded as a heritage site, 1.2.1 Indigenous cultural heritage or 1.2.2 Cultural heritage is recorded as an ancillary use. A burial place known only through heritage or archaeological records, such as one within a historic pā site, is 1.2.1 or 1.2.2."@en ;
+  skos:example "Cemeteries, urupā, crematoria, natural burial grounds."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "New at v0.5.0."@en ;
+.
+
+luc:defence_facilities a skos:Concept ;
+  skos:inScheme lus:nzlum0.5.0 ;
+  skos:broader luc:community_services ;
+  skos:notation "3.10.8" ;
+  lu:colour "#F9CBD8" ;
+  skos:prefLabel "Defence facilities"@en ;
+  skos:definition "Built land used by the defence forces: bases, camps, airfields, naval bases, depots and stores, and the built-up parts of training areas."@en ;
+  skos:scopeNote "Natural or semi-natural land used for field training and weapons ranges is 1.3.6 Defence land."@en ;
+  skos:scopeNote "Airfields, wharves, housing and other uses within a base are part of this class, with the relevant class recorded as an ancillary use, for example 3.6.1 Airports/aerodromes, or 3.1.5 Communal residential for barracks. Defence housing outside a base is residential."@en ;
+  skos:example "Linton Military Camp, Burnham Military Camp, Trentham Military Camp, Waiouru Military Camp, RNZAF Base Ohakea, RNZAF Base Auckland (Whenuapai), Devonport Naval Base."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/88> ;
+  skos:changeNote "New at v0.5.0. Built-up defence land previously had no class of its own."@en ;
 .

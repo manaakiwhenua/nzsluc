@@ -141,6 +141,9 @@ luc:indigenous_cultural_heritage a skos:Concept ;
   lu:colour "#870330" ;
   skos:prefLabel "Indigenous cultural heritage"@en ;
   skos:definition "Indigenous cultural heritage sites and areas (e.g. historical pā sites, New Zealand land wars sites, and other indigenous heritage sites)."@en ;
+  skos:scopeNote "An urupā set apart, reserved or administered as a burial ground is 3.10.7 Cemeteries and crematoria, with this class recorded as an ancillary use where it is also a heritage site. A burial place known only through heritage or archaeological records remains in this class."@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89> ;
+  skos:changeNote "Scope note added at v0.5.0 to separate urupā from the new class 3.10.7 Cemeteries and crematoria."@en ;
 .
 
 luc:cultural_heritage a skos:Concept ;
@@ -240,9 +243,11 @@ luc:defence_land_natural_areas a skos:Concept ;
   lu:colour "#FF9E17" ;
   skos:prefLabel "Defence land"@en ;
   skos:definition "Natural areas allocated to field training, weapons testing, and other field defence uses, predominantly in rural areas."@en ;
-  skos:scopeNote "Areas associated with buildings or more built environments on defence land are captured under an urban class."@en ;
+  skos:scopeNote "Built-up areas on defence land, such as camps, bases and airfields, are 3.10.8 Defence facilities."@en ;
   skos:example "Kaipara Air Weapons Range"@en ;
-  skos:example "Waiouru Military Camp"@en ;
+  skos:example "Waiouru Military Training Area"@en ;
+  skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/88> ;
+  skos:changeNote "Scope note revised at v0.5.0 to send built-up defence land to the new class 3.10.8 Defence facilities; the Waiouru example now names the training area rather than the camp."@en ;
 .
 
 luc:environmental_infrastructure_protection a skos:Concept ;

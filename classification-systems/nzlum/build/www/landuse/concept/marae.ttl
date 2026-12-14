@@ -1,0 +1,41 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:community_services skos:notation "3.2.3" ;
+    skos:prefLabel "Community services"@en .
+
+luc:marae.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:marae.jsonld,
+        luc:marae.rdf,
+        luc:marae.ttl .
+
+luc:marae.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:marae .
+
+luc:marae.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:marae .
+
+luc:marae.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:marae .
+
+luc:marae a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land used as a marae: the ātea and the buildings around it, such as the wharenui and wharekai, where a hapū or iwi gathers for hui, tangihanga and other occasions."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.6" ;
+    skos:prefLabel "Marae"@en ;
+    skos:scopeNote "Sleeping accommodation in a wharenui is part of marae use. Papakāinga housing around a marae is residential, classified by building form. An urupā is 3.10.7 Cemeteries and crematoria."@en ;
+    foaf:isPrimaryTopicOf luc:marae.html ;
+    lu:colour "#E892AC" .
+

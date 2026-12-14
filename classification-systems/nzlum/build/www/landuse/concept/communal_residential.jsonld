@@ -58,11 +58,11 @@
         },
         {
           "@language": "en",
-          "@value": "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."
+          "@value": "Excludes prisons and other places of detention, which are 3.10.3 Emergency services and justice, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."
         },
         {
           "@language": "en",
-          "@value": "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."
+          "@value": "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is 3.10.2 Health."
         }
       ]
     },

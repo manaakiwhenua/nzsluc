@@ -1,0 +1,43 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:community_services skos:notation "3.2.3" ;
+    skos:prefLabel "Community services"@en .
+
+luc:defence_facilities.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:defence_facilities.jsonld,
+        luc:defence_facilities.rdf,
+        luc:defence_facilities.ttl .
+
+luc:defence_facilities.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:defence_facilities .
+
+luc:defence_facilities.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:defence_facilities .
+
+luc:defence_facilities.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:defence_facilities .
+
+luc:defence_facilities a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/88>,
+        "New at v0.5.0. Built-up defence land previously had no class of its own."@en ;
+    skos:definition "Built land used by the defence forces: bases, camps, airfields, naval bases, depots and stores, and the built-up parts of training areas."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Linton Military Camp, Burnham Military Camp, Trentham Military Camp, Waiouru Military Camp, RNZAF Base Ohakea, RNZAF Base Auckland (Whenuapai), Devonport Naval Base."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.8" ;
+    skos:prefLabel "Defence facilities"@en ;
+    skos:scopeNote "Airfields, wharves, housing and other uses within a base are part of this class, with the relevant class recorded as an ancillary use, for example 3.6.1 Airports/aerodromes, or 3.1.5 Communal residential for barracks. Defence housing outside a base is residential."@en,
+        "Natural or semi-natural land used for field training and weapons ranges is 1.3.6 Defence land."@en ;
+    foaf:isPrimaryTopicOf luc:defence_facilities.html ;
+    lu:colour "#F9CBD8" .
+

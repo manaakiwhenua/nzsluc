@@ -382,6 +382,32 @@ luc:attached_residential a skos:Concept ;
     skos:scopeNote "Joined dwellings with one stacked above another are 3.1.1 Apartments."@en ;
     lu:colour "#644E4C" .
 
+luc:cemeteries_crematoria a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land set apart for burial or cremation."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Cemeteries, urupā, crematoria, natural burial grounds."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.7" ;
+    skos:prefLabel "Cemeteries and crematoria"@en ;
+    skos:scopeNote "An urupā or cemetery that is set apart, reserved or administered as a burial ground, for example as a Māori reservation or a council cemetery, is 3.10.7, whether or not it is open to further burials. Where it is also recorded as a heritage site, 1.2.1 Indigenous cultural heritage or 1.2.2 Cultural heritage is recorded as an ancillary use. A burial place known only through heritage or archaeological records, such as one within a historic pā site, is 1.2.1 or 1.2.2."@en ;
+    lu:colour "#FFA8C2" .
+
+luc:civic_cultural a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land used for government services that the public visits in person, and for public cultural institutions."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Council service centres, community halls and centres, libraries, museums, galleries, war memorials."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.4" ;
+    skos:prefLabel "Civic and cultural"@en ;
+    skos:scopeNote "Administrative offices, including those of central and local government, are 3.3.2 Office. A public-facing service in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0). Theatres and concert venues are 3.3.4 Entertainment."@en ;
+    lu:colour "#BA6882" .
+
 luc:communal_residential a skos:Concept ;
     skos:broader luc:residential ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/87>,
@@ -394,9 +420,23 @@ luc:communal_residential a skos:Concept ;
     skos:prefLabel "Communal residential"@en ;
     skos:scopeNote "A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it."@en,
         "Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5."@en,
-        "Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."@en,
-        "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare."@en ;
+        "Excludes prisons and other places of detention, which are 3.10.3 Emergency services and justice, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form."@en,
+        "Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is 3.10.2 Health."@en ;
     lu:colour "#C8A29D" .
+
+luc:defence_facilities a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/88>,
+        "New at v0.5.0. Built-up defence land previously had no class of its own."@en ;
+    skos:definition "Built land used by the defence forces: bases, camps, airfields, naval bases, depots and stores, and the built-up parts of training areas."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Linton Military Camp, Burnham Military Camp, Trentham Military Camp, Waiouru Military Camp, RNZAF Base Ohakea, RNZAF Base Auckland (Whenuapai), Devonport Naval Base."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.8" ;
+    skos:prefLabel "Defence facilities"@en ;
+    skos:scopeNote "Airfields, wharves, housing and other uses within a base are part of this class, with the relevant class recorded as an ancillary use, for example 3.6.1 Airports/aerodromes, or 3.1.5 Communal residential for barracks. Defence housing outside a base is residential."@en,
+        "Natural or semi-natural land used for field training and weapons ranges is 1.3.6 Defence land."@en ;
+    lu:colour "#F9CBD8" .
 
 luc:detached_residential a skos:Concept ;
     skos:broader luc:residential ;
@@ -412,6 +452,56 @@ luc:detached_residential a skos:Concept ;
         "May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3."@en ;
     lu:colour "#815E5B" .
 
+luc:education a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land used for teaching and learning, from early childhood education to tertiary institutions."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Early childhood centres, kōhanga reo, primary and secondary schools, kura kaupapa Māori, polytechnics, universities."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.1" ;
+    skos:prefLabel "Education"@en ;
+    skos:scopeNote "Halls of residence on a campus and school boarding houses are part of this class, with 3.1.5 Communal residential recorded as an ancillary use."@en ;
+    lu:colour "#782C48" .
+
+luc:emergency_services_justice a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land used for emergency response, policing, courts and corrections."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Fire stations, police stations, ambulance stations, courts, prisons and other places of detention."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.3" ;
+    skos:prefLabel "Emergency services and justice"@en ;
+    lu:colour "#A4546E" .
+
+luc:health_services a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0. Brings together public health facilities, formerly in 3.2.3 Community services, and private ones, formerly 3.3.5 Healthcare, which was retired."@en ;
+    skos:definition "Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.2" ;
+    skos:prefLabel "Health"@en ;
+    skos:scopeNote "Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0)."@en ;
+    lu:colour "#8E405B" .
+
+luc:marae a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land used as a marae: the ātea and the buildings around it, such as the wharenui and wharekai, where a hapū or iwi gathers for hui, tangihanga and other occasions."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.6" ;
+    skos:prefLabel "Marae"@en ;
+    skos:scopeNote "Sleeping accommodation in a wharenui is part of marae use. Papakāinga housing around a marae is residential, classified by building form. An urupā is 3.10.7 Cemeteries and crematoria."@en ;
+    lu:colour "#E892AC" .
+
 luc:permanent_carbon_forest a skos:Concept ;
     owl:deprecated true ;
     skos:broader luc:plantation_forests ;
@@ -421,6 +511,32 @@ luc:permanent_carbon_forest a skos:Concept ;
     skos:inScheme lus:nzlum0.3.0 ;
     skos:notation "2.1.5" ;
     skos:prefLabel "Permanent carbon forest"@en .
+
+luc:recreation a skos:Concept ;
+    skos:broader luc:built_environment ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0, replacing 'Public recreation and services' at the same notation. Community services moved to the new secondary class 3.10.0, so this class now covers recreation only."@en ;
+    skos:definition "Land designated for recreational facilities, serving the recreational needs of the population."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:narrower luc:indoor_recreation,
+        luc:outdoor_recreation ;
+    skos:notation "3.2.0" ;
+    skos:prefLabel "Recreation"@en ;
+    lu:colour "#C19878" .
+
+luc:religious a skos:Concept ;
+    skos:broader luc:community_services ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/89>,
+        "New at v0.5.0."@en ;
+    skos:definition "Land used for religious worship and associated religious community facilities."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:example "Churches, chapels, temples, mosques, gurdwaras, synagogues."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "3.10.5" ;
+    skos:prefLabel "Religious"@en ;
+    skos:scopeNote "A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6."@en ;
+    lu:colour "#D17D97" .
 
 luc:transport_communication a skos:Concept ;
     owl:deprecated true ;
@@ -1895,15 +2011,6 @@ luc:carbon_forest_retained a skos:Concept ;
     skos:notation "1.3.8" ;
     skos:prefLabel "Carbon forest"@en .
 
-luc:community_services a skos:Concept ;
-    skos:broader luc:public_recreation_services ;
-    skos:definition "Land used for providing essential services and facilities to support the local community."@en ;
-    skos:example "Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
-    skos:notation "3.2.3" ;
-    skos:prefLabel "Community services"@en ;
-    lu:colour "#E09962" .
-
 luc:cultural_heritage a skos:Concept ;
     skos:broader luc:cultural_natural_heritage ;
     skos:definition "Cultural heritage areas (e.g. historical mining sites, selected DOC 'iconic sites', Toru Whenua and other cultural landmarks)."@en ;
@@ -2154,15 +2261,6 @@ luc:indigenous_plantation_forestry a skos:Concept ;
     skos:usageNote "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."@en,
         "The specific commodity or commodities should be noted if known."@en .
 
-luc:indoor_recreation a skos:Concept ;
-    skos:broader luc:public_recreation_services ;
-    skos:definition "Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures."@en ;
-    skos:example "Sports centres, gyms, swimming pools, indoor arenas."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
-    skos:notation "3.2.2" ;
-    skos:prefLabel "Indoor recreation"@en ;
-    lu:colour "#958273" .
-
 luc:intensive_animal_containment a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
     skos:definition "Facilities or systems designed to confine and manage animals, including feed lots, pens, dairy sheds and yards, and herd homes, where animals are raised intensively for meat production or other purposes."@en ;
@@ -2319,17 +2417,6 @@ luc:other_production_plantations a skos:Concept ;
     skos:notation "2.1.3" ;
     skos:prefLabel "Other production uses"@en ;
     skos:usageNote "The specific commodity or commodities should be noted if known."@en .
-
-luc:outdoor_recreation a skos:Concept ;
-    skos:broader luc:public_recreation_services ;
-    skos:definition "Land areas dedicated to leisure activities conducted in natural or semi-natural settings, typically with considerable unsealed vegetated areas."@en ;
-    skos:example "Parks, trails, sportsgrounds, camping grounds, zoos, botanic gardens, recreational reserves."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
-    skos:notation "3.2.1" ;
-    skos:prefLabel "Outdoor recreation"@en ;
-    skos:scopeNote "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."@en,
-        "The specific identification of this land is intended to enable more ready identification of urban green space. However, this category may also be used to identify developed recreational areas that fall outside urban boundaries, such as mountain-bike parks."@en ;
-    lu:colour "#C19878" .
 
 luc:piggeries a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
@@ -2902,6 +2989,15 @@ luc:airports_aerodromes a skos:Concept ;
     skos:notation "3.6.1" ;
     skos:prefLabel "Airports/aerodromes"@en .
 
+luc:indoor_recreation a skos:Concept ;
+    skos:broader luc:public_recreation_services ;
+    skos:definition "Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures."@en ;
+    skos:example "Sports centres, gyms, swimming pools, indoor arenas."@en ;
+    skos:inScheme lus:nzlum0.4.0 ;
+    skos:notation "3.2.2" ;
+    skos:prefLabel "Indoor recreation"@en ;
+    lu:colour "#958273" .
+
 luc:land_in_transition_agriculture a skos:Concept ;
     owl:deprecated true ;
     skos:broader luc:production_agriculture_plantations ;
@@ -2935,6 +3031,17 @@ luc:no_defined_use_ag a skos:Concept ;
     skos:inScheme lus:nzlum0.4.0 ;
     skos:notation "2.8.4" ;
     skos:prefLabel "No defined use"@en .
+
+luc:outdoor_recreation a skos:Concept ;
+    skos:broader luc:public_recreation_services ;
+    skos:definition "Land areas dedicated to leisure activities conducted in natural or semi-natural settings, typically with considerable unsealed vegetated areas."@en ;
+    skos:example "Parks, trails, sportsgrounds, camping grounds, zoos, botanic gardens, recreational reserves."@en ;
+    skos:inScheme lus:nzlum0.4.0 ;
+    skos:notation "3.2.1" ;
+    skos:prefLabel "Outdoor recreation"@en ;
+    skos:scopeNote "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."@en,
+        "The specific identification of this land is intended to enable more ready identification of urban green space. However, this category may also be used to identify developed recreational areas that fall outside urban boundaries, such as mountain-bike parks."@en ;
+    lu:colour "#C19878" .
 
 luc:ports_water_transport a skos:Concept ;
     skos:broader luc:transport ;
@@ -3191,16 +3298,6 @@ luc:vacant_and_transitioning_land a skos:Concept ;
     skos:scopeNote "In the case of greenfield development where land use is transitioning to a built-environment category, classify under 3.9.0 Vacant and transitioning land (or a subclass) rather than 2.8.0."@en ;
     lu:colour "#BCBFE1" .
 
-lus:nzlum0.5.0 a skos:ConceptScheme ;
-    dct:created "2026-12-09"^^xsd:date ;
-    dct:isVersionOf lus:nzlum ;
-    owl:versionInfo "0.5.0" ;
-    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
-    skos:hasTopConcept luc:built_environment,
-        luc:conservation,
-        luc:production_agriculture_plantations ;
-    adms:status lu_status:draft .
-
 luc:intensive_animal_production a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Intensive forms of non-pastoral animal production, livestock production facilities, or animal-holding yards."@en ;
@@ -3325,6 +3422,15 @@ luc:nature_cons a skos:Concept ;
     skos:notation "1.1.0" ;
     skos:prefLabel "Nature conservation"@en .
 
+luc:community_services a skos:Concept ;
+    skos:broader luc:public_recreation_services ;
+    skos:definition "Land used for providing essential services and facilities to support the local community."@en ;
+    skos:example "Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries."@en ;
+    skos:inScheme lus:nzlum0.4.0 ;
+    skos:notation "3.2.3" ;
+    skos:prefLabel "Community services"@en ;
+    lu:colour "#E09962" .
+
 luc:minimal_use_relatively_natural a skos:Concept ;
     skos:broader luc:conservation ;
     skos:definition "This class includes land that is subject to relatively low levels of intervention or that is largely unused in the context of prime use or use for resource protection. This land may be covered with indigenous or exotic plant species. It includes land where the structure of the native vegetation generally remains intact despite deliberate use, although the floristics of the vegetation may have changed markedly (e.g. grazing on native tussock land)."@en ;
@@ -3384,23 +3490,6 @@ lus:nzlum0.3.0 a skos:ConceptScheme ;
         luc:production_agriculture_plantations ;
     adms:status lu_status:superseded .
 
-luc:built_environment a skos:Concept ;
-    skos:definition "Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
-    skos:narrower luc:commercial,
-        luc:manufacturing_industrial,
-        luc:mining,
-        luc:public_recreation_services,
-        luc:residential,
-        luc:transport,
-        luc:utilities,
-        luc:vacant_transitioning_land_urban,
-        luc:waste_treatment_disposal ;
-    skos:notation "3.0.0" ;
-    skos:prefLabel "Built environment"@en ;
-    skos:scopeNote "Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character."@en ;
-    skos:topConceptOf lus:nzlum0.4.0 .
-
 luc:production_agriculture_plantations a skos:Concept ;
     skos:definition "Land used principally for primary production, where native vegetation has largely been replaced by introduced species through clearing, the sowing of new species, the application of fertilisers, or the dominance of volunteer species. Includes plantation forests, pasture production for stock, cropping and fodder production, and horticultural production."@en ;
     skos:inScheme lus:nzlum0.4.0 ;
@@ -3418,6 +3507,33 @@ luc:production_agriculture_plantations a skos:Concept ;
     skos:scopeNote "If there is evidence of irrigation infrastructure or water-take consents, record irrigation as a management practice, even if irrigation water has not been recently applied."@en ;
     skos:topConceptOf lus:nzlum0.4.0 ;
     skos:usageNote "Fallow or ploughed land should be assigned to the most likely land use based on the dominant activity conducted in comparable nearby areas or other available evidence. Fallow or ploughed land should be allocated to the relevant pasture, cropping or horticultural class (rather than using land in transition). The fallow or ploughed status should be recorded in the management field."@en .
+
+luc:built_environment a skos:Concept ;
+    skos:definition "Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface."@en ;
+    skos:inScheme lus:nzlum0.4.0 ;
+    skos:narrower luc:commercial,
+        luc:manufacturing_industrial,
+        luc:mining,
+        luc:public_recreation_services,
+        luc:residential,
+        luc:transport,
+        luc:utilities,
+        luc:vacant_transitioning_land_urban,
+        luc:waste_treatment_disposal ;
+    skos:notation "3.0.0" ;
+    skos:prefLabel "Built environment"@en ;
+    skos:scopeNote "Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character."@en ;
+    skos:topConceptOf lus:nzlum0.4.0 .
+
+lus:nzlum0.5.0 a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:isVersionOf lus:nzlum ;
+    owl:versionInfo "0.5.0" ;
+    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
+    skos:hasTopConcept luc:built_environment,
+        luc:conservation,
+        luc:production_agriculture_plantations ;
+    adms:status lu_status:draft .
 
 wtr:lake a skos:Concept ;
     skos:inScheme lus:water_features ;

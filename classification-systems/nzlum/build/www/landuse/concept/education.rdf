@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services">
+    <skos:notation>3.2.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
+  </rdf:Description>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/education">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used for teaching and learning, from early childhood education to tertiary institutions.</skos:definition>
+    <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
+    <skos:example xml:lang="en">Early childhood centres, kōhanga reo, primary and secondary schools, kura kaupapa Māori, polytechnics, universities.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.1</skos:notation>
+    <skos:prefLabel xml:lang="en">Education</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Halls of residence on a campus and school boarding houses are part of this class, with 3.1.5 Communal residential recorded as an ancillary use.</skos:scopeNote>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/education.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+    <lu:colour>#782C48</lu:colour>
+  </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/education.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/education.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/education.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education"/>
+  </foaf:Document>
+</rdf:RDF>

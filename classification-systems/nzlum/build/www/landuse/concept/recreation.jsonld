@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:built_environment",
+      "skos:notation": "3.0.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Built environment"
+      }
+    },
+    {
+      "@id": "luc:indoor_recreation",
+      "skos:notation": "3.2.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Indoor recreation"
+      }
+    },
+    {
+      "@id": "luc:outdoor_recreation",
+      "skos:notation": "3.2.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Outdoor recreation"
+      }
+    },
+    {
+      "@id": "luc:recreation",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:recreation.html"
+      },
+      "lu:colour": "#C19878",
+      "skos:broader": {
+        "@id": "luc:built_environment"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/89"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0, replacing 'Public recreation and services' at the same notation. Community services moved to the new secondary class 3.10.0, so this class now covers recreation only."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land designated for recreational facilities, serving the recreational needs of the population."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:narrower": [
+        {
+          "@id": "luc:indoor_recreation"
+        },
+        {
+          "@id": "luc:outdoor_recreation"
+        }
+      ],
+      "skos:notation": "3.2.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Recreation"
+      }
+    },
+    {
+      "@id": "luc:recreation.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:recreation.jsonld"
+        },
+        {
+          "@id": "luc:recreation.rdf"
+        },
+        {
+          "@id": "luc:recreation.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:recreation.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:recreation"
+      }
+    },
+    {
+      "@id": "luc:recreation.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:recreation"
+      }
+    },
+    {
+      "@id": "luc:recreation.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:recreation"
+      }
+    }
+  ]
+}

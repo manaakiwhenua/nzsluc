@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:community_services",
+      "skos:notation": "3.2.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Community services"
+      }
+    },
+    {
+      "@id": "luc:health_services",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:health_services.html"
+      },
+      "lu:colour": "#8E405B",
+      "skos:broader": {
+        "@id": "luc:community_services"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/89"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0. Brings together public health facilities, formerly in 3.2.3 Community services, and private ones, formerly 3.3.5 Healthcare, which was retired."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.10.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Health"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0)."
+      }
+    },
+    {
+      "@id": "luc:health_services.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:health_services.jsonld"
+        },
+        {
+          "@id": "luc:health_services.rdf"
+        },
+        {
+          "@id": "luc:health_services.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:health_services.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:health_services"
+      }
+    },
+    {
+      "@id": "luc:health_services.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:health_services"
+      }
+    },
+    {
+      "@id": "luc:health_services.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:health_services"
+      }
+    }
+  ]
+}

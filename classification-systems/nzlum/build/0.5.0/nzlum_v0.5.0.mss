@@ -371,7 +371,7 @@
       polygon-fill: #C8A29D;
     }
 
-    // 3.2.0 Public recreation and services
+    // 3.2.0 Recreation
     [lu_code = '3.2.0'] {
       polygon-fill: #C19878;
     }
@@ -384,11 +384,6 @@
     // 3.2.2 Indoor recreation
     [lu_code = '3.2.2'] {
       polygon-fill: #958273;
-    }
-
-    // 3.2.3 Community services
-    [lu_code = '3.2.3'] {
-      polygon-fill: #E09962;
     }
 
     // 3.3.0 Commercial
@@ -416,13 +411,8 @@
       polygon-fill: #89AFD6;
     }
 
-    // 3.3.5 Healthcare
+    // 3.3.5 Transportation & warehousing
     [lu_code = '3.3.5'] {
-      polygon-fill: #D0E5FC;
-    }
-
-    // 3.3.6 Transportation & warehousing
-    [lu_code = '3.3.6'] {
       polygon-fill: #547B9F;
     }
 
@@ -609,6 +599,51 @@
     // 3.9.3 Idle and derelict land
     [lu_code = '3.9.3'] {
       polygon-fill: #D3ACB7;
+    }
+
+    // 3.10.0 Community services
+    [lu_code = '3.10.0'] {
+      polygon-fill: #BA6882;
+    }
+
+    // 3.10.1 Education
+    [lu_code = '3.10.1'] {
+      polygon-fill: #782C48;
+    }
+
+    // 3.10.2 Health
+    [lu_code = '3.10.2'] {
+      polygon-fill: #8E405B;
+    }
+
+    // 3.10.3 Emergency services and justice
+    [lu_code = '3.10.3'] {
+      polygon-fill: #A4546E;
+    }
+
+    // 3.10.4 Civic and cultural
+    [lu_code = '3.10.4'] {
+      polygon-fill: #BA6882;
+    }
+
+    // 3.10.5 Religious
+    [lu_code = '3.10.5'] {
+      polygon-fill: #D17D97;
+    }
+
+    // 3.10.6 Marae
+    [lu_code = '3.10.6'] {
+      polygon-fill: #E892AC;
+    }
+
+    // 3.10.7 Cemeteries and crematoria
+    [lu_code = '3.10.7'] {
+      polygon-fill: #FFA8C2;
+    }
+
+    // 3.10.8 Defence facilities
+    [lu_code = '3.10.8'] {
+      polygon-fill: #F9CBD8;
     }
 
     /* Water features, other than ice or wetlands (below) */

@@ -313,7 +313,7 @@ Primary and secondary colours, by version:
 | 2.9.0 | **Smallholder farm** | ![E5D64F](https://place-hold.it/50x50/E5D64F/E5D64F.png&text=E5D64F) `#E5D64F` | ![E5D64F](https://place-hold.it/50x50/E5D64F/E5D64F.png&text=E5D64F) `#E5D64F` |
 | 3.0.0 | **Built environment** | — `—` | ![8E7A78](https://place-hold.it/50x50/8E7A78/8E7A78.png&text=8E7A78) `#8E7A78` |
 | 3.1.0 | **Residential** | ![815E5B](https://place-hold.it/50x50/815E5B/815E5B.png&text=815E5B) `#815E5B` | ![815E5B](https://place-hold.it/50x50/815E5B/815E5B.png&text=815E5B) `#815E5B` |
-| 3.2.0 | **Public recreation and services** | ![C19878](https://place-hold.it/50x50/C19878/C19878.png&text=C19878) `#C19878` | ![C19878](https://place-hold.it/50x50/C19878/C19878.png&text=C19878) `#C19878` |
+| 3.2.0 | **Recreation** (0.4.0: Public recreation and services) | ![C19878](https://place-hold.it/50x50/C19878/C19878.png&text=C19878) `#C19878` | ![C19878](https://place-hold.it/50x50/C19878/C19878.png&text=C19878) `#C19878` |
 | 3.3.0 | **Commercial** | ![B8C2CE](https://place-hold.it/50x50/B8C2CE/B8C2CE.png&text=B8C2CE) `#B8C2CE` | ![6E94BA](https://place-hold.it/50x50/6E94BA/6E94BA.png&text=6E94BA) `#6E94BA` |
 | 3.4.0 | **Manufacturing and industrial** | ![D0D2DF](https://place-hold.it/50x50/D0D2DF/D0D2DF.png&text=D0D2DF) `#D0D2DF` | ![9598A8](https://place-hold.it/50x50/9598A8/9598A8.png&text=9598A8) `#9598A8` |
 | 3.5.0 | **Utilities** | ![F8ADFA](https://place-hold.it/50x50/F8ADFA/F8ADFA.png&text=F8ADFA) `#F8ADFA` | ![955085](https://place-hold.it/50x50/955085/955085.png&text=955085) `#955085` |
@@ -321,6 +321,7 @@ Primary and secondary colours, by version:
 | 3.7.0 | **Mining** | ![E1CEA7](https://place-hold.it/50x50/E1CEA7/E1CEA7.png&text=E1CEA7) `#E1CEA7` | ![E1CEA7](https://place-hold.it/50x50/E1CEA7/E1CEA7.png&text=E1CEA7) `#E1CEA7` |
 | 3.8.0 | **Waste treatment and disposal** | ![E77148](https://place-hold.it/50x50/E77148/E77148.png&text=E77148) `#E77148` | ![E77148](https://place-hold.it/50x50/E77148/E77148.png&text=E77148) `#E77148` |
 | 3.9.0 | **Vacant and transitioning land** | ![D69B97](https://place-hold.it/50x50/D69B97/D69B97.png&text=D69B97) `#D69B97` | ![D69B97](https://place-hold.it/50x50/D69B97/D69B97.png&text=D69B97) `#D69B97` |
+| 3.10.0 | **Community services** (0.4.0: tertiary 3.2.3) | ![E09962](https://place-hold.it/50x50/E09962/E09962.png&text=E09962) `#E09962` | ![BA6882](https://place-hold.it/50x50/BA6882/BA6882.png&text=BA6882) `#BA6882` |
 
 The full set, including tertiary classes, is in [`nzlum_v0.5.0_summary.svg`](build/0.5.0/nzlum_v0.5.0_summary.svg) and on each concept's Linked Data page.
 

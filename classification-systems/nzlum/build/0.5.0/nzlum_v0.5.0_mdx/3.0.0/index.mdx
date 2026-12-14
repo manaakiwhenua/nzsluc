@@ -185,11 +185,11 @@ Land uses primarily designated for private, long-term human habitation, encompas
 </Aside>
 
 <Aside type="note" title="Scope note" icon="information">
-  Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare.
+  Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is 3.10.2 Health.
 </Aside>
 
 <Aside type="note" title="Scope note" icon="information">
-  Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.
+  Excludes prisons and other places of detention, which are 3.10.3 Emergency services and justice, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.
 </Aside>
 
 <Aside type="caution" title="Change note" icon="warning">
@@ -208,13 +208,249 @@ Land uses primarily designated for private, long-term human habitation, encompas
 
 </Tabs>
 
-## 3.2.0 Public recreation and services
+## 3.10.0 Community services
 
-Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population.
+Land used to provide public and community services other than recreation, whether to a local community or nationally.
+
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYldEEAAOEAaWUk6QiAAAAAElFTkSuQmCC" width="14" height="14" alt="#BA6882" style="display:inline-block;vertical-align:text-bottom" /> `#BA6882`
+
+<p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/community_services"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"}</code></a> · <a href="/landuse/concept/community_services.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/community_services.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/community_services.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Classified by function rather than ownership: a private school, hospital or clinic belongs here as a public one does.
+</Aside>
+
+<Aside type="note" title="Scope note" icon="information">
+  Facilities on one site that serve one institution take that institution's class, with any other class recorded as an ancillary use. For example, halls of residence on a campus are 3.10.1 Education with 3.1.5 Communal residential ancillary.
+</Aside>
+
+<Aside type="note" title="Usage note" icon="puzzle">
+  Use 3.10.0 when a site is known to provide a community service but its kind is not known.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New secondary class at v0.5.0, replacing the tertiary 3.2.3 Community services and keeping its identifier. Data coded 3.2.3 under 0.4 maps to 3.10.0 or one of its tertiaries. The definition no longer limits the class to the local community, so that defence and national services such as prisons are included.
+</Aside>
+
+<Tabs>
+
+  <TabItem label="3.10.1 Education">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOo0PEAAAIMAO1n5wVKAAAAAElFTkSuQmCC" width="14" height="14" alt="#782C48" style="display:inline-block;vertical-align:text-bottom" /> `#782C48`
+
+    Land used for teaching and learning, from early childhood education to tertiary institutions.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/education"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/education"}</code></a> · <a href="/landuse/concept/education.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/education.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/education.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Halls of residence on a campus and school boarding houses are part of this class, with 3.1.5 Communal residential recorded as an ancillary use.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Early childhood centres, kōhanga reo, primary and secondary schools, kura kaupapa Māori, polytechnics, universities.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.2 Health">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPoc4gGAAKJASrJ+y/+AAAAAElFTkSuQmCC" width="14" height="14" alt="#8E405B" style="display:inline-block;vertical-align:text-bottom" /> `#8E405B`
+
+    Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/health_services"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/health_services"}</code></a> · <a href="/landuse/concept/health_services.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/health_services.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/health_services.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0).
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0. Brings together public health facilities, formerly in 3.2.3 Community services, and private ones, formerly 3.3.5 Healthcare, which was retired.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.3 Emergency services and justice">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYEpIHAAMGAWfPlFmWAAAAAElFTkSuQmCC" width="14" height="14" alt="#A4546E" style="display:inline-block;vertical-align:text-bottom" /> `#A4546E`
+
+    Land used for emergency response, policing, courts and corrections.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/emergency_services_justice"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice"}</code></a> · <a href="/landuse/concept/emergency_services_justice.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/emergency_services_justice.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/emergency_services_justice.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Fire stations, police stations, ambulance stations, courts, prisons and other places of detention.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.4 Civic and cultural">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYldEEAAOEAaWUk6QiAAAAAElFTkSuQmCC" width="14" height="14" alt="#BA6882" style="display:inline-block;vertical-align:text-bottom" /> `#BA6882`
+
+    Land used for government services that the public visits in person, and for public cultural institutions.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/civic_cultural"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/civic_cultural"}</code></a> · <a href="/landuse/concept/civic_cultural.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/civic_cultural.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/civic_cultural.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Administrative offices, including those of central and local government, are 3.3.2 Office. A public-facing service in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0). Theatres and concert venues are 3.3.4 Entertainment.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Council service centres, community halls and centres, libraries, museums, galleries, war memorials.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.5 Religious">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO4WDsdAAQIAeYwdxcdAAAAAElFTkSuQmCC" width="14" height="14" alt="#D17D97" style="display:inline-block;vertical-align:text-bottom" /> `#D17D97`
+
+    Land used for religious worship and associated religious community facilities.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/religious"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/religious"}</code></a> · <a href="/landuse/concept/religious.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/religious.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/religious.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Churches, chapels, temples, mosques, gurdwaras, synagogues.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.6 Marae">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4MWkNAASMAifR+kd5AAAAAElFTkSuQmCC" width="14" height="14" alt="#E892AC" style="display:inline-block;vertical-align:text-bottom" /> `#E892AC`
+
+    Land used as a marae: the ātea and the buildings around it, such as the wharenui and wharekai, where a hapū or iwi gathers for hui, tangihanga and other occasions.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/marae"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/marae"}</code></a> · <a href="/landuse/concept/marae.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/marae.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/marae.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Sleeping accommodation in a wharenui is part of marae use. Papakāinga housing around a marae is residential, classified by building form. An urupā is 3.10.7 Cemeteries and crematoria.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.7 Cemeteries and crematoria">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4v+IQAAUTAmqC2doWAAAAAElFTkSuQmCC" width="14" height="14" alt="#FFA8C2" style="display:inline-block;vertical-align:text-bottom" /> `#FFA8C2`
+
+    Land set apart for burial or cremation.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/cemeteries_crematoria"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/cemeteries_crematoria"}</code></a> · <a href="/landuse/concept/cemeteries_crematoria.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/cemeteries_crematoria.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/cemeteries_crematoria.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  An urupā or cemetery that is set apart, reserved or administered as a burial ground, for example as a Māori reservation or a council cemetery, is 3.10.7, whether or not it is open to further burials. Where it is also recorded as a heritage site, 1.2.1 Indigenous cultural heritage or 1.2.2 Cultural heritage is recorded as an ancillary use. A burial place known only through heritage or archaeological records, such as one within a historic pā site, is 1.2.1 or 1.2.2.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Cemeteries, urupā, crematoria, natural burial grounds.
+</Aside>
+
+  </TabItem>
+
+  <TabItem label="3.10.8 Defence facilities">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4efoGAAVdAp3mc2D8AAAAAElFTkSuQmCC" width="14" height="14" alt="#F9CBD8" style="display:inline-block;vertical-align:text-bottom" /> `#F9CBD8`
+
+    Built land used by the defence forces: bases, camps, airfields, naval bases, depots and stores, and the built-up parts of training areas.
+
+    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/defence_facilities"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/defence_facilities"}</code></a> · <a href="/landuse/concept/defence_facilities.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/defence_facilities.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/defence_facilities.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Natural or semi-natural land used for field training and weapons ranges is 1.3.6 Defence land.
+</Aside>
+
+<Aside type="note" title="Scope note" icon="information">
+  Airfields, wharves, housing and other uses within a base are part of this class, with the relevant class recorded as an ancillary use, for example 3.6.1 Airports/aerodromes, or 3.1.5 Communal residential for barracks. Defence housing outside a base is residential.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/88
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0. Built-up defence land previously had no class of its own.
+</Aside>
+
+<Aside type="note" title="Example" icon="open-book">
+  Linton Military Camp, Burnham Military Camp, Trentham Military Camp, Waiouru Military Camp, RNZAF Base Ohakea, RNZAF Base Auckland (Whenuapai), Devonport Naval Base.
+</Aside>
+
+  </TabItem>
+
+</Tabs>
+
+## 3.2.0 Recreation
+
+Land designated for recreational facilities, serving the recreational needs of the population.
 
 <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4OKMCAAPvAdK4oDXVAAAAAElFTkSuQmCC" width="14" height="14" alt="#C19878" style="display:inline-block;vertical-align:text-bottom" /> `#C19878`
 
-<p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/public_recreation_services"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"}</code></a> · <a href="/landuse/concept/public_recreation_services.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/public_recreation_services.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/public_recreation_services.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+<p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/recreation"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/recreation"}</code></a> · <a href="/landuse/concept/recreation.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/recreation.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/recreation.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  New at v0.5.0, replacing 'Public recreation and services' at the same notation. Community services moved to the new secondary class 3.10.0, so this class now covers recreation only.
+</Aside>
 
 <Tabs>
 
@@ -252,31 +488,30 @@ Land designated for recreational facilities and community amenities, serving rec
 
   </TabItem>
 
-  <TabItem label="3.2.3 Community services">
-    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4MDMJAAQ4AdzCcZ2TAAAAAElFTkSuQmCC" width="14" height="14" alt="#E09962" style="display:inline-block;vertical-align:text-bottom" /> `#E09962`
-
-    Land used for providing essential services and facilities to support the local community.
-
-    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/community_services"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"}</code></a> · <a href="/landuse/concept/community_services.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/community_services.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/community_services.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
-
-<Aside type="note" title="Example" icon="open-book">
-  Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.
-</Aside>
-
-  </TabItem>
-
 </Tabs>
 
 ## 3.3.0 Commercial
 
-Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing.
+Land in a built environment context used for economic activities that sell goods or services, including retail, office, hospitality, entertainment, transportation, and warehousing.
 
 <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPIm7ILAAMwAb236t5WAAAAAElFTkSuQmCC" width="14" height="14" alt="#6E94BA" style="display:inline-block;vertical-align:text-bottom" /> `#6E94BA`
 
 <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/commercial"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"}</code></a> · <a href="/landuse/concept/commercial.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/commercial.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/commercial.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
 
 <Aside type="note" title="Usage note" icon="puzzle">
-  Central government offices when these are privately rented should be captured in this category, even if they are public-facing.
+  Classify by function, not by who owns or rents the premises. A public service occupying a tenancy within a commercial building, such as a government service centre in an office block or a medical centre in a shopping mall, takes the building's class with the service recorded as an ancillary use; on a site of its own it takes its 3.10 Community services class.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  3.3.5 Healthcare was retired at v0.5.0, and Transportation and warehousing moved from 3.3.6 to 3.3.5. Health services, public or private, are now 3.10.2 Health; data coded 3.3.5 under 0.4 maps to 3.10.2.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  At v0.5.0 the definition dropped 'private-sector', and the usage note keeping government offices in privately rented premises in this class was replaced by a rule based on function and the building's major use.
 </Aside>
 
 <Tabs>
@@ -287,6 +522,18 @@ Land in a built environment context used for private-sector economic activities,
     Areas used for the sale of goods and services directly to consumers.
 
     <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/retail"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/retail"}</code></a> · <a href="/landuse/concept/retail.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/retail.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/retail.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
+
+<Aside type="note" title="Scope note" icon="information">
+  Includes premises selling services directly to the public, such as hairdressers, pharmacies and veterinary clinics.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  Scope note added at v0.5.0, when 3.3.5 Healthcare was retired, to place pharmacies and veterinary clinics.
+</Aside>
 
 <Aside type="note" title="Example" icon="open-book">
   Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets.
@@ -301,8 +548,20 @@ Land in a built environment context used for private-sector economic activities,
 
     <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/office"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/office"}</code></a> · <a href="/landuse/concept/office.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/office.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/office.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
 
+<Aside type="note" title="Scope note" icon="information">
+  Includes the administrative offices of central and local government. A council service centre or other public-facing government service on a site of its own is 3.10.4 Civic and cultural; within an office building it takes this class, with 3.10.4 recorded as an ancillary use.
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  Scope note added at v0.5.0 to separate government administrative offices from civic buildings, now in 3.10.4.
+</Aside>
+
 <Aside type="note" title="Example" icon="open-book">
-  Corporate offices, professional services, banks, government buildings, business parks, coworking spaces.
+  Corporate offices, professional services, banks, government administrative offices, business parks, coworking spaces.
 </Aside>
 
   </TabItem>
@@ -333,20 +592,7 @@ Land in a built environment context used for private-sector economic activities,
 
   </TabItem>
 
-  <TabItem label="3.3.5 Healthcare">
-    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO48PQPAAU6ArLl7DdjAAAAAElFTkSuQmCC" width="14" height="14" alt="#D0E5FC" style="display:inline-block;vertical-align:text-bottom" /> `#D0E5FC`
-
-    Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury.
-
-    <p class="nzlum-identifier"><small>Identifier: <a href="/landuse/concept/healthcare"><code>{"https://nzlum.landcareresearch.co.nz/landuse/concept/healthcare"}</code></a> · <a href="/landuse/concept/healthcare.ttl" type="text/turtle">Turtle</a> · <a href="/landuse/concept/healthcare.jsonld" type="application/ld+json">JSON-LD</a> · <a href="/landuse/concept/healthcare.rdf" type="application/rdf+xml">RDF/XML</a></small></p>
-
-<Aside type="note" title="Example" icon="open-book">
-  Hospitals, specialist clinics, physiotherapists, medical offices, laboratories
-</Aside>
-
-  </TabItem>
-
-  <TabItem label="3.3.6 Transportation & warehousing">
+  <TabItem label="3.3.5 Transportation & warehousing">
     <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMIqZ4PAAKVAW9Um9P2AAAAAElFTkSuQmCC" width="14" height="14" alt="#547B9F" style="display:inline-block;vertical-align:text-bottom" /> `#547B9F`
 
     Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots.
@@ -355,6 +601,14 @@ Land in a built environment context used for private-sector economic activities,
 
 <Aside type="note" title="Scope note" icon="information">
   Excludes airports, ports, roads, and train stations (captured under 3.6.0)
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  https://github.com/manaakiwhenua/nzsluc/issues/89
+</Aside>
+
+<Aside type="caution" title="Change note" icon="warning">
+  Notation changed from 3.3.6 to 3.3.5 at v0.5.0, when 3.3.5 Healthcare was retired.
 </Aside>
 
   </TabItem>

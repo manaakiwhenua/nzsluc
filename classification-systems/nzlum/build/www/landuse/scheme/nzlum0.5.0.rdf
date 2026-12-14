@@ -237,18 +237,43 @@
     <skos:narrower>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-        <skos:definition xml:lang="en">Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing.</skos:definition>
+        <skos:changeNote xml:lang="en">3.3.5 Healthcare was retired at v0.5.0, and Transportation and warehousing moved from 3.3.6 to 3.3.5. Health services, public or private, are now 3.10.2 Health; data coded 3.3.5 under 0.4 maps to 3.10.2.</skos:changeNote>
+        <skos:changeNote xml:lang="en">At v0.5.0 the definition dropped 'private-sector', and the usage note keeping government offices in privately rented premises in this class was replaced by a rule based on function and the building's major use.</skos:changeNote>
+        <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+        <skos:definition xml:lang="en">Land in a built environment context used for economic activities that sell goods or services, including retail, office, hospitality, entertainment, transportation, and warehousing.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/entertainment"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/healthcare"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/hospitality"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/office"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/retail"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/transportation_warehousing_commercial"/>
         <skos:notation>3.3.0</skos:notation>
         <skos:prefLabel xml:lang="en">Commercial</skos:prefLabel>
-        <skos:usageNote xml:lang="en">Central government offices when these are privately rented should be captured in this category, even if they are public-facing.</skos:usageNote>
+        <skos:usageNote xml:lang="en">Classify by function, not by who owns or rents the premises. A public service occupying a tenancy within a commercial building, such as a government service centre in an office block or a medical centre in a shopping mall, takes the building's class with the service recorded as an ancillary use; on a site of its own it takes its 3.10 Community services class.</skos:usageNote>
         <lu:colour>#6E94BA</lu:colour>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:narrower>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+        <skos:changeNote xml:lang="en">New secondary class at v0.5.0, replacing the tertiary 3.2.3 Community services and keeping its identifier. Data coded 3.2.3 under 0.4 maps to 3.10.0 or one of its tertiaries. The definition no longer limits the class to the local community, so that defence and national services such as prisons are included.</skos:changeNote>
+        <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+        <skos:definition xml:lang="en">Land used to provide public and community services other than recreation, whether to a local community or nationally.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cemeteries_crematoria"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/civic_cultural"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/defence_facilities"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/education"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/health_services"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/marae"/>
+        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/religious"/>
+        <skos:notation>3.10.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">Classified by function rather than ownership: a private school, hospital or clinic belongs here as a public one does.</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">Facilities on one site that serve one institution take that institution's class, with any other class recorded as an ancillary use. For example, halls of residence on a campus are 3.10.1 Education with 3.1.5 Communal residential ancillary.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Use 3.10.0 when a site is known to provide a community service but its kind is not known.</skos:usageNote>
+        <lu:colour>#BA6882</lu:colour>
       </skos:Concept>
     </skos:narrower>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
@@ -269,15 +294,16 @@
       </skos:Concept>
     </skos:narrower>
     <skos:narrower>
-      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/recreation">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-        <skos:definition xml:lang="en">Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population.</skos:definition>
+        <skos:changeNote xml:lang="en">New at v0.5.0, replacing 'Public recreation and services' at the same notation. Community services moved to the new secondary class 3.10.0, so this class now covers recreation only.</skos:changeNote>
+        <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+        <skos:definition xml:lang="en">Land designated for recreational facilities, serving the recreational needs of the population.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/indoor_recreation"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/outdoor_recreation"/>
         <skos:notation>3.2.0</skos:notation>
-        <skos:prefLabel xml:lang="en">Public recreation and services</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">Recreation</skos:prefLabel>
         <lu:colour>#C19878</lu:colour>
       </skos:Concept>
     </skos:narrower>
@@ -354,6 +380,30 @@
     <skos:prefLabel xml:lang="en">Carbon forest</skos:prefLabel>
     <lu:colour>#2E5E4B</lu:colour>
   </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cemeteries_crematoria">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land set apart for burial or cremation.</skos:definition>
+    <skos:example xml:lang="en">Cemeteries, urupā, crematoria, natural burial grounds.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.7</skos:notation>
+    <skos:prefLabel xml:lang="en">Cemeteries and crematoria</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">An urupā or cemetery that is set apart, reserved or administered as a burial ground, for example as a Māori reservation or a council cemetery, is 3.10.7, whether or not it is open to further burials. Where it is also recorded as a heritage site, 1.2.1 Indigenous cultural heritage or 1.2.2 Cultural heritage is recorded as an ancillary use. A burial place known only through heritage or archaeological records, such as one within a historic pā site, is 1.2.1 or 1.2.2.</skos:scopeNote>
+    <lu:colour>#FFA8C2</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/civic_cultural">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used for government services that the public visits in person, and for public cultural institutions.</skos:definition>
+    <skos:example xml:lang="en">Council service centres, community halls and centres, libraries, museums, galleries, war memorials.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.4</skos:notation>
+    <skos:prefLabel xml:lang="en">Civic and cultural</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Administrative offices, including those of central and local government, are 3.3.2 Office. A public-facing service in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0). Theatres and concert venues are 3.3.4 Entertainment.</skos:scopeNote>
+    <lu:colour>#BA6882</lu:colour>
+  </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/communal_residential">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
     <skos:changeNote xml:lang="en">New at v0.5.0. Communal accommodation was previously spread between high- and medium-density residential.</skos:changeNote>
@@ -365,18 +415,9 @@
     <skos:prefLabel xml:lang="en">Communal residential</skos:prefLabel>
     <skos:scopeNote xml:lang="en">A retirement village is 3.1.5 as a whole, including its independent villas and apartments, because a single operator and shared facilities define it.</skos:scopeNote>
     <skos:scopeNote xml:lang="en">Accommodation that shares a site with another institution and serves it takes that institution's class, with 3.1.5 recorded as an ancillary use. Examples are halls of residence on a campus, school boarding houses, a convent or presbytery on a church's site, barracks on a defence base, and worker accommodation on a farm or mine site. The same accommodation on a site of its own is 3.1.5.</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">Excludes prisons and other places of detention, which are community services, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.</skos:scopeNote>
-    <skos:scopeNote xml:lang="en">Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is healthcare.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Excludes prisons and other places of detention, which are 3.10.3 Emergency services and justice, and short-stay accommodation such as backpackers, which is 3.3.3 Hospitality. Sleeping accommodation in a wharenui is part of marae use, and papakāinga housing is classified by its building form.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Rest homes and other aged residential care are 3.1.5 even where nursing care is provided. A facility whose main function is medical treatment is 3.10.2 Health.</skos:scopeNote>
     <lu:colour>#C8A29D</lu:colour>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services">
-    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
-    <skos:definition xml:lang="en">Land used for providing essential services and facilities to support the local community.</skos:definition>
-    <skos:example xml:lang="en">Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.</skos:example>
-    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
-    <skos:notation>3.2.3</skos:notation>
-    <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
-    <lu:colour>#E09962</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation">
     <skos:definition xml:lang="en">Land that has a relatively low level of human intervention. The land may be formally reserved by government for conservation purposes, or conserved through other legal or administrative arrangements. Areas may have multiple uses but nature conservation is a central consideration. (Some land may be unused because of a deliberate decision of the government or landowner, or due to circumstances).</skos:definition>
@@ -478,15 +519,30 @@
     <skos:scopeNote xml:lang="en">Where the land is permanently used for dry-stock grazing, it should be classified under dry-stock land use.</skos:scopeNote>
     <lu:colour>#5D8144</lu:colour>
   </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/defence_facilities">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0. Built-up defence land previously had no class of its own.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/88"/>
+    <skos:definition xml:lang="en">Built land used by the defence forces: bases, camps, airfields, naval bases, depots and stores, and the built-up parts of training areas.</skos:definition>
+    <skos:example xml:lang="en">Linton Military Camp, Burnham Military Camp, Trentham Military Camp, Waiouru Military Camp, RNZAF Base Ohakea, RNZAF Base Auckland (Whenuapai), Devonport Naval Base.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.8</skos:notation>
+    <skos:prefLabel xml:lang="en">Defence facilities</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Airfields, wharves, housing and other uses within a base are part of this class, with the relevant class recorded as an ancillary use, for example 3.6.1 Airports/aerodromes, or 3.1.5 Communal residential for barracks. Defence housing outside a base is residential.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Natural or semi-natural land used for field training and weapons ranges is 1.3.6 Defence land.</skos:scopeNote>
+    <lu:colour>#F9CBD8</lu:colour>
+  </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/defence_land_natural_areas">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
+    <skos:changeNote xml:lang="en">Scope note revised at v0.5.0 to send built-up defence land to the new class 3.10.8 Defence facilities; the Waiouru example now names the training area rather than the camp.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/88"/>
     <skos:definition xml:lang="en">Natural areas allocated to field training, weapons testing, and other field defence uses, predominantly in rural areas.</skos:definition>
     <skos:example xml:lang="en">Kaipara Air Weapons Range</skos:example>
-    <skos:example xml:lang="en">Waiouru Military Camp</skos:example>
+    <skos:example xml:lang="en">Waiouru Military Training Area</skos:example>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.6</skos:notation>
     <skos:prefLabel xml:lang="en">Defence land</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Areas associated with buildings or more built environments on defence land are captured under an urban class.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Built-up areas on defence land, such as camps, bases and airfields, are 3.10.8 Defence facilities.</skos:scopeNote>
     <lu:colour>#FF9E17</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/degraded_land_ag">
@@ -511,6 +567,18 @@
     <skos:scopeNote xml:lang="en">A detached house on a lot in a rural setting, generally 0.4 ha to 2 ha, is 3.1.4 Rural residential.</skos:scopeNote>
     <skos:scopeNote xml:lang="en">May include a minor dwelling, sleep-out or granny flat on the same site. Two or more detached houses on one title, such as a front and a back house, remain 3.1.3.</skos:scopeNote>
     <lu:colour>#815E5B</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/education">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used for teaching and learning, from early childhood education to tertiary institutions.</skos:definition>
+    <skos:example xml:lang="en">Early childhood centres, kōhanga reo, primary and secondary schools, kura kaupapa Māori, polytechnics, universities.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.1</skos:notation>
+    <skos:prefLabel xml:lang="en">Education</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Halls of residence on a campus and school boarding houses are part of this class, with 3.1.5 Communal residential recorded as an ancillary use.</skos:scopeNote>
+    <lu:colour>#782C48</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/effluent_pond">
     <skos:broader>
@@ -542,6 +610,17 @@
     <skos:notation>3.5.5</skos:notation>
     <skos:prefLabel xml:lang="en">Electricity substations and transmission</skos:prefLabel>
     <lu:colour>#955085</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used for emergency response, policing, courts and corrections.</skos:definition>
+    <skos:example xml:lang="en">Fire stations, police stations, ambulance stations, courts, prisons and other places of detention.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.3</skos:notation>
+    <skos:prefLabel xml:lang="en">Emergency services and justice</skos:prefLabel>
+    <lu:colour>#A4546E</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/entertainment">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
@@ -716,14 +795,17 @@
     <skos:prefLabel xml:lang="en">Habitat or species management area</skos:prefLabel>
     <lu:colour>#9E9AC8</lu:colour>
   </skos:Concept>
-  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/healthcare">
-    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
-    <skos:definition xml:lang="en">Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury.</skos:definition>
-    <skos:example xml:lang="en">Hospitals, specialist clinics, physiotherapists, medical offices, laboratories</skos:example>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/health_services">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0. Brings together public health facilities, formerly in 3.2.3 Community services, and private ones, formerly 3.3.5 Healthcare, which was retired.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used to provide human health services aimed at diagnosis, treatment, and prevention of illness or injury, whether publicly or privately operated.</skos:definition>
+    <skos:example xml:lang="en">Public and private hospitals, hospices, birthing centres, medical centres, specialist clinics, physiotherapists, medical laboratories.</skos:example>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
-    <skos:notation>3.3.5</skos:notation>
-    <skos:prefLabel xml:lang="en">Healthcare</skos:prefLabel>
-    <lu:colour>#D0E5FC</lu:colour>
+    <skos:notation>3.10.2</skos:notation>
+    <skos:prefLabel xml:lang="en">Health</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Rest homes and aged residential care are 3.1.5 Communal residential. Pharmacies and veterinary clinics are 3.3.1 Retail. A medical centre or suite in a tenancy within a commercial building takes the building's class, with this class recorded as an ancillary use (see 3.3.0).</skos:scopeNote>
+    <lu:colour>#8E405B</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/horse_studs">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production"/>
@@ -757,10 +839,13 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_cultural_heritage">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
+    <skos:changeNote xml:lang="en">Scope note added at v0.5.0 to separate urupā from the new class 3.10.7 Cemeteries and crematoria.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
     <skos:definition xml:lang="en">Indigenous cultural heritage sites and areas (e.g. historical pā sites, New Zealand land wars sites, and other indigenous heritage sites).</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.2.1</skos:notation>
     <skos:prefLabel xml:lang="en">Indigenous cultural heritage</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">An urupā set apart, reserved or administered as a burial ground is 3.10.7 Cemeteries and crematoria, with this class recorded as an ancillary use where it is also a heritage site. A burial place known only through heritage or archaeological records remains in this class.</skos:scopeNote>
     <lu:colour>#870330</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_plantation_forestry">
@@ -775,7 +860,7 @@
     <lu:colour>#23502B</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/indoor_recreation">
-    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/recreation"/>
     <skos:definition xml:lang="en">Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures.</skos:definition>
     <skos:example xml:lang="en">Sports centres, gyms, swimming pools, indoor arenas.</skos:example>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
@@ -830,6 +915,17 @@
     <skos:notation>3.4.3</skos:notation>
     <skos:prefLabel xml:lang="en">Major industrial complex</skos:prefLabel>
     <lu:colour>#838695</lu:colour>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/marae">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used as a marae: the ātea and the buildings around it, such as the wharenui and wharekai, where a hapū or iwi gathers for hui, tangihanga and other occasions.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.6</skos:notation>
+    <skos:prefLabel xml:lang="en">Marae</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Sleeping accommodation in a wharenui is part of marae use. Papakāinga housing around a marae is residential, classified by building form. An urupā is 3.10.7 Cemeteries and crematoria.</skos:scopeNote>
+    <lu:colour>#E892AC</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/mines">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
@@ -902,11 +998,14 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/office">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
+    <skos:changeNote xml:lang="en">Scope note added at v0.5.0 to separate government administrative offices from civic buildings, now in 3.10.4.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
     <skos:definition xml:lang="en">Land and buildings primarily used for administrative, professional, or managerial activities.</skos:definition>
-    <skos:example xml:lang="en">Corporate offices, professional services, banks, government buildings, business parks, coworking spaces.</skos:example>
+    <skos:example xml:lang="en">Corporate offices, professional services, banks, government administrative offices, business parks, coworking spaces.</skos:example>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.3.2</skos:notation>
     <skos:prefLabel xml:lang="en">Office</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes the administrative offices of central and local government. A council service centre or other public-facing government service on a site of its own is 3.10.4 Civic and cultural; within an office building it takes this class, with 3.10.4 recorded as an ancillary use.</skos:scopeNote>
     <lu:colour>#396285</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/other_conserved_area">
@@ -950,7 +1049,7 @@
     <lu:colour>#37633D</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/outdoor_recreation">
-    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/recreation"/>
     <skos:definition xml:lang="en">Land areas dedicated to leisure activities conducted in natural or semi-natural settings, typically with considerable unsealed vegetated areas.</skos:definition>
     <skos:example xml:lang="en">Parks, trails, sportsgrounds, camping grounds, zoos, botanic gardens, recreational reserves.</skos:example>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
@@ -1091,13 +1190,28 @@
     <skos:prefLabel xml:lang="en">Rehabilitating land</skos:prefLabel>
     <lu:colour>#B6C8BC</lu:colour>
   </skos:Concept>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/religious">
+    <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
+    <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
+    <skos:definition xml:lang="en">Land used for religious worship and associated religious community facilities.</skos:definition>
+    <skos:example xml:lang="en">Churches, chapels, temples, mosques, gurdwaras, synagogues.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
+    <skos:notation>3.10.5</skos:notation>
+    <skos:prefLabel xml:lang="en">Religious</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A convent, monastery or presbytery on the same site is part of this class, with 3.1.5 Communal residential recorded as an ancillary use. Marae are 3.10.6.</skos:scopeNote>
+    <lu:colour>#D17D97</lu:colour>
+  </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/retail">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
+    <skos:changeNote xml:lang="en">Scope note added at v0.5.0, when 3.3.5 Healthcare was retired, to place pharmacies and veterinary clinics.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
     <skos:definition xml:lang="en">Areas used for the sale of goods and services directly to consumers.</skos:definition>
     <skos:example xml:lang="en">Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets.</skos:example>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.3.1</skos:notation>
     <skos:prefLabel xml:lang="en">Retail</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Includes premises selling services directly to the public, such as hairdressers, pharmacies and veterinary clinics.</skos:scopeNote>
     <lu:colour>#6E94BA</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/roads">
@@ -1211,9 +1325,11 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/transportation_warehousing_commercial">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
+    <skos:changeNote xml:lang="en">Notation changed from 3.3.6 to 3.3.5 at v0.5.0, when 3.3.5 Healthcare was retired.</skos:changeNote>
+    <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/89"/>
     <skos:definition xml:lang="en">Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
-    <skos:notation>3.3.6</skos:notation>
+    <skos:notation>3.3.5</skos:notation>
     <skos:prefLabel xml:lang="en">Transportation &amp; warehousing</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Excludes airports, ports, roads, and train stations (captured under 3.6.0)</skos:scopeNote>
     <lu:colour>#547B9F</lu:colour>

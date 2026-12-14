@@ -1,0 +1,100 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:community_services",
+      "skos:notation": "3.2.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Community services"
+      }
+    },
+    {
+      "@id": "luc:emergency_services_justice",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:emergency_services_justice.html"
+      },
+      "lu:colour": "#A4546E",
+      "skos:broader": {
+        "@id": "luc:community_services"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/89"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land used for emergency response, policing, courts and corrections."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Fire stations, police stations, ambulance stations, courts, prisons and other places of detention."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "3.10.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Emergency services and justice"
+      }
+    },
+    {
+      "@id": "luc:emergency_services_justice.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:emergency_services_justice.jsonld"
+        },
+        {
+          "@id": "luc:emergency_services_justice.rdf"
+        },
+        {
+          "@id": "luc:emergency_services_justice.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:emergency_services_justice.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:emergency_services_justice"
+      }
+    },
+    {
+      "@id": "luc:emergency_services_justice.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:emergency_services_justice"
+      }
+    },
+    {
+      "@id": "luc:emergency_services_justice.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:emergency_services_justice"
+      }
+    }
+  ]
+}
