@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:covenant_conservation ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:covenant skos:notation "covenant" .
+
+perm:covenant_conservation.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:covenant_conservation.jsonld,
+        perm:covenant_conservation.rdf,
+        perm:covenant_conservation.ttl .
+
+perm:covenant_conservation.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:covenant_conservation .
+
+perm:covenant_conservation.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:covenant_conservation .
+
+perm:covenant_conservation.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:covenant_conservation .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:covenant_conservation a skos:Concept ;
+    skos:broader perm:covenant ;
+    skos:definition "A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "covenant conservation" ;
+    skos:scopeNote "Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments."@en ;
+    foaf:isPrimaryTopicOf perm:covenant_conservation.html .
+

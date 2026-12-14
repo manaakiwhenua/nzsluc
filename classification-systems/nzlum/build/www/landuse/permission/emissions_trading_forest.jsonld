@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:emissions_trading_forest.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "emissions trading forest",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:emissions_trading_forest.jsonld"
+        },
+        {
+          "@id": "perm:emissions_trading_forest.rdf"
+        },
+        {
+          "@id": "perm:emissions_trading_forest.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:emissions_trading_forest.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:emissions_trading_forest"
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:emissions_trading_forest"
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:emissions_trading_forest"
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "skos:member": {
+        "@id": "perm:emissions_trading_forest"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    }
+  ]
+}

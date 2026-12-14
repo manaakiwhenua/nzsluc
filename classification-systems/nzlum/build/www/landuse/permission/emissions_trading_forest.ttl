@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:emissions_trading_forest ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:emissions_trading_forest.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:emissions_trading_forest.jsonld,
+        perm:emissions_trading_forest.rdf,
+        perm:emissions_trading_forest.ttl .
+
+perm:emissions_trading_forest.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:emissions_trading_forest .
+
+perm:emissions_trading_forest.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:emissions_trading_forest .
+
+perm:emissions_trading_forest.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:emissions_trading_forest .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:emissions_trading_forest a skos:Concept ;
+    skos:definition "Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "emissions trading forest" ;
+    skos:scopeNote "Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title."@en ;
+    skos:usageNote "Evidence for plantation or carbon forestry; the land use is still classified in its own right."@en ;
+    foaf:isPrimaryTopicOf perm:emissions_trading_forest.html .
+

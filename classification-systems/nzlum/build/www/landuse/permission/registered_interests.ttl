@@ -1,0 +1,73 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:covenant skos:notation "covenant" .
+
+perm:covenant_conservation skos:notation "covenant conservation" .
+
+perm:covenant_conservation_crown skos:notation "covenant conservation crown" .
+
+perm:covenant_conservation_kawenata skos:notation "covenant conservation kawenata" .
+
+perm:covenant_conservation_qeii skos:notation "covenant conservation qeii" .
+
+perm:covenant_conservation_reserves skos:notation "covenant conservation reserves" .
+
+perm:covenant_land skos:notation "covenant land" .
+
+perm:easement skos:notation "easement" .
+
+perm:easement_public_access skos:notation "easement public access" .
+
+perm:emissions_trading_forest skos:notation "emissions trading forest" .
+
+perm:esplanade_strip skos:notation "esplanade strip" .
+
+perm:forestry_licence_crown skos:notation "forestry licence crown" .
+
+perm:forestry_right skos:notation "forestry right" .
+
+perm:profit_a_prendre skos:notation "profit a prendre" .
+
+perm:registered_interests.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:registered_interests.jsonld,
+        perm:registered_interests.rdf,
+        perm:registered_interests.ttl .
+
+perm:registered_interests.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:registered_interests .
+
+perm:registered_interests.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:registered_interests .
+
+perm:registered_interests.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:registered_interests .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:registered_interests a skos:Collection ;
+    skos:inScheme lus:permissions ;
+    skos:member perm:covenant,
+        perm:covenant_conservation,
+        perm:covenant_conservation_crown,
+        perm:covenant_conservation_kawenata,
+        perm:covenant_conservation_qeii,
+        perm:covenant_conservation_reserves,
+        perm:covenant_land,
+        perm:easement,
+        perm:easement_public_access,
+        perm:emissions_trading_forest,
+        perm:esplanade_strip,
+        perm:forestry_licence_crown,
+        perm:forestry_right,
+        perm:profit_a_prendre ;
+    skos:prefLabel "Registered interests"@en ;
+    foaf:isPrimaryTopicOf perm:registered_interests.html .
+

@@ -50,6 +50,25 @@ perm:concessions a skos:Collection ;
     perm:concession,
     perm:concession_grazing .
 
+perm:registered_interests a skos:Collection ;
+  skos:inScheme lus:permissions ;
+  skos:prefLabel "Registered interests"@en ;
+  skos:member
+    perm:covenant,
+    perm:covenant_conservation,
+    perm:covenant_conservation_qeii,
+    perm:covenant_conservation_reserves,
+    perm:covenant_conservation_crown,
+    perm:covenant_conservation_kawenata,
+    perm:covenant_land,
+    perm:forestry_right,
+    perm:forestry_licence_crown,
+    perm:profit_a_prendre,
+    perm:easement,
+    perm:easement_public_access,
+    perm:esplanade_strip,
+    perm:emissions_trading_forest .
+
 # ---- Hunting (public conservation land)
 
 perm:hunting a skos:Concept ;
@@ -175,3 +194,101 @@ perm:concession_grazing a skos:Concept ;
   skos:notation "concession grazing" ;
   skos:definition "A grazing concession: livestock grazing is permitted on public conservation land under a lease, licence or permit."@en ;
   skos:scopeNote "Source: Department of Conservation concessions. Where grazing is the primary use of the unit it is classified as such; the concession records the permission under which it occurs."@en .
+
+# ---- Registered interests (instruments registered against titles)
+
+perm:covenant a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "covenant" ;
+  skos:definition "A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+  skos:usageNote "Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale."@en .
+
+perm:covenant_conservation a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:covenant ;
+  skos:notation "covenant conservation" ;
+  skos:definition "A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified."@en ;
+  skos:scopeNote "Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments."@en .
+
+perm:covenant_conservation_qeii a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:covenant_conservation ;
+  skos:notation "covenant conservation qeii" ;
+  skos:definition "An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22."@en ;
+  skos:scopeNote "Source: QEII National Trust covenant data; PAN-NZ."@en .
+
+perm:covenant_conservation_reserves a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:covenant_conservation ;
+  skos:notation "covenant conservation reserves" ;
+  skos:definition "A conservation covenant under the Reserves Act 1977, s 77."@en ;
+  skos:scopeNote "Source: PAN-NZ."@en .
+
+perm:covenant_conservation_crown a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:covenant_conservation ;
+  skos:notation "covenant conservation crown" ;
+  skos:definition "A conservation covenant under the Conservation Act 1987, s 27."@en ;
+  skos:scopeNote "Source: PAN-NZ; Department of Conservation."@en .
+
+perm:covenant_conservation_kawenata a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:covenant_conservation ;
+  skos:notation "covenant conservation kawenata" ;
+  skos:definition "A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A."@en ;
+  skos:scopeNote "Source: PAN-NZ; Ngā Whenua Rāhui."@en .
+
+perm:covenant_land a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:covenant ;
+  skos:notation "covenant land" ;
+  skos:definition "A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data."@en .
+
+perm:forestry_right a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "forestry right" ;
+  skos:definition "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."@en ;
+  skos:usageNote "Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."@en .
+
+perm:forestry_licence_crown a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "forestry licence crown" ;
+  skos:definition "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en .
+
+perm:profit_a_prendre a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "profit a prendre" ;
+  skos:definition "A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en .
+
+perm:easement a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "easement" ;
+  skos:definition "An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+  skos:usageNote "Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded."@en .
+
+perm:easement_public_access a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:broader perm:easement ;
+  skos:notation "easement public access" ;
+  skos:definition "An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en .
+
+perm:esplanade_strip a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "esplanade strip" ;
+  skos:definition "An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+  skos:usageNote "Distinct from an esplanade reserve, which is land vested as a reserve."@en .
+
+perm:emissions_trading_forest a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "emissions trading forest" ;
+  skos:definition "Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title."@en ;
+  skos:scopeNote "Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title."@en ;
+  skos:usageNote "Evidence for plantation or carbon forestry; the land use is still classified in its own right."@en .

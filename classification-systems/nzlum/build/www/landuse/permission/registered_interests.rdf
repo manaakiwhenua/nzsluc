@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant">
+    <skos:notation>covenant</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation">
+    <skos:notation>covenant conservation</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_crown">
+    <skos:notation>covenant conservation crown</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_kawenata">
+    <skos:notation>covenant conservation kawenata</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_qeii">
+    <skos:notation>covenant conservation qeii</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_reserves">
+    <skos:notation>covenant conservation reserves</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_land">
+    <skos:notation>covenant land</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement">
+    <skos:notation>easement</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement_public_access">
+    <skos:notation>easement public access</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/emissions_trading_forest">
+    <skos:notation>emissions trading forest</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip">
+    <skos:notation>esplanade strip</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
+    <skos:notation>forestry licence crown</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right">
+    <skos:notation>forestry right</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/profit_a_prendre">
+    <skos:notation>profit a prendre</skos:notation>
+  </rdf:Description>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests">
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions">
+        <dct:title xml:lang="en">NZLUM permissions</dct:title>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_crown"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_kawenata"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_qeii"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_reserves"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_land"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/easement"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/easement_public_access"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/emissions_trading_forest"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/profit_a_prendre"/>
+    <skos:prefLabel xml:lang="en">Registered interests</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests"/>
+  </foaf:Document>
+</rdf:RDF>

@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:covenant_land ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:covenant skos:notation "covenant" .
+
+perm:covenant_land.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:covenant_land.jsonld,
+        perm:covenant_land.rdf,
+        perm:covenant_land.ttl .
+
+perm:covenant_land.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:covenant_land .
+
+perm:covenant_land.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:covenant_land .
+
+perm:covenant_land.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:covenant_land .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:covenant_land a skos:Concept ;
+    skos:broader perm:covenant ;
+    skos:definition "A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "covenant land" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data."@en ;
+    foaf:isPrimaryTopicOf perm:covenant_land.html .
+
