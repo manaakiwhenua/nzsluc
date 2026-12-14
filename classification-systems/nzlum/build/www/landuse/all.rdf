@@ -2218,6 +2218,330 @@
     <skos:usageNote xml:lang="en">Zoning of land for roading or rail purposes that has not yet been constructed should be captured as attributes.</skos:usageNote>
     <lu:colour>#72737E</lu:colour>
   </skos:Concept>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/freehold_estates">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+        <dct:source rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/97"/>
+        <dct:title xml:lang="en">NZLUM land estates</dct:title>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/freehold">
+        <skos:definition xml:lang="en">An estate in fee simple: the most complete form of ownership of land, held without limit of time.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>freehold</skos:notation>
+        <skos:scopeNote xml:lang="en">Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/life_estate">
+        <skos:definition xml:lang="en">An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>life estate</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Freehold estates</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold">
+        <skos:definition xml:lang="en">An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold</skos:notation>
+        <skos:scopeNote xml:lang="en">Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the lease is of Crown land and its type is known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold"/>
+        <skos:definition xml:lang="en">A lease of Crown land; the type of Crown lease is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_pastoral">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+        <skos:definition xml:lang="en">A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown pastoral</skos:notation>
+        <skos:scopeNote xml:lang="en">Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_perpetual">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+        <skos:definition xml:lang="en">A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown perpetual</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_renewable">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+        <skos:definition xml:lang="en">A renewable lease of Crown land under the Land Act 1948.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown renewable</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Leasehold estates</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/no_estate">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled">
+        <skos:definition xml:lang="en">Land for which there is no Record of Title, and so no registered estate.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>untitled</skos:notation>
+        <skos:scopeNote xml:lang="en">Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">An empty value means not recorded, not untitled.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">No registered estate</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum_estates">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum">
+        <skos:definition xml:lang="en">A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>stratum</skos:notation>
+        <skos:usageNote xml:lang="en">Prefer 'stratum freehold' or 'stratum leasehold' where known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum_freehold">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum"/>
+        <skos:definition xml:lang="en">A stratum estate in freehold: a unit title over freehold base land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>stratum freehold</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum_leasehold">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum"/>
+        <skos:definition xml:lang="en">A stratum estate in leasehold: a unit title over leasehold base land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>stratum leasehold</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Stratum estates</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+        <dct:source rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/97"/>
+        <dct:title xml:lang="en">NZLUM land holders</dct:title>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown">
+        <skos:definition xml:lang="en">The Crown, acting through a Minister or a department; the administering agency is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown</skos:notation>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the administering agency is known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_conservation">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Land administered by the Department of Conservation, including public conservation land and reserves it administers.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown conservation</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_defence">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Land held for defence purposes and administered by the New Zealand Defence Force.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown defence</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_department">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Land held for the purposes of a public service department or departmental agency other than those with their own term, such as land for schools, prisons or courts.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown department</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_linz">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown linz</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Crown</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/maori_holders">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/iwi">
+        <skos:definition xml:lang="en">An iwi or hapū entity, such as a post-settlement governance entity or rūnanga.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>iwi</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/maori_trust_incorporation">
+        <skos:definition xml:lang="en">A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>māori trust or incorporation</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Māori collective holders</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private_holders">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private">
+        <skos:definition xml:lang="en">A private person or body; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>private</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private_company">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private"/>
+        <skos:definition xml:lang="en">A company, partnership, trust (other than a Māori land trust) or other private organisation.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>private company</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private_individual">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private"/>
+        <skos:definition xml:lang="en">One or more natural persons.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>private individual</skos:notation>
+        <skos:usageNote xml:lang="en">Inferred as a type only. Names must not be recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Private</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/public_holders">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_entity">
+        <skos:definition xml:lang="en">A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified.</skos:definition>
+        <skos:example xml:lang="en">Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown entity</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_entity_research">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_entity"/>
+        <skos:definition xml:lang="en">A Crown research institute or other Crown-owned research organisation.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown entity research</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority">
+        <skos:definition xml:lang="en">A regional council, territorial authority or unitary authority, or a council-controlled organisation; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>local authority</skos:notation>
+        <skos:scopeNote xml:lang="en">Local authorities are not the Crown. Land they hold in fee simple is General land; reserves vested in the Crown that they administer are Crown land (see the land statuses term list).</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority_regional">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority"/>
+        <skos:definition xml:lang="en">A regional council, or a unitary authority acting in its regional capacity.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>local authority regional</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority_territorial">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority"/>
+        <skos:definition xml:lang="en">A city or district council, or a unitary authority acting in its territorial capacity.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>local authority territorial</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/state_enterprise">
+        <skos:definition xml:lang="en">A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority.</skos:definition>
+        <skos:example xml:lang="en">KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>state enterprise</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Local authorities and public bodies</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/crown_land">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+        <dct:source rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/97"/>
+        <dct:title xml:lang="en">NZLUM land statuses</dct:title>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/crown">
+        <skos:definition xml:lang="en">Crown land: land, other than Māori customary land and Crown land reserved for Māori, that has not been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+        <skos:notation>crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Includes public conservation land, unallocated Crown land, and reserves vested in the Crown, whoever administers them.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/crown_reserved_for_maori">
+        <skos:definition xml:lang="en">Crown land reserved for Māori: Crown land that is held by the Crown for the benefit of Māori (Te Ture Whenua Māori Act 1993, s 129).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+        <skos:notation>crown reserved for māori</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Crown land</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/general_land">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/general">
+        <skos:definition xml:lang="en">General land: land, other than Māori freehold land and General land owned by Māori, that has been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+        <skos:notation>general</skos:notation>
+        <skos:scopeNote xml:lang="en">Includes land held in fee simple by local authorities, state-owned enterprises and Crown entity companies, which is no longer Crown land.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/general_maori_owned">
+        <skos:definition xml:lang="en">General land owned by Māori: General land that is beneficially owned by a Māori or by a group of persons of whom a majority are Māori (Te Ture Whenua Māori Act 1993, s 129).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+        <skos:notation>general māori-owned</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">General land</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/maori_land">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/maori_customary">
+        <skos:definition xml:lang="en">Māori customary land: land held by Māori in accordance with tikanga Māori (Te Ture Whenua Māori Act 1993, s 129).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+        <skos:notation>māori customary</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-status/maori_freehold">
+        <skos:definition xml:lang="en">Māori freehold land: land the beneficial ownership of which has been determined by the Māori Land Court by freehold order (Te Ture Whenua Māori Act 1993, s 129).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_statuses"/>
+        <skos:notation>māori freehold</skos:notation>
+        <skos:scopeNote xml:lang="en">The status persists until the Māori Land Court orders a change. Such land is usually held in fee simple, so it also carries the land estate term 'freehold'.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Māori land</skos:prefLabel>
+  </skos:Collection>
   <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/management_practice/animal">
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/management_practices">
@@ -2697,6 +3021,134 @@
       </skos:Concept>
     </skos:member>
     <skos:prefLabel xml:lang="en">Hunting areas</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant">
+        <skos:definition xml:lang="en">A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+        <skos:definition xml:lang="en">A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A conservation covenant under the Conservation Act 1987, s 27.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ; Department of Conservation.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_kawenata">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation kawenata</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ; Ngā Whenua Rāhui.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_qeii">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation qeii</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: QEII National Trust covenant data; PAN-NZ.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_reserves">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A conservation covenant under the Reserves Act 1977, s 77.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation reserves</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_land">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+        <skos:definition xml:lang="en">A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant land</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement">
+        <skos:definition xml:lang="en">An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>easement</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement_public_access">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/easement"/>
+        <skos:definition xml:lang="en">An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>easement public access</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/emissions_trading_forest">
+        <skos:definition xml:lang="en">Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>emissions trading forest</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Evidence for plantation or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip">
+        <skos:definition xml:lang="en">An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>esplanade strip</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Distinct from an esplanade reserve, which is land vested as a reserve.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
+        <skos:definition xml:lang="en">A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry licence crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right">
+        <skos:definition xml:lang="en">A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry right</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/profit_a_prendre">
+        <skos:definition xml:lang="en">A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>profit a prendre</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Registered interests</skos:prefLabel>
   </skos:Collection>
   <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/coastal_marine">
     <skos:inScheme>

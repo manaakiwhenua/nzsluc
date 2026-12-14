@@ -4,7 +4,9 @@
     "com": "https://nzlum.landcareresearch.co.nz/landuse/commodity/",
     "dct": "http://purl.org/dc/terms/",
     "doap": "http://usefulinc.com/ns/doap#",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
     "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
     "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
     "lu_person": "https://nzlum.landcareresearch.co.nz/landuse/doc/person/",
     "lu_proverb": "https://nzlum.landcareresearch.co.nz/landuse/doc/proverb/",
@@ -17,6 +19,7 @@
     "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sta": "https://nzlum.landcareresearch.co.nz/landuse/land-status/",
     "wtr": "https://nzlum.landcareresearch.co.nz/landuse/water-feature/",
     "xsd": "http://www.w3.org/2001/XMLSchema#"
   },
@@ -3472,6 +3475,610 @@
         "@id": "lus:commodities"
       },
       "skos:notation": "zucchini"
+    },
+    {
+      "@id": "est:freehold",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in fee simple: the most complete form of ownership of land, held without limit of time."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "freehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."
+      }
+    },
+    {
+      "@id": "est:freehold_estates",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:freehold"
+        },
+        {
+          "@id": "est:life_estate"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Freehold estates"
+      }
+    },
+    {
+      "@id": "est:leasehold",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the lease is of Crown land and its type is known."
+      }
+    },
+    {
+      "@id": "est:leasehold_crown",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lease of Crown land; the type of Crown lease is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown"
+    },
+    {
+      "@id": "est:leasehold_crown_pastoral",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown pastoral",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review."
+      }
+    },
+    {
+      "@id": "est:leasehold_crown_perpetual",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown perpetual"
+    },
+    {
+      "@id": "est:leasehold_crown_renewable",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A renewable lease of Crown land under the Land Act 1948."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown renewable"
+    },
+    {
+      "@id": "est:leasehold_estates",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:leasehold"
+        },
+        {
+          "@id": "est:leasehold_crown"
+        },
+        {
+          "@id": "est:leasehold_crown_pastoral"
+        },
+        {
+          "@id": "est:leasehold_crown_perpetual"
+        },
+        {
+          "@id": "est:leasehold_crown_renewable"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Leasehold estates"
+      }
+    },
+    {
+      "@id": "est:life_estate",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "life estate"
+    },
+    {
+      "@id": "est:no_estate",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": {
+        "@id": "est:untitled"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "No registered estate"
+      }
+    },
+    {
+      "@id": "est:stratum",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "stratum",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer 'stratum freehold' or 'stratum leasehold' where known."
+      }
+    },
+    {
+      "@id": "est:stratum_estates",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:stratum"
+        },
+        {
+          "@id": "est:stratum_freehold"
+        },
+        {
+          "@id": "est:stratum_leasehold"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Stratum estates"
+      }
+    },
+    {
+      "@id": "est:stratum_freehold",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:stratum"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A stratum estate in freehold: a unit title over freehold base land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "stratum freehold"
+    },
+    {
+      "@id": "est:stratum_leasehold",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:stratum"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A stratum estate in leasehold: a unit title over leasehold base land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "stratum leasehold"
+    },
+    {
+      "@id": "est:untitled",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land for which there is no Record of Title, and so no registered estate."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "untitled",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "An empty value means not recorded, not untitled."
+      }
+    },
+    {
+      "@id": "hld:crown",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The Crown, acting through a Minister or a department; the administering agency is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the administering agency is known."
+      }
+    },
+    {
+      "@id": "hld:crown_conservation",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land administered by the Department of Conservation, including public conservation land and reserves it administers."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown conservation"
+    },
+    {
+      "@id": "hld:crown_defence",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land held for defence purposes and administered by the New Zealand Defence Force."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown defence"
+    },
+    {
+      "@id": "hld:crown_department",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land held for the purposes of a public service department or departmental agency other than those with their own term, such as land for schools, prisons or courts."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown department"
+    },
+    {
+      "@id": "hld:crown_entity",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown entity"
+    },
+    {
+      "@id": "hld:crown_entity_research",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown_entity"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown research institute or other Crown-owned research organisation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown entity research"
+    },
+    {
+      "@id": "hld:crown_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:crown"
+        },
+        {
+          "@id": "hld:crown_conservation"
+        },
+        {
+          "@id": "hld:crown_defence"
+        },
+        {
+          "@id": "hld:crown_department"
+        },
+        {
+          "@id": "hld:crown_linz"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown"
+      }
+    },
+    {
+      "@id": "hld:crown_linz",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown linz"
+    },
+    {
+      "@id": "hld:iwi",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An iwi or hapū entity, such as a post-settlement governance entity or rūnanga."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "iwi"
+    },
+    {
+      "@id": "hld:local_authority",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A regional council, territorial authority or unitary authority, or a council-controlled organisation; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Local authorities are not the Crown. Land they hold in fee simple is General land; reserves vested in the Crown that they administer are Crown land (see the land statuses term list)."
+      }
+    },
+    {
+      "@id": "hld:local_authority_regional",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:local_authority"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A regional council, or a unitary authority acting in its regional capacity."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority regional"
+    },
+    {
+      "@id": "hld:local_authority_territorial",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:local_authority"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A city or district council, or a unitary authority acting in its territorial capacity."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority territorial"
+    },
+    {
+      "@id": "hld:maori_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:iwi"
+        },
+        {
+          "@id": "hld:maori_trust_incorporation"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Māori collective holders"
+      }
+    },
+    {
+      "@id": "hld:maori_trust_incorporation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "māori trust or incorporation"
+    },
+    {
+      "@id": "hld:private",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A private person or body; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private"
+    },
+    {
+      "@id": "hld:private_company",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:private"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A company, partnership, trust (other than a Māori land trust) or other private organisation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private company"
+    },
+    {
+      "@id": "hld:private_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:private"
+        },
+        {
+          "@id": "hld:private_company"
+        },
+        {
+          "@id": "hld:private_individual"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Private"
+      }
+    },
+    {
+      "@id": "hld:private_individual",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:private"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "One or more natural persons."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private individual",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Inferred as a type only. Names must not be recorded."
+      }
+    },
+    {
+      "@id": "hld:public_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:crown_entity"
+        },
+        {
+          "@id": "hld:crown_entity_research"
+        },
+        {
+          "@id": "hld:local_authority"
+        },
+        {
+          "@id": "hld:local_authority_regional"
+        },
+        {
+          "@id": "hld:local_authority_territorial"
+        },
+        {
+          "@id": "hld:state_enterprise"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Local authorities and public bodies"
+      }
+    },
+    {
+      "@id": "hld:state_enterprise",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "state enterprise"
     },
     {
       "@id": "lu:colour",
@@ -7791,6 +8398,51 @@
       }
     },
     {
+      "@id": "lus:land_estates",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-14"
+      },
+      "dct:source": {
+        "@id": "https://github.com/manaakiwhenua/nzsluc/issues/97"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    },
+    {
+      "@id": "lus:land_holders",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-14"
+      },
+      "dct:source": {
+        "@id": "https://github.com/manaakiwhenua/nzsluc/issues/97"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    },
+    {
+      "@id": "lus:land_statuses",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-14"
+      },
+      "dct:source": {
+        "@id": "https://github.com/manaakiwhenua/nzsluc/issues/97"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land statuses"
+      }
+    },
+    {
       "@id": "lus:management_practices",
       "@type": "skos:ConceptScheme",
       "dct:issued": {
@@ -8625,6 +9277,140 @@
       }
     },
     {
+      "@id": "perm:covenant",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_crown",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Conservation Act 1987, s 27."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Department of Conservation."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation kawenata",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Ngā Whenua Rāhui."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_qeii",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation qeii",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: QEII National Trust covenant data; PAN-NZ."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_reserves",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Reserves Act 1977, s 77."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation reserves",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ."
+      }
+    },
+    {
+      "@id": "perm:covenant_land",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant land",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data."
+      }
+    },
+    {
       "@id": "perm:crown_minerals",
       "@type": "skos:Collection",
       "skos:inScheme": {
@@ -8656,6 +9442,85 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:easement",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "easement",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded."
+      }
+    },
+    {
+      "@id": "perm:easement_public_access",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:easement"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "easement public access",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "emissions trading forest",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
+      "@id": "perm:esplanade_strip",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "esplanade strip",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Distinct from an esplanade reserve, which is land vested as a reserve."
       }
     },
     {
@@ -8759,6 +9624,42 @@
       "skos:usageNote": {
         "@language": "en",
         "@value": "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
+      "@id": "perm:forestry_licence_crown",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry licence crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:forestry_right",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry right",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."
       }
     },
     {
@@ -8993,6 +9894,218 @@
       "skos:scopeNote": {
         "@language": "en",
         "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
+      }
+    },
+    {
+      "@id": "perm:profit_a_prendre",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "profit a prendre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:covenant"
+        },
+        {
+          "@id": "perm:covenant_conservation"
+        },
+        {
+          "@id": "perm:covenant_conservation_crown"
+        },
+        {
+          "@id": "perm:covenant_conservation_kawenata"
+        },
+        {
+          "@id": "perm:covenant_conservation_qeii"
+        },
+        {
+          "@id": "perm:covenant_conservation_reserves"
+        },
+        {
+          "@id": "perm:covenant_land"
+        },
+        {
+          "@id": "perm:easement"
+        },
+        {
+          "@id": "perm:easement_public_access"
+        },
+        {
+          "@id": "perm:emissions_trading_forest"
+        },
+        {
+          "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry_licence_crown"
+        },
+        {
+          "@id": "perm:forestry_right"
+        },
+        {
+          "@id": "perm:profit_a_prendre"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    },
+    {
+      "@id": "sta:crown",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Crown land: land, other than Māori customary land and Crown land reserved for Māori, that has not been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes public conservation land, unallocated Crown land, and reserves vested in the Crown, whoever administers them."
+      }
+    },
+    {
+      "@id": "sta:crown_land",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:member": [
+        {
+          "@id": "sta:crown"
+        },
+        {
+          "@id": "sta:crown_reserved_for_maori"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown land"
+      }
+    },
+    {
+      "@id": "sta:crown_reserved_for_maori",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Crown land reserved for Māori: Crown land that is held by the Crown for the benefit of Māori (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "crown reserved for māori"
+    },
+    {
+      "@id": "sta:general",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "General land: land, other than Māori freehold land and General land owned by Māori, that has been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "general",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes land held in fee simple by local authorities, state-owned enterprises and Crown entity companies, which is no longer Crown land."
+      }
+    },
+    {
+      "@id": "sta:general_land",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:member": [
+        {
+          "@id": "sta:general"
+        },
+        {
+          "@id": "sta:general_maori_owned"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "General land"
+      }
+    },
+    {
+      "@id": "sta:general_maori_owned",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "General land owned by Māori: General land that is beneficially owned by a Māori or by a group of persons of whom a majority are Māori (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "general māori-owned"
+    },
+    {
+      "@id": "sta:maori_customary",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Māori customary land: land held by Māori in accordance with tikanga Māori (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "māori customary"
+    },
+    {
+      "@id": "sta:maori_freehold",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Māori freehold land: land the beneficial ownership of which has been determined by the Māori Land Court by freehold order (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "māori freehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "The status persists until the Māori Land Court orders a change. Such land is usually held in fee simple, so it also carries the land estate term 'freehold'."
+      }
+    },
+    {
+      "@id": "sta:maori_land",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:member": [
+        {
+          "@id": "sta:maori_customary"
+        },
+        {
+          "@id": "sta:maori_freehold"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Māori land"
       }
     },
     {

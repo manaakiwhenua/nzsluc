@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "skos:notation": "covenant conservation"
+    },
+    {
+      "@id": "perm:covenant_conservation_crown",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:covenant_conservation_crown.html"
+      },
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Conservation Act 1987, s 27."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Department of Conservation."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_crown.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:covenant_conservation_crown.jsonld"
+        },
+        {
+          "@id": "perm:covenant_conservation_crown.rdf"
+        },
+        {
+          "@id": "perm:covenant_conservation_crown.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:covenant_conservation_crown.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation_crown"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_crown.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation_crown"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_crown.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation_crown"
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "skos:member": {
+        "@id": "perm:covenant_conservation_crown"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    }
+  ]
+}

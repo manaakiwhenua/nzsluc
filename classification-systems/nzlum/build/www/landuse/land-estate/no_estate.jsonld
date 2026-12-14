@@ -1,0 +1,79 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "est:no_estate",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "est:no_estate.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": {
+        "@id": "est:untitled"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "No registered estate"
+      }
+    },
+    {
+      "@id": "est:no_estate.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "est:no_estate.jsonld"
+        },
+        {
+          "@id": "est:no_estate.rdf"
+        },
+        {
+          "@id": "est:no_estate.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "est:no_estate.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "est:no_estate"
+      }
+    },
+    {
+      "@id": "est:no_estate.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "est:no_estate"
+      }
+    },
+    {
+      "@id": "est:no_estate.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "est:no_estate"
+      }
+    },
+    {
+      "@id": "est:untitled",
+      "skos:notation": "untitled"
+    },
+    {
+      "@id": "lus:land_estates",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    }
+  ]
+}

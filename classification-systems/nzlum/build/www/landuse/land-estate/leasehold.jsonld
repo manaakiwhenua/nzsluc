@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "est:leasehold",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "est:leasehold.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the lease is of Crown land and its type is known."
+      }
+    },
+    {
+      "@id": "est:leasehold.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "est:leasehold.jsonld"
+        },
+        {
+          "@id": "est:leasehold.rdf"
+        },
+        {
+          "@id": "est:leasehold.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "est:leasehold.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "est:leasehold"
+      }
+    },
+    {
+      "@id": "est:leasehold.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "est:leasehold"
+      }
+    },
+    {
+      "@id": "est:leasehold.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "est:leasehold"
+      }
+    },
+    {
+      "@id": "est:leasehold_estates",
+      "skos:member": {
+        "@id": "est:leasehold"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Leasehold estates"
+      }
+    },
+    {
+      "@id": "lus:land_estates",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    }
+  ]
+}

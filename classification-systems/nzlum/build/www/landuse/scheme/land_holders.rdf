@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+        <dct:source rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/97"/>
+        <dct:title xml:lang="en">NZLUM land holders</dct:title>
+        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.html"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown">
+        <skos:definition xml:lang="en">The Crown, acting through a Minister or a department; the administering agency is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown</skos:notation>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the administering agency is known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_conservation">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Land administered by the Department of Conservation, including public conservation land and reserves it administers.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown conservation</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_defence">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Land held for defence purposes and administered by the New Zealand Defence Force.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown defence</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_department">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Land held for the purposes of a public service department or departmental agency other than those with their own term, such as land for schools, prisons or courts.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown department</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_linz">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+        <skos:definition xml:lang="en">Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown linz</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Crown</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/maori_holders">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/iwi">
+        <skos:definition xml:lang="en">An iwi or hapū entity, such as a post-settlement governance entity or rūnanga.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>iwi</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/maori_trust_incorporation">
+        <skos:definition xml:lang="en">A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>māori trust or incorporation</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Māori collective holders</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private_holders">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private">
+        <skos:definition xml:lang="en">A private person or body; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>private</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private_company">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private"/>
+        <skos:definition xml:lang="en">A company, partnership, trust (other than a Māori land trust) or other private organisation.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>private company</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private_individual">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/private"/>
+        <skos:definition xml:lang="en">One or more natural persons.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>private individual</skos:notation>
+        <skos:usageNote xml:lang="en">Inferred as a type only. Names must not be recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Private</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/public_holders">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_entity">
+        <skos:definition xml:lang="en">A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified.</skos:definition>
+        <skos:example xml:lang="en">Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown entity</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_entity_research">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_entity"/>
+        <skos:definition xml:lang="en">A Crown research institute or other Crown-owned research organisation.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>crown entity research</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority">
+        <skos:definition xml:lang="en">A regional council, territorial authority or unitary authority, or a council-controlled organisation; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>local authority</skos:notation>
+        <skos:scopeNote xml:lang="en">Local authorities are not the Crown. Land they hold in fee simple is General land; reserves vested in the Crown that they administer are Crown land (see the land statuses term list).</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority_regional">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority"/>
+        <skos:definition xml:lang="en">A regional council, or a unitary authority acting in its regional capacity.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>local authority regional</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority_territorial">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/local_authority"/>
+        <skos:definition xml:lang="en">A city or district council, or a unitary authority acting in its territorial capacity.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>local authority territorial</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/state_enterprise">
+        <skos:definition xml:lang="en">A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority.</skos:definition>
+        <skos:example xml:lang="en">KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+        <skos:notation>state enterprise</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Local authorities and public bodies</skos:prefLabel>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.html">
+    <dct:format>text/html</dct:format>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.jsonld">
+        <dct:format>application/ld+json</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.rdf">
+        <dct:format>application/rdf+xml</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.ttl">
+        <dct:format>text/turtle</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders"/>
+      </foaf:Document>
+    </dct:hasFormat>
+  </foaf:Document>
+</rdf:RDF>

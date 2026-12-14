@@ -1,0 +1,35 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sta: <https://nzlum.landcareresearch.co.nz/landuse/land-status/> .
+
+sta:general_land skos:member sta:general_maori_owned ;
+    skos:prefLabel "General land"@en .
+
+sta:general_maori_owned.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat sta:general_maori_owned.jsonld,
+        sta:general_maori_owned.rdf,
+        sta:general_maori_owned.ttl .
+
+sta:general_maori_owned.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic sta:general_maori_owned .
+
+sta:general_maori_owned.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic sta:general_maori_owned .
+
+sta:general_maori_owned.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic sta:general_maori_owned .
+
+lus:land_statuses dct:title "NZLUM land statuses"@en .
+
+sta:general_maori_owned a skos:Concept ;
+    skos:definition "General land owned by Māori: General land that is beneficially owned by a Māori or by a group of persons of whom a majority are Māori (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "general māori-owned" ;
+    foaf:isPrimaryTopicOf sta:general_maori_owned.html .
+

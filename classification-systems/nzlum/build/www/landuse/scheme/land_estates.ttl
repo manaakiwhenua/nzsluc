@@ -1,0 +1,127 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+est:freehold_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:freehold,
+        est:life_estate ;
+    skos:prefLabel "Freehold estates"@en .
+
+est:leasehold_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:leasehold,
+        est:leasehold_crown,
+        est:leasehold_crown_pastoral,
+        est:leasehold_crown_perpetual,
+        est:leasehold_crown_renewable ;
+    skos:prefLabel "Leasehold estates"@en .
+
+est:no_estate a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:untitled ;
+    skos:prefLabel "No registered estate"@en .
+
+est:stratum_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:stratum,
+        est:stratum_freehold,
+        est:stratum_leasehold ;
+    skos:prefLabel "Stratum estates"@en .
+
+est:freehold a skos:Concept ;
+    skos:definition "An estate in fee simple: the most complete form of ownership of land, held without limit of time."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "freehold" ;
+    skos:scopeNote "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."@en ;
+    skos:usageNote "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."@en .
+
+est:leasehold_crown_pastoral a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown pastoral" ;
+    skos:scopeNote "Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review."@en .
+
+est:leasehold_crown_perpetual a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown perpetual" .
+
+est:leasehold_crown_renewable a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A renewable lease of Crown land under the Land Act 1948."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown renewable" .
+
+est:life_estate a skos:Concept ;
+    skos:definition "An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "life estate" .
+
+est:stratum_freehold a skos:Concept ;
+    skos:broader est:stratum ;
+    skos:definition "A stratum estate in freehold: a unit title over freehold base land."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "stratum freehold" .
+
+est:stratum_leasehold a skos:Concept ;
+    skos:broader est:stratum ;
+    skos:definition "A stratum estate in leasehold: a unit title over leasehold base land."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "stratum leasehold" .
+
+est:untitled a skos:Concept ;
+    skos:definition "Land for which there is no Record of Title, and so no registered estate."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "untitled" ;
+    skos:scopeNote "Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded."@en ;
+    skos:usageNote "An empty value means not recorded, not untitled."@en .
+
+lus:land_estates.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat lus:land_estates.jsonld,
+        lus:land_estates.rdf,
+        lus:land_estates.ttl .
+
+lus:land_estates.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic lus:land_estates .
+
+lus:land_estates.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic lus:land_estates .
+
+lus:land_estates.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic lus:land_estates .
+
+est:leasehold a skos:Concept ;
+    skos:definition "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold" ;
+    skos:scopeNote "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."@en ;
+    skos:usageNote "Prefer a more specific term where the lease is of Crown land and its type is known."@en .
+
+est:stratum a skos:Concept ;
+    skos:definition "A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "stratum" ;
+    skos:usageNote "Prefer 'stratum freehold' or 'stratum leasehold' where known."@en .
+
+est:leasehold_crown a skos:Concept ;
+    skos:broader est:leasehold ;
+    skos:definition "A lease of Crown land; the type of Crown lease is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown" .
+
+lus:land_estates a skos:ConceptScheme ;
+    dct:created "2026-12-14"^^xsd:date ;
+    dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
+    dct:title "NZLUM land estates"@en ;
+    foaf:isPrimaryTopicOf lus:land_estates.html .
+

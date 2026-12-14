@@ -1,0 +1,87 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sta": "https://nzlum.landcareresearch.co.nz/landuse/land-status/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:land_statuses",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land statuses"
+      }
+    },
+    {
+      "@id": "sta:crown",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "sta:crown.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Crown land: land, other than Māori customary land and Crown land reserved for Māori, that has not been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes public conservation land, unallocated Crown land, and reserves vested in the Crown, whoever administers them."
+      }
+    },
+    {
+      "@id": "sta:crown.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "sta:crown.jsonld"
+        },
+        {
+          "@id": "sta:crown.rdf"
+        },
+        {
+          "@id": "sta:crown.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "sta:crown.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "sta:crown"
+      }
+    },
+    {
+      "@id": "sta:crown.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "sta:crown"
+      }
+    },
+    {
+      "@id": "sta:crown.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "sta:crown"
+      }
+    },
+    {
+      "@id": "sta:crown_land",
+      "skos:member": {
+        "@id": "sta:crown"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown land"
+      }
+    }
+  ]
+}

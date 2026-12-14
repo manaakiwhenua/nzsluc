@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:freehold skos:notation "freehold" .
+
+est:freehold_estates.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:freehold_estates.jsonld,
+        est:freehold_estates.rdf,
+        est:freehold_estates.ttl .
+
+est:freehold_estates.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:freehold_estates .
+
+est:freehold_estates.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:freehold_estates .
+
+est:freehold_estates.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:freehold_estates .
+
+est:life_estate skos:notation "life estate" .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:freehold_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:freehold,
+        est:life_estate ;
+    skos:prefLabel "Freehold estates"@en ;
+    foaf:isPrimaryTopicOf est:freehold_estates.html .
+

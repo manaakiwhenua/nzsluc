@@ -1,0 +1,90 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:local_authority",
+      "skos:notation": "local authority"
+    },
+    {
+      "@id": "hld:local_authority_territorial",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:local_authority_territorial.html"
+      },
+      "skos:broader": {
+        "@id": "hld:local_authority"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A city or district council, or a unitary authority acting in its territorial capacity."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority territorial"
+    },
+    {
+      "@id": "hld:local_authority_territorial.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:local_authority_territorial.jsonld"
+        },
+        {
+          "@id": "hld:local_authority_territorial.rdf"
+        },
+        {
+          "@id": "hld:local_authority_territorial.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:local_authority_territorial.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:local_authority_territorial"
+      }
+    },
+    {
+      "@id": "hld:local_authority_territorial.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:local_authority_territorial"
+      }
+    },
+    {
+      "@id": "hld:local_authority_territorial.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:local_authority_territorial"
+      }
+    },
+    {
+      "@id": "hld:public_holders",
+      "skos:member": {
+        "@id": "hld:local_authority_territorial"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Local authorities and public bodies"
+      }
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}

@@ -17,3 +17,17 @@
 |  | hunting open |  |
 |  | hunting prohibited |  |
 |  | hunting restricted |  |
+| Registered interests | covenant |  |
+|  | covenant conservation |  |
+|  | covenant conservation crown |  |
+|  | covenant conservation kawenata |  |
+|  | covenant conservation qeii |  |
+|  | covenant conservation reserves |  |
+|  | covenant land |  |
+|  | easement |  |
+|  | easement public access |  |
+|  | emissions trading forest |  |
+|  | esplanade strip |  |
+|  | forestry licence crown |  |
+|  | forestry right |  |
+|  | profit a prendre |  |

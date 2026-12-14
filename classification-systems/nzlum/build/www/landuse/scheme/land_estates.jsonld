@@ -1,0 +1,335 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "est:freehold",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in fee simple: the most complete form of ownership of land, held without limit of time."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "freehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."
+      }
+    },
+    {
+      "@id": "est:freehold_estates",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:freehold"
+        },
+        {
+          "@id": "est:life_estate"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Freehold estates"
+      }
+    },
+    {
+      "@id": "est:leasehold",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the lease is of Crown land and its type is known."
+      }
+    },
+    {
+      "@id": "est:leasehold_crown",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lease of Crown land; the type of Crown lease is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown"
+    },
+    {
+      "@id": "est:leasehold_crown_pastoral",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown pastoral",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review."
+      }
+    },
+    {
+      "@id": "est:leasehold_crown_perpetual",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown perpetual"
+    },
+    {
+      "@id": "est:leasehold_crown_renewable",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A renewable lease of Crown land under the Land Act 1948."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown renewable"
+    },
+    {
+      "@id": "est:leasehold_estates",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:leasehold"
+        },
+        {
+          "@id": "est:leasehold_crown"
+        },
+        {
+          "@id": "est:leasehold_crown_pastoral"
+        },
+        {
+          "@id": "est:leasehold_crown_perpetual"
+        },
+        {
+          "@id": "est:leasehold_crown_renewable"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Leasehold estates"
+      }
+    },
+    {
+      "@id": "est:life_estate",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "life estate"
+    },
+    {
+      "@id": "est:no_estate",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": {
+        "@id": "est:untitled"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "No registered estate"
+      }
+    },
+    {
+      "@id": "est:stratum",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "stratum",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer 'stratum freehold' or 'stratum leasehold' where known."
+      }
+    },
+    {
+      "@id": "est:stratum_estates",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:stratum"
+        },
+        {
+          "@id": "est:stratum_freehold"
+        },
+        {
+          "@id": "est:stratum_leasehold"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Stratum estates"
+      }
+    },
+    {
+      "@id": "est:stratum_freehold",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:stratum"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A stratum estate in freehold: a unit title over freehold base land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "stratum freehold"
+    },
+    {
+      "@id": "est:stratum_leasehold",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "est:stratum"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A stratum estate in leasehold: a unit title over leasehold base land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "stratum leasehold"
+    },
+    {
+      "@id": "est:untitled",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land for which there is no Record of Title, and so no registered estate."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "untitled",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "An empty value means not recorded, not untitled."
+      }
+    },
+    {
+      "@id": "lus:land_estates",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-14"
+      },
+      "dct:source": {
+        "@id": "https://github.com/manaakiwhenua/nzsluc/issues/97"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      },
+      "foaf:isPrimaryTopicOf": {
+        "@id": "lus:land_estates.html"
+      }
+    },
+    {
+      "@id": "lus:land_estates.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "lus:land_estates.jsonld"
+        },
+        {
+          "@id": "lus:land_estates.rdf"
+        },
+        {
+          "@id": "lus:land_estates.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "lus:land_estates.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "lus:land_estates"
+      }
+    },
+    {
+      "@id": "lus:land_estates.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "lus:land_estates"
+      }
+    },
+    {
+      "@id": "lus:land_estates.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "lus:land_estates"
+      }
+    }
+  ]
+}

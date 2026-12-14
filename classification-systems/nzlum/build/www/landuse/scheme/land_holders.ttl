@@ -1,0 +1,157 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hld:crown_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:crown,
+        hld:crown_conservation,
+        hld:crown_defence,
+        hld:crown_department,
+        hld:crown_linz ;
+    skos:prefLabel "Crown"@en .
+
+hld:maori_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:iwi,
+        hld:maori_trust_incorporation ;
+    skos:prefLabel "Māori collective holders"@en .
+
+hld:private_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:private,
+        hld:private_company,
+        hld:private_individual ;
+    skos:prefLabel "Private"@en .
+
+hld:public_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:crown_entity,
+        hld:crown_entity_research,
+        hld:local_authority,
+        hld:local_authority_regional,
+        hld:local_authority_territorial,
+        hld:state_enterprise ;
+    skos:prefLabel "Local authorities and public bodies"@en .
+
+hld:crown_conservation a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Land administered by the Department of Conservation, including public conservation land and reserves it administers."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown conservation" .
+
+hld:crown_defence a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Land held for defence purposes and administered by the New Zealand Defence Force."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown defence" .
+
+hld:crown_department a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Land held for the purposes of a public service department or departmental agency other than those with their own term, such as land for schools, prisons or courts."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown department" .
+
+hld:crown_entity_research a skos:Concept ;
+    skos:broader hld:crown_entity ;
+    skos:definition "A Crown research institute or other Crown-owned research organisation."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown entity research" .
+
+hld:crown_linz a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown linz" .
+
+hld:iwi a skos:Concept ;
+    skos:definition "An iwi or hapū entity, such as a post-settlement governance entity or rūnanga."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "iwi" .
+
+hld:local_authority_regional a skos:Concept ;
+    skos:broader hld:local_authority ;
+    skos:definition "A regional council, or a unitary authority acting in its regional capacity."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority regional" .
+
+hld:local_authority_territorial a skos:Concept ;
+    skos:broader hld:local_authority ;
+    skos:definition "A city or district council, or a unitary authority acting in its territorial capacity."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority territorial" .
+
+hld:maori_trust_incorporation a skos:Concept ;
+    skos:definition "A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "māori trust or incorporation" .
+
+hld:private_company a skos:Concept ;
+    skos:broader hld:private ;
+    skos:definition "A company, partnership, trust (other than a Māori land trust) or other private organisation."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private company" .
+
+hld:private_individual a skos:Concept ;
+    skos:broader hld:private ;
+    skos:definition "One or more natural persons."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private individual" ;
+    skos:usageNote "Inferred as a type only. Names must not be recorded."@en .
+
+hld:state_enterprise a skos:Concept ;
+    skos:definition "A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority."@en ;
+    skos:example "KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "state enterprise" .
+
+lus:land_holders.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat lus:land_holders.jsonld,
+        lus:land_holders.rdf,
+        lus:land_holders.ttl .
+
+lus:land_holders.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic lus:land_holders .
+
+lus:land_holders.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic lus:land_holders .
+
+lus:land_holders.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic lus:land_holders .
+
+hld:crown_entity a skos:Concept ;
+    skos:definition "A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified."@en ;
+    skos:example "Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown entity" .
+
+hld:local_authority a skos:Concept ;
+    skos:definition "A regional council, territorial authority or unitary authority, or a council-controlled organisation; the type is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority" ;
+    skos:scopeNote "Local authorities are not the Crown. Land they hold in fee simple is General land; reserves vested in the Crown that they administer are Crown land (see the land statuses term list)."@en .
+
+hld:private a skos:Concept ;
+    skos:definition "A private person or body; the type is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private" .
+
+hld:crown a skos:Concept ;
+    skos:definition "The Crown, acting through a Minister or a department; the administering agency is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown" ;
+    skos:usageNote "Prefer a more specific term where the administering agency is known."@en .
+
+lus:land_holders a skos:ConceptScheme ;
+    dct:created "2026-12-14"^^xsd:date ;
+    dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
+    dct:title "NZLUM land holders"@en ;
+    foaf:isPrimaryTopicOf lus:land_holders.html .
+

@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:easement ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:easement.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:easement.jsonld,
+        perm:easement.rdf,
+        perm:easement.ttl .
+
+perm:easement.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:easement .
+
+perm:easement.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:easement .
+
+perm:easement.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:easement .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:easement a skos:Concept ;
+    skos:definition "An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "easement" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+    skos:usageNote "Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded."@en ;
+    foaf:isPrimaryTopicOf perm:easement.html .
+

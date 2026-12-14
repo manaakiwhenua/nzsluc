@@ -1,0 +1,131 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix lus:  <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix est:  <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Land estates: how land is held. An estate is an interest in land registered under the
+# Land Transfer Act 2017 (or held under the Acts it refers to). The `land_estate` attribute
+# is a sorted set, because one piece of land can carry more than one estate (for example a
+# freehold with a leasehold over it).
+#
+# Composite arrangements are expressed by combining terms with the title-structure
+# attributes, not by terms of their own: a cross-lease is {freehold, leasehold} with more
+# than one freehold title on the parcel; a ground lease is {freehold, leasehold} with one.
+#
+# Estate is distinct from status (land-statuses.ttl: the legal category of the land, e.g.
+# Māori freehold land) and from holder (land-holders.ttl: who holds the land).
+# Terms run general -> specific (as commodities do), so every prefix is itself a term.
+
+lus:land_estates a skos:ConceptScheme ;
+  dct:title "NZLUM land estates"@en ;
+  dct:created "2026-12-14"^^xsd:date ;
+  dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> .
+
+est:freehold_estates a skos:Collection ;
+  skos:inScheme lus:land_estates ;
+  skos:prefLabel "Freehold estates"@en ;
+  skos:member
+    est:freehold,
+    est:life_estate .
+
+est:leasehold_estates a skos:Collection ;
+  skos:inScheme lus:land_estates ;
+  skos:prefLabel "Leasehold estates"@en ;
+  skos:member
+    est:leasehold,
+    est:leasehold_crown,
+    est:leasehold_crown_pastoral,
+    est:leasehold_crown_renewable,
+    est:leasehold_crown_perpetual .
+
+est:stratum_estates a skos:Collection ;
+  skos:inScheme lus:land_estates ;
+  skos:prefLabel "Stratum estates"@en ;
+  skos:member
+    est:stratum,
+    est:stratum_freehold,
+    est:stratum_leasehold .
+
+est:no_estate a skos:Collection ;
+  skos:inScheme lus:land_estates ;
+  skos:prefLabel "No registered estate"@en ;
+  skos:member
+    est:untitled .
+
+# ---- Freehold
+
+est:freehold a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:notation "freehold" ;
+  skos:definition "An estate in fee simple: the most complete form of ownership of land, held without limit of time."@en ;
+  skos:scopeNote "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."@en ;
+  skos:usageNote "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."@en .
+
+est:life_estate a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:notation "life estate" ;
+  skos:definition "An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder."@en .
+
+# ---- Leasehold
+
+est:leasehold a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:notation "leasehold" ;
+  skos:definition "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."@en ;
+  skos:scopeNote "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."@en ;
+  skos:usageNote "Prefer a more specific term where the lease is of Crown land and its type is known."@en .
+
+est:leasehold_crown a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:broader est:leasehold ;
+  skos:notation "leasehold crown" ;
+  skos:definition "A lease of Crown land; the type of Crown lease is not specified."@en .
+
+est:leasehold_crown_pastoral a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:broader est:leasehold_crown ;
+  skos:notation "leasehold crown pastoral" ;
+  skos:definition "A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land."@en ;
+  skos:scopeNote "Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review."@en .
+
+est:leasehold_crown_renewable a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:broader est:leasehold_crown ;
+  skos:notation "leasehold crown renewable" ;
+  skos:definition "A renewable lease of Crown land under the Land Act 1948."@en .
+
+est:leasehold_crown_perpetual a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:broader est:leasehold_crown ;
+  skos:notation "leasehold crown perpetual" ;
+  skos:definition "A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts."@en .
+
+# ---- Stratum
+
+est:stratum a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:notation "stratum" ;
+  skos:definition "A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified."@en ;
+  skos:usageNote "Prefer 'stratum freehold' or 'stratum leasehold' where known."@en .
+
+est:stratum_freehold a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:broader est:stratum ;
+  skos:notation "stratum freehold" ;
+  skos:definition "A stratum estate in freehold: a unit title over freehold base land."@en .
+
+est:stratum_leasehold a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:broader est:stratum ;
+  skos:notation "stratum leasehold" ;
+  skos:definition "A stratum estate in leasehold: a unit title over leasehold base land."@en .
+
+# ---- No registered estate
+
+est:untitled a skos:Concept ;
+  skos:inScheme lus:land_estates ;
+  skos:notation "untitled" ;
+  skos:definition "Land for which there is no Record of Title, and so no registered estate."@en ;
+  skos:scopeNote "Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded."@en ;
+  skos:usageNote "An empty value means not recorded, not untitled."@en .

@@ -1,0 +1,34 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:no_estate.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:no_estate.jsonld,
+        est:no_estate.rdf,
+        est:no_estate.ttl .
+
+est:no_estate.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:no_estate .
+
+est:no_estate.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:no_estate .
+
+est:no_estate.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:no_estate .
+
+est:untitled skos:notation "untitled" .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:no_estate a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:untitled ;
+    skos:prefLabel "No registered estate"@en ;
+    foaf:isPrimaryTopicOf est:no_estate.html .
+

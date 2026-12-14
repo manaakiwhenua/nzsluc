@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "skos:notation": "covenant conservation"
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:covenant_conservation_kawenata.html"
+      },
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation kawenata",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Ngā Whenua Rāhui."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:covenant_conservation_kawenata.jsonld"
+        },
+        {
+          "@id": "perm:covenant_conservation_kawenata.rdf"
+        },
+        {
+          "@id": "perm:covenant_conservation_kawenata.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation_kawenata"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation_kawenata"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation_kawenata"
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "skos:member": {
+        "@id": "perm:covenant_conservation_kawenata"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    }
+  ]
+}

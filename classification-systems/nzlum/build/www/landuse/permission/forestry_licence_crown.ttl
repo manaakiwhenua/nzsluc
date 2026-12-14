@@ -1,0 +1,36 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:forestry_licence_crown ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:forestry_licence_crown.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:forestry_licence_crown.jsonld,
+        perm:forestry_licence_crown.rdf,
+        perm:forestry_licence_crown.ttl .
+
+perm:forestry_licence_crown.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:forestry_licence_crown .
+
+perm:forestry_licence_crown.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:forestry_licence_crown .
+
+perm:forestry_licence_crown.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:forestry_licence_crown .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:forestry_licence_crown a skos:Concept ;
+    skos:definition "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "forestry licence crown" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+    foaf:isPrimaryTopicOf perm:forestry_licence_crown.html .
+

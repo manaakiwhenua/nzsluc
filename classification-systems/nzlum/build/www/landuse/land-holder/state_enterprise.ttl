@@ -1,0 +1,36 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:public_holders skos:member hld:state_enterprise ;
+    skos:prefLabel "Local authorities and public bodies"@en .
+
+hld:state_enterprise.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:state_enterprise.jsonld,
+        hld:state_enterprise.rdf,
+        hld:state_enterprise.ttl .
+
+hld:state_enterprise.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:state_enterprise .
+
+hld:state_enterprise.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:state_enterprise .
+
+hld:state_enterprise.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:state_enterprise .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:state_enterprise a skos:Concept ;
+    skos:definition "A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority."@en ;
+    skos:example "KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "state enterprise" ;
+    foaf:isPrimaryTopicOf hld:state_enterprise.html .
+

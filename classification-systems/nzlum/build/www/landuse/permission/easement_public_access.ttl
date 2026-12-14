@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:easement_public_access ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:easement skos:notation "easement" .
+
+perm:easement_public_access.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:easement_public_access.jsonld,
+        perm:easement_public_access.rdf,
+        perm:easement_public_access.ttl .
+
+perm:easement_public_access.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:easement_public_access .
+
+perm:easement_public_access.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:easement_public_access .
+
+perm:easement_public_access.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:easement_public_access .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:easement_public_access a skos:Concept ;
+    skos:broader perm:easement ;
+    skos:definition "An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "easement public access" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+    foaf:isPrimaryTopicOf perm:easement_public_access.html .
+

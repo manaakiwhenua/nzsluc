@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:private",
+      "skos:notation": "private"
+    },
+    {
+      "@id": "hld:private_company",
+      "skos:notation": "private company"
+    },
+    {
+      "@id": "hld:private_holders",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:private_holders.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:private"
+        },
+        {
+          "@id": "hld:private_company"
+        },
+        {
+          "@id": "hld:private_individual"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Private"
+      }
+    },
+    {
+      "@id": "hld:private_holders.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:private_holders.jsonld"
+        },
+        {
+          "@id": "hld:private_holders.rdf"
+        },
+        {
+          "@id": "hld:private_holders.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:private_holders.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:private_holders"
+      }
+    },
+    {
+      "@id": "hld:private_holders.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:private_holders"
+      }
+    },
+    {
+      "@id": "hld:private_holders.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:private_holders"
+      }
+    },
+    {
+      "@id": "hld:private_individual",
+      "skos:notation": "private individual"
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}

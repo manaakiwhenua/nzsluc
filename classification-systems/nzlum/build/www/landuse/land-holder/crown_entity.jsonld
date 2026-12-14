@@ -1,0 +1,87 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:crown_entity",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:crown_entity.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown entity"
+    },
+    {
+      "@id": "hld:crown_entity.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:crown_entity.jsonld"
+        },
+        {
+          "@id": "hld:crown_entity.rdf"
+        },
+        {
+          "@id": "hld:crown_entity.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:crown_entity.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_entity"
+      }
+    },
+    {
+      "@id": "hld:crown_entity.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_entity"
+      }
+    },
+    {
+      "@id": "hld:crown_entity.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_entity"
+      }
+    },
+    {
+      "@id": "hld:public_holders",
+      "skos:member": {
+        "@id": "hld:crown_entity"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Local authorities and public bodies"
+      }
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sta": "https://nzlum.landcareresearch.co.nz/landuse/land-status/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:land_statuses",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land statuses"
+      }
+    },
+    {
+      "@id": "sta:general",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "sta:general.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "General land: land, other than Māori freehold land and General land owned by Māori, that has been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "general",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes land held in fee simple by local authorities, state-owned enterprises and Crown entity companies, which is no longer Crown land."
+      }
+    },
+    {
+      "@id": "sta:general.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "sta:general.jsonld"
+        },
+        {
+          "@id": "sta:general.rdf"
+        },
+        {
+          "@id": "sta:general.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "sta:general.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "sta:general"
+      }
+    },
+    {
+      "@id": "sta:general.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "sta:general"
+      }
+    },
+    {
+      "@id": "sta:general.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "sta:general"
+      }
+    },
+    {
+      "@id": "sta:general_land",
+      "skos:member": {
+        "@id": "sta:general"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "General land"
+      }
+    }
+  ]
+}

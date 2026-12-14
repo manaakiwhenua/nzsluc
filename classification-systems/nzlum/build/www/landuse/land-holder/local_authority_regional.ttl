@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:public_holders skos:member hld:local_authority_regional ;
+    skos:prefLabel "Local authorities and public bodies"@en .
+
+hld:local_authority skos:notation "local authority" .
+
+hld:local_authority_regional.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:local_authority_regional.jsonld,
+        hld:local_authority_regional.rdf,
+        hld:local_authority_regional.ttl .
+
+hld:local_authority_regional.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:local_authority_regional .
+
+hld:local_authority_regional.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:local_authority_regional .
+
+hld:local_authority_regional.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:local_authority_regional .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:local_authority_regional a skos:Concept ;
+    skos:broader hld:local_authority ;
+    skos:definition "A regional council, or a unitary authority acting in its regional capacity."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority regional" ;
+    foaf:isPrimaryTopicOf hld:local_authority_regional.html .
+

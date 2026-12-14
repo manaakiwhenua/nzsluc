@@ -1,0 +1,87 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sta": "https://nzlum.landcareresearch.co.nz/landuse/land-status/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:land_statuses",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land statuses"
+      }
+    },
+    {
+      "@id": "sta:maori_freehold",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "sta:maori_freehold.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Māori freehold land: land the beneficial ownership of which has been determined by the Māori Land Court by freehold order (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "māori freehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "The status persists until the Māori Land Court orders a change. Such land is usually held in fee simple, so it also carries the land estate term 'freehold'."
+      }
+    },
+    {
+      "@id": "sta:maori_freehold.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "sta:maori_freehold.jsonld"
+        },
+        {
+          "@id": "sta:maori_freehold.rdf"
+        },
+        {
+          "@id": "sta:maori_freehold.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "sta:maori_freehold.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "sta:maori_freehold"
+      }
+    },
+    {
+      "@id": "sta:maori_freehold.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "sta:maori_freehold"
+      }
+    },
+    {
+      "@id": "sta:maori_freehold.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "sta:maori_freehold"
+      }
+    },
+    {
+      "@id": "sta:maori_land",
+      "skos:member": {
+        "@id": "sta:maori_freehold"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Māori land"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:esplanade_strip ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:esplanade_strip.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:esplanade_strip.jsonld,
+        perm:esplanade_strip.rdf,
+        perm:esplanade_strip.ttl .
+
+perm:esplanade_strip.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:esplanade_strip .
+
+perm:esplanade_strip.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:esplanade_strip .
+
+perm:esplanade_strip.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:esplanade_strip .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:esplanade_strip a skos:Concept ;
+    skos:definition "An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "esplanade strip" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+    skos:usageNote "Distinct from an esplanade reserve, which is land vested as a reserve."@en ;
+    foaf:isPrimaryTopicOf perm:esplanade_strip.html .
+

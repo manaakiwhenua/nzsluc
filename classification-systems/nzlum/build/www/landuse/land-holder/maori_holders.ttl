@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:iwi skos:notation "iwi" .
+
+hld:maori_holders.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:maori_holders.jsonld,
+        hld:maori_holders.rdf,
+        hld:maori_holders.ttl .
+
+hld:maori_holders.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:maori_holders .
+
+hld:maori_holders.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:maori_holders .
+
+hld:maori_holders.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:maori_holders .
+
+hld:maori_trust_incorporation skos:notation "māori trust or incorporation" .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:maori_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:iwi,
+        hld:maori_trust_incorporation ;
+    skos:prefLabel "Māori collective holders"@en ;
+    foaf:isPrimaryTopicOf hld:maori_holders.html .
+

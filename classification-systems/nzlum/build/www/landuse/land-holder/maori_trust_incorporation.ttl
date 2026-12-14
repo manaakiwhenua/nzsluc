@@ -1,0 +1,35 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:maori_holders skos:member hld:maori_trust_incorporation ;
+    skos:prefLabel "Māori collective holders"@en .
+
+hld:maori_trust_incorporation.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:maori_trust_incorporation.jsonld,
+        hld:maori_trust_incorporation.rdf,
+        hld:maori_trust_incorporation.ttl .
+
+hld:maori_trust_incorporation.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:maori_trust_incorporation .
+
+hld:maori_trust_incorporation.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:maori_trust_incorporation .
+
+hld:maori_trust_incorporation.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:maori_trust_incorporation .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:maori_trust_incorporation a skos:Concept ;
+    skos:definition "A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "māori trust or incorporation" ;
+    foaf:isPrimaryTopicOf hld:maori_trust_incorporation.html .
+

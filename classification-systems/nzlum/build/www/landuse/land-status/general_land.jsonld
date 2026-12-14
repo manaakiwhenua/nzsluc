@@ -1,0 +1,88 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sta": "https://nzlum.landcareresearch.co.nz/landuse/land-status/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:land_statuses",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land statuses"
+      }
+    },
+    {
+      "@id": "sta:general",
+      "skos:notation": "general"
+    },
+    {
+      "@id": "sta:general_land",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "sta:general_land.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:member": [
+        {
+          "@id": "sta:general"
+        },
+        {
+          "@id": "sta:general_maori_owned"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "General land"
+      }
+    },
+    {
+      "@id": "sta:general_land.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "sta:general_land.jsonld"
+        },
+        {
+          "@id": "sta:general_land.rdf"
+        },
+        {
+          "@id": "sta:general_land.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "sta:general_land.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "sta:general_land"
+      }
+    },
+    {
+      "@id": "sta:general_land.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "sta:general_land"
+      }
+    },
+    {
+      "@id": "sta:general_land.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "sta:general_land"
+      }
+    },
+    {
+      "@id": "sta:general_maori_owned",
+      "skos:notation": "general māori-owned"
+    }
+  ]
+}

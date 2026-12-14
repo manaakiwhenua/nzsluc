@@ -6,7 +6,7 @@ BUILD = build
 OUT = $(BUILD)/$(VERSION)
 WATER = rdf/term-lists/water-features.ttl
 WATER_SCHEME = https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features
-TERM_LISTS = rdf/term-lists/commodities.ttl rdf/term-lists/management-practices.ttl rdf/term-lists/permissions.ttl $(WATER)
+TERM_LISTS = rdf/term-lists/commodities.ttl rdf/term-lists/management-practices.ttl rdf/term-lists/permissions.ttl $(WATER) rdf/term-lists/land-estates.ttl rdf/term-lists/land-statuses.ttl rdf/term-lists/land-holders.ttl
 SITE = https://nzlum.landcareresearch.co.nz
 BASE = $(SITE)/landuse/
 WWW = $(BUILD)/www
@@ -111,7 +111,16 @@ collections-all:
 	  $(BUILD)/permissions.md $(BUILD)/permissions.xlsx ; \
 	echo "Generating water features collection export..."; \
 	./scripts/export_collections.py $(WATER) lus:water_features \
-	  $(BUILD)/water_features.md $(BUILD)/water_features.xlsx
+	  $(BUILD)/water_features.md $(BUILD)/water_features.xlsx ; \
+	echo "Generating land estates collection export..."; \
+	./scripts/export_collections.py rdf/term-lists/land-estates.ttl lus:land_estates \
+	  $(BUILD)/land_estates.md $(BUILD)/land_estates.xlsx ; \
+	echo "Generating land statuses collection export..."; \
+	./scripts/export_collections.py rdf/term-lists/land-statuses.ttl lus:land_statuses \
+	  $(BUILD)/land_statuses.md $(BUILD)/land_statuses.xlsx ; \
+	echo "Generating land holders collection export..."; \
+	./scripts/export_collections.py rdf/term-lists/land-holders.ttl lus:land_holders \
+	  $(BUILD)/land_holders.md $(BUILD)/land_holders.xlsx
 
 clean:
 	rm -rf $(BUILD)
