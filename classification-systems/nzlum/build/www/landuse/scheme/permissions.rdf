@@ -179,6 +179,134 @@
     </skos:member>
     <skos:prefLabel xml:lang="en">Hunting areas</skos:prefLabel>
   </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant">
+        <skos:definition xml:lang="en">A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+        <skos:definition xml:lang="en">A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A conservation covenant under the Conservation Act 1987, s 27.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ; Department of Conservation.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_kawenata">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation kawenata</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ; Ngā Whenua Rāhui.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_qeii">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation qeii</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: QEII National Trust covenant data; PAN-NZ.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation_reserves">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_conservation"/>
+        <skos:definition xml:lang="en">A conservation covenant under the Reserves Act 1977, s 77.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant conservation reserves</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: PAN-NZ.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant_land">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/covenant"/>
+        <skos:definition xml:lang="en">A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>covenant land</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement">
+        <skos:definition xml:lang="en">An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>easement</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/easement_public_access">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/easement"/>
+        <skos:definition xml:lang="en">An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>easement public access</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/emissions_trading_forest">
+        <skos:definition xml:lang="en">Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>emissions trading forest</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Evidence for plantation or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip">
+        <skos:definition xml:lang="en">An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>esplanade strip</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Distinct from an esplanade reserve, which is land vested as a reserve.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
+        <skos:definition xml:lang="en">A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry licence crown</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right">
+        <skos:definition xml:lang="en">A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry right</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/profit_a_prendre">
+        <skos:definition xml:lang="en">A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>profit a prendre</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Registered interests</skos:prefLabel>
+  </skos:Collection>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions.html">
     <dct:format>text/html</dct:format>
     <dct:hasFormat>

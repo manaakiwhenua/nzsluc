@@ -9277,6 +9277,140 @@
       }
     },
     {
+      "@id": "perm:covenant",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_crown",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Conservation Act 1987, s 27."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Department of Conservation."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation kawenata",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Ngā Whenua Rāhui."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_qeii",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation qeii",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: QEII National Trust covenant data; PAN-NZ."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_reserves",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Reserves Act 1977, s 77."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation reserves",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ."
+      }
+    },
+    {
+      "@id": "perm:covenant_land",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant land",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data."
+      }
+    },
+    {
       "@id": "perm:crown_minerals",
       "@type": "skos:Collection",
       "skos:inScheme": {
@@ -9308,6 +9442,85 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:easement",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "easement",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded."
+      }
+    },
+    {
+      "@id": "perm:easement_public_access",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:easement"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "easement public access",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "emissions trading forest",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
+      "@id": "perm:esplanade_strip",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "esplanade strip",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Distinct from an esplanade reserve, which is land vested as a reserve."
       }
     },
     {
@@ -9411,6 +9624,42 @@
       "skos:usageNote": {
         "@language": "en",
         "@value": "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
+      "@id": "perm:forestry_licence_crown",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry licence crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:forestry_right",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry right",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."
       }
     },
     {
@@ -9645,6 +9894,77 @@
       "skos:scopeNote": {
         "@language": "en",
         "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
+      }
+    },
+    {
+      "@id": "perm:profit_a_prendre",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "profit a prendre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:covenant"
+        },
+        {
+          "@id": "perm:covenant_conservation"
+        },
+        {
+          "@id": "perm:covenant_conservation_crown"
+        },
+        {
+          "@id": "perm:covenant_conservation_kawenata"
+        },
+        {
+          "@id": "perm:covenant_conservation_qeii"
+        },
+        {
+          "@id": "perm:covenant_conservation_reserves"
+        },
+        {
+          "@id": "perm:covenant_land"
+        },
+        {
+          "@id": "perm:easement"
+        },
+        {
+          "@id": "perm:easement_public_access"
+        },
+        {
+          "@id": "perm:emissions_trading_forest"
+        },
+        {
+          "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry_licence_crown"
+        },
+        {
+          "@id": "perm:forestry_right"
+        },
+        {
+          "@id": "perm:profit_a_prendre"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
       }
     },
     {

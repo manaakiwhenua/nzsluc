@@ -1,0 +1,172 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:covenant",
+      "skos:notation": "covenant"
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "skos:notation": "covenant conservation"
+    },
+    {
+      "@id": "perm:covenant_conservation_crown",
+      "skos:notation": "covenant conservation crown"
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata",
+      "skos:notation": "covenant conservation kawenata"
+    },
+    {
+      "@id": "perm:covenant_conservation_qeii",
+      "skos:notation": "covenant conservation qeii"
+    },
+    {
+      "@id": "perm:covenant_conservation_reserves",
+      "skos:notation": "covenant conservation reserves"
+    },
+    {
+      "@id": "perm:covenant_land",
+      "skos:notation": "covenant land"
+    },
+    {
+      "@id": "perm:easement",
+      "skos:notation": "easement"
+    },
+    {
+      "@id": "perm:easement_public_access",
+      "skos:notation": "easement public access"
+    },
+    {
+      "@id": "perm:emissions_trading_forest",
+      "skos:notation": "emissions trading forest"
+    },
+    {
+      "@id": "perm:esplanade_strip",
+      "skos:notation": "esplanade strip"
+    },
+    {
+      "@id": "perm:forestry_licence_crown",
+      "skos:notation": "forestry licence crown"
+    },
+    {
+      "@id": "perm:forestry_right",
+      "skos:notation": "forestry right"
+    },
+    {
+      "@id": "perm:profit_a_prendre",
+      "skos:notation": "profit a prendre"
+    },
+    {
+      "@id": "perm:registered_interests",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:registered_interests.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:covenant"
+        },
+        {
+          "@id": "perm:covenant_conservation"
+        },
+        {
+          "@id": "perm:covenant_conservation_crown"
+        },
+        {
+          "@id": "perm:covenant_conservation_kawenata"
+        },
+        {
+          "@id": "perm:covenant_conservation_qeii"
+        },
+        {
+          "@id": "perm:covenant_conservation_reserves"
+        },
+        {
+          "@id": "perm:covenant_land"
+        },
+        {
+          "@id": "perm:easement"
+        },
+        {
+          "@id": "perm:easement_public_access"
+        },
+        {
+          "@id": "perm:emissions_trading_forest"
+        },
+        {
+          "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry_licence_crown"
+        },
+        {
+          "@id": "perm:forestry_right"
+        },
+        {
+          "@id": "perm:profit_a_prendre"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    },
+    {
+      "@id": "perm:registered_interests.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:registered_interests.jsonld"
+        },
+        {
+          "@id": "perm:registered_interests.rdf"
+        },
+        {
+          "@id": "perm:registered_interests.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:registered_interests.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:registered_interests"
+      }
+    },
+    {
+      "@id": "perm:registered_interests.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:registered_interests"
+      }
+    },
+    {
+      "@id": "perm:registered_interests.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:registered_interests"
+      }
+    }
+  ]
+}

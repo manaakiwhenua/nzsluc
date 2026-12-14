@@ -1,0 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:covenant_conservation_reserves ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:covenant_conservation skos:notation "covenant conservation" .
+
+perm:covenant_conservation_reserves.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:covenant_conservation_reserves.jsonld,
+        perm:covenant_conservation_reserves.rdf,
+        perm:covenant_conservation_reserves.ttl .
+
+perm:covenant_conservation_reserves.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:covenant_conservation_reserves .
+
+perm:covenant_conservation_reserves.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:covenant_conservation_reserves .
+
+perm:covenant_conservation_reserves.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:covenant_conservation_reserves .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:covenant_conservation_reserves a skos:Concept ;
+    skos:broader perm:covenant_conservation ;
+    skos:definition "A conservation covenant under the Reserves Act 1977, s 77."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "covenant conservation reserves" ;
+    skos:scopeNote "Source: PAN-NZ."@en ;
+    foaf:isPrimaryTopicOf perm:covenant_conservation_reserves.html .
+

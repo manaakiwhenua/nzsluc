@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:forestry_right",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:forestry_right.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry right",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
+      "@id": "perm:forestry_right.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:forestry_right.jsonld"
+        },
+        {
+          "@id": "perm:forestry_right.rdf"
+        },
+        {
+          "@id": "perm:forestry_right.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:forestry_right.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:forestry_right"
+      }
+    },
+    {
+      "@id": "perm:forestry_right.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:forestry_right"
+      }
+    },
+    {
+      "@id": "perm:forestry_right.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:forestry_right"
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "skos:member": {
+        "@id": "perm:forestry_right"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    }
+  ]
+}

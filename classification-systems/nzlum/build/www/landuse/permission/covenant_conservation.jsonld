@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "perm": "https://nzlum.landcareresearch.co.nz/landuse/permission/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "lus:permissions",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM permissions"
+      }
+    },
+    {
+      "@id": "perm:covenant",
+      "skos:notation": "covenant"
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "perm:covenant_conservation.html"
+      },
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "perm:covenant_conservation.jsonld"
+        },
+        {
+          "@id": "perm:covenant_conservation.rdf"
+        },
+        {
+          "@id": "perm:covenant_conservation.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "perm:covenant_conservation.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation"
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "perm:covenant_conservation"
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "skos:member": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
+    }
+  ]
+}

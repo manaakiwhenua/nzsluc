@@ -189,6 +189,7 @@ Terms run from general to specific, as commodities do, so every prefix is itself
 - Marine reserves and customary fisheries management areas (Department of Conservation; Fisheries New Zealand): `fishing no-take`, `fishing customary mātaitai`, `fishing customary taiāpure`. Only mapped no-take and customary areas are recorded; where fishing is generally allowed subject to a licence or season, nothing is recorded.
 - Crown minerals and petroleum permits under the Crown Minerals Act 1991 (New Zealand Petroleum and Minerals): `minerals permit prospecting`, `minerals permit exploration`, `minerals permit mining`, `petroleum permit exploration`, `petroleum permit mining`
 - Concessions on public conservation land under the Conservation Act 1987 (Department of Conservation): `concession`, `concession grazing`
+- Registered interests: instruments registered against a title that grant or restrict activities on land owned by another (LINZ title instruments, or spatial datasets where mapped): conservation covenants (`covenant conservation qeii`, `covenant conservation reserves`, `covenant conservation crown`, `covenant conservation kawenata`), land covenants (`covenant land`), `forestry right`, `forestry licence crown`, `profit a prendre`, `easement`, `easement public access`, `esplanade strip`, and land registered in the Emissions Trading Scheme (`emissions trading forest`). An interest with no mapped area applies to the whole title, at a coarser precision.
 
 The term list is available as:
 

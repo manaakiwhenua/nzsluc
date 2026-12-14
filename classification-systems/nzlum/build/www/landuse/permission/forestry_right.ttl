@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:forestry_right ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:forestry_right.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:forestry_right.jsonld,
+        perm:forestry_right.rdf,
+        perm:forestry_right.ttl .
+
+perm:forestry_right.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:forestry_right .
+
+perm:forestry_right.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:forestry_right .
+
+perm:forestry_right.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:forestry_right .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:forestry_right a skos:Concept ;
+    skos:definition "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "forestry right" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."@en ;
+    skos:usageNote "Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."@en ;
+    foaf:isPrimaryTopicOf perm:forestry_right.html .
+

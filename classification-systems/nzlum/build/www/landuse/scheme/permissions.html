@@ -132,6 +132,140 @@
       }
     },
     {
+      "@id": "perm:covenant",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A covenant that protects the natural, historic or cultural values of the land, such as indigenous vegetation, wetlands or landscape; the statute is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ and QEII National Trust covenant data; LINZ title instruments."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_crown",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Conservation Act 1987, s 27."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Department of Conservation."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_kawenata",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Ngā Whenua Rāhui kawenata: a conservation covenant over Māori land under the Reserves Act 1977, s 77A, or the Conservation Act 1987, s 27A."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation kawenata",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ; Ngā Whenua Rāhui."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_qeii",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An open space covenant under the Queen Elizabeth the Second National Trust Act 1977, s 22."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation qeii",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: QEII National Trust covenant data; PAN-NZ."
+      }
+    },
+    {
+      "@id": "perm:covenant_conservation_reserves",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant_conservation"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A conservation covenant under the Reserves Act 1977, s 77."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant conservation reserves",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: PAN-NZ."
+      }
+    },
+    {
+      "@id": "perm:covenant_land",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:covenant"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "covenant land",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data."
+      }
+    },
+    {
       "@id": "perm:crown_minerals",
       "@type": "skos:Collection",
       "skos:inScheme": {
@@ -163,6 +297,85 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Crown minerals"
+      }
+    },
+    {
+      "@id": "perm:easement",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An easement registered against the title: a right to use land owned by another for a particular purpose, such as access, drainage or services; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "easement",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Ordinary private easements (rights of way, services) rarely bear on land use and need not be recorded."
+      }
+    },
+    {
+      "@id": "perm:easement_public_access",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:easement"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An easement giving the public a right of access over the land, such as a public access easement over Crown forest land or a walkway easement."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "easement public access",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:emissions_trading_forest",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Forest land registered in the New Zealand Emissions Trading Scheme, as recorded by a notice of status of forest land under the Climate Change Response Act 2002, s 195, registered against the title."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "emissions trading forest",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ title instruments. Maps of registered forest land are not published (Climate Change Response Act 2002, s 99), so the notice locates the land only to the title."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
+      "@id": "perm:esplanade_strip",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An esplanade strip under the Resource Management Act 1991: a strip of land along the bank of a river or lake or the coast, in which public access, conservation or other purposes are provided for, while the land remains in private ownership."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "esplanade strip",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Distinct from an esplanade reserve, which is land vested as a reserve."
       }
     },
     {
@@ -266,6 +479,42 @@
       "skos:usageNote": {
         "@language": "en",
         "@value": "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
+      "@id": "perm:forestry_licence_crown",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry licence crown",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:forestry_right",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry right",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."
       }
     },
     {
@@ -501,12 +750,83 @@
         "@language": "en",
         "@value": "Source: New Zealand Petroleum and Minerals petroleum permits."
       }
+    },
+    {
+      "@id": "perm:profit_a_prendre",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A profit à prendre other than a forestry right: a right to take something from land owned by another, such as gravel, firewood, game or pasture."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "profit a prendre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      }
+    },
+    {
+      "@id": "perm:registered_interests",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:member": [
+        {
+          "@id": "perm:covenant"
+        },
+        {
+          "@id": "perm:covenant_conservation"
+        },
+        {
+          "@id": "perm:covenant_conservation_crown"
+        },
+        {
+          "@id": "perm:covenant_conservation_kawenata"
+        },
+        {
+          "@id": "perm:covenant_conservation_qeii"
+        },
+        {
+          "@id": "perm:covenant_conservation_reserves"
+        },
+        {
+          "@id": "perm:covenant_land"
+        },
+        {
+          "@id": "perm:easement"
+        },
+        {
+          "@id": "perm:easement_public_access"
+        },
+        {
+          "@id": "perm:emissions_trading_forest"
+        },
+        {
+          "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry_licence_crown"
+        },
+        {
+          "@id": "perm:forestry_right"
+        },
+        {
+          "@id": "perm:profit_a_prendre"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Registered interests"
+      }
     }
   ]
 }
 </script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM permissions</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions</p></div><h2>Collections</h2><ul class="plain"><li><a href="/landuse/permission/concessions">Concessions</a> (2)</li><li><a href="/landuse/permission/crown_minerals">Crown minerals</a> (7)</li><li><a href="/landuse/permission/fishing_areas">Fishing areas</a> (4)</li><li><a href="/landuse/permission/hunting_areas">Hunting areas</a> (4)</li></ul><h2>Concepts (17)</h2><ul class="plain cols"><li><a href="/landuse/permission/concession">concession</a><ul class="plain"><li><a href="/landuse/permission/concession_grazing">concession grazing</a></li></ul></li><li><a href="/landuse/permission/fishing_customary">fishing customary</a><ul class="plain"><li><a href="/landuse/permission/fishing_customary_mataitai">fishing customary mātaitai</a></li><li><a href="/landuse/permission/fishing_customary_taiapure">fishing customary taiāpure</a></li></ul></li><li><a href="/landuse/permission/fishing_no_take">fishing no-take</a></li><li><a href="/landuse/permission/hunting">hunting</a><ul class="plain"><li><a href="/landuse/permission/hunting_open">hunting open</a></li><li><a href="/landuse/permission/hunting_restricted">hunting restricted</a></li></ul></li><li><a href="/landuse/permission/hunting_prohibited">hunting prohibited</a></li><li><a href="/landuse/permission/minerals_permit">minerals permit</a><ul class="plain"><li><a href="/landuse/permission/minerals_permit_exploration">minerals permit exploration</a></li><li><a href="/landuse/permission/minerals_permit_mining">minerals permit mining</a></li><li><a href="/landuse/permission/minerals_permit_prospecting">minerals permit prospecting</a></li></ul></li><li><a href="/landuse/permission/petroleum_permit">petroleum permit</a><ul class="plain"><li><a href="/landuse/permission/petroleum_permit_exploration">petroleum permit exploration</a></li><li><a href="/landuse/permission/petroleum_permit_mining">petroleum permit mining</a></li></ul></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:created</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/permissions.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/permissions.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/permissions.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM permissions</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions</p></div><h2>Collections</h2><ul class="plain"><li><a href="/landuse/permission/concessions">Concessions</a> (2)</li><li><a href="/landuse/permission/crown_minerals">Crown minerals</a> (7)</li><li><a href="/landuse/permission/fishing_areas">Fishing areas</a> (4)</li><li><a href="/landuse/permission/hunting_areas">Hunting areas</a> (4)</li><li><a href="/landuse/permission/registered_interests">Registered interests</a> (14)</li></ul><h2>Concepts (31)</h2><ul class="plain cols"><li><a href="/landuse/permission/concession">concession</a><ul class="plain"><li><a href="/landuse/permission/concession_grazing">concession grazing</a></li></ul></li><li><a href="/landuse/permission/covenant">covenant</a><ul class="plain"><li><a href="/landuse/permission/covenant_conservation">covenant conservation</a><ul class="plain"><li><a href="/landuse/permission/covenant_conservation_crown">covenant conservation crown</a></li><li><a href="/landuse/permission/covenant_conservation_kawenata">covenant conservation kawenata</a></li><li><a href="/landuse/permission/covenant_conservation_qeii">covenant conservation qeii</a></li><li><a href="/landuse/permission/covenant_conservation_reserves">covenant conservation reserves</a></li></ul></li><li><a href="/landuse/permission/covenant_land">covenant land</a></li></ul></li><li><a href="/landuse/permission/easement">easement</a><ul class="plain"><li><a href="/landuse/permission/easement_public_access">easement public access</a></li></ul></li><li><a href="/landuse/permission/emissions_trading_forest">emissions trading forest</a></li><li><a href="/landuse/permission/esplanade_strip">esplanade strip</a></li><li><a href="/landuse/permission/fishing_customary">fishing customary</a><ul class="plain"><li><a href="/landuse/permission/fishing_customary_mataitai">fishing customary mātaitai</a></li><li><a href="/landuse/permission/fishing_customary_taiapure">fishing customary taiāpure</a></li></ul></li><li><a href="/landuse/permission/fishing_no_take">fishing no-take</a></li><li><a href="/landuse/permission/forestry_licence_crown">forestry licence crown</a></li><li><a href="/landuse/permission/forestry_right">forestry right</a></li><li><a href="/landuse/permission/hunting">hunting</a><ul class="plain"><li><a href="/landuse/permission/hunting_open">hunting open</a></li><li><a href="/landuse/permission/hunting_restricted">hunting restricted</a></li></ul></li><li><a href="/landuse/permission/hunting_prohibited">hunting prohibited</a></li><li><a href="/landuse/permission/minerals_permit">minerals permit</a><ul class="plain"><li><a href="/landuse/permission/minerals_permit_exploration">minerals permit exploration</a></li><li><a href="/landuse/permission/minerals_permit_mining">minerals permit mining</a></li><li><a href="/landuse/permission/minerals_permit_prospecting">minerals permit prospecting</a></li></ul></li><li><a href="/landuse/permission/petroleum_permit">petroleum permit</a><ul class="plain"><li><a href="/landuse/permission/petroleum_permit_exploration">petroleum permit exploration</a></li><li><a href="/landuse/permission/petroleum_permit_mining">petroleum permit mining</a></li></ul></li><li><a href="/landuse/permission/profit_a_prendre">profit a prendre</a></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:created</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/permissions.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/permissions.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/permissions.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
 </body>
 </html>

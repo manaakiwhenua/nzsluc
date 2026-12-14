@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+perm:registered_interests skos:member perm:covenant ;
+    skos:prefLabel "Registered interests"@en .
+
+perm:covenant.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat perm:covenant.jsonld,
+        perm:covenant.rdf,
+        perm:covenant.ttl .
+
+perm:covenant.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic perm:covenant .
+
+perm:covenant.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic perm:covenant .
+
+perm:covenant.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic perm:covenant .
+
+lus:permissions dct:title "NZLUM permissions"@en .
+
+perm:covenant a skos:Concept ;
+    skos:definition "A covenant registered against the title, by which the owner agrees to do or not to do something on the land; the type of covenant is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "covenant" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+    skos:usageNote "Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale."@en ;
+    foaf:isPrimaryTopicOf perm:covenant.html .
+
