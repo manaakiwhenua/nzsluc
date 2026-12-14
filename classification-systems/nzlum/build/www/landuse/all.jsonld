@@ -6805,6 +6805,170 @@
       ]
     },
     {
+      "@id": "luc:smallholder_farm_large",
+      "@type": "skos:Concept",
+      "lu:colour": "#CFC23A",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 8–20 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – large"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_medium",
+      "@type": "skos:Concept",
+      "lu:colour": "#BBAF24",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 4–8 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – medium"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_small",
+      "@type": "skos:Concept",
+      "lu:colour": "#A59B01",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 2–4 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – small"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large",
+      "@type": "skos:Concept",
+      "lu:colour": "#E5D64F",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 20–40 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.4",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – very large"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
       "@id": "luc:solar_electricity_generation",
       "@type": "skos:Concept",
       "skos:broader": {

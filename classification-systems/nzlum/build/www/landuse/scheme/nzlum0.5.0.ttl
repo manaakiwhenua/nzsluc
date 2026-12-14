@@ -798,13 +798,15 @@ luc:roads a skos:Concept ;
 
 luc:rural_residential a skos:Concept ;
     skos:broader luc:residential ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "At v0.5.0, the size guideline refers larger properties to 2.9.0 Smallholder farm."@en ;
     skos:definition "Residential properties with low-intensity (non-commercial) land management practices on land in rural or peri-urban areas."@en ;
     skos:historyNote "In land fragmentation analyses, parcels greater than 2 ha in size (with or without a dwelling) have been considered non-residential. The term lifestyle is disfavoured in this context, as it is not a landuse but rather it indicates that some form of primary production does occur but that it is not the resident's primary source of income. Thus the term 'lifestyle' reflects a motivation for a particular land use, but is not itself a useful land use."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.1.4" ;
     skos:prefLabel "Rural residential"@en ;
     skos:scopeNote "Typically featuring larger parcel sizes amidst agricultural or natural surroundings. Concordant with the ‘Rural lifestyle zone’ from the Zone Framework Standard."@en ;
-    skos:usageNote "As a general guideline, properties with a dwelling, and between 0.4 ha and 2 ha in size, should be considered rural residential. Larger properties should be considered under class 2, especially if the zone context is non-residential, and even if they are declared residential or lifestyle in the District Valuation Roll."@en,
+    skos:usageNote "As a general guideline, properties with a dwelling, and between 0.4 ha and 2 ha in size, should be considered rural residential. Larger properties should be considered under class 2 (typically 2.9.0 Smallholder farm, for properties up to 40 ha), especially if the zone context is non-residential, and even if they are declared residential or lifestyle in the District Valuation Roll."@en,
         "Properties in this size interval and without a dwelling could be in transition to residential."@en ;
     lu:colour "#A87A76" .
 
@@ -835,17 +837,52 @@ luc:short_rotation_horticulture a skos:Concept ;
     skos:usageNote "The specific commodity or commodities should be noted if known."@en ;
     lu:colour "#E3BC67" .
 
-luc:smallholder_farm a skos:Concept ;
-    skos:broader luc:production_agriculture_plantations ;
-    skos:changeNote "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."@en ;
-    skos:definition "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."@en ;
+luc:smallholder_farm_large a skos:Concept ;
+    skos:altLabel "Smallholder farm 8–20 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
-    skos:notation "2.9.0" ;
-    skos:prefLabel "Smallholder farm"@en ;
-    skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
-        "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."@en ;
-    skos:usageNote "As a subclass of 2.0.0, commodities and management practices may still be recorded."@en,
-        "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area in the range 2–40 ha. Properties substantially exceeding 40 ha with lifestyle NDVR codes should typically be excluded, in favour of classification under 2.2.2 or 2.2.3."@en ;
+    skos:notation "2.9.3" ;
+    skos:prefLabel "Smallholder farm – large"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#CFC23A" .
+
+luc:smallholder_farm_medium a skos:Concept ;
+    skos:altLabel "Smallholder farm 4–8 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.2" ;
+    skos:prefLabel "Smallholder farm – medium"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#BBAF24" .
+
+luc:smallholder_farm_small a skos:Concept ;
+    skos:altLabel "Smallholder farm 2–4 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.1" ;
+    skos:prefLabel "Smallholder farm – small"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    lu:colour "#A59B01" .
+
+luc:smallholder_farm_very_large a skos:Concept ;
+    skos:altLabel "Smallholder farm 20–40 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.4" ;
+    skos:prefLabel "Smallholder farm – very large"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#E5D64F" .
 
 luc:solar_electricity_generation a skos:Concept ;
@@ -1201,6 +1238,26 @@ luc:short_rotation_seasonal_cropping a skos:Concept ;
         "This class encompasses agricultural activities such as the cultivation of fast-growing crops such as maize, barley, and certain vegetables, often rotated on short-term cycles to maintain soil health and maximise productivity."@en ;
     skos:usageNote "If the type of crop is known, record this in the commodity field. For mixed arable and livestock operations, both commodities should be captured as the primary commodity (neither is ancillary)."@en ;
     lu:colour "#C6A14D" .
+
+luc:smallholder_farm a skos:Concept ;
+    skos:broader luc:production_agriculture_plantations ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."@en,
+        "At v0.5.0, subdivided by property size into 2.9.1–2.9.4, and the 40 ha upper limit made firm."@en ;
+    skos:definition "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:narrower luc:smallholder_farm_large,
+        luc:smallholder_farm_medium,
+        luc:smallholder_farm_small,
+        luc:smallholder_farm_very_large ;
+    skos:notation "2.9.0" ;
+    skos:prefLabel "Smallholder farm"@en ;
+    skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
+        "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."@en ;
+    skos:usageNote "As a subclass of 2.0.0, commodities and management practices may still be recorded."@en,
+        "Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles. Use a tertiary class where the land area is known; use 2.9.0 where it is not."@en,
+        "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area greater than 2 ha and up to 40 ha. Properties exceeding 40 ha are not smallholder farms, even with lifestyle NDVR codes; classify them under 2.2.2, 2.2.3 or another class 2 use."@en ;
+    lu:colour "#E5D64F" .
 
 luc:transport a skos:Concept ;
     skos:broader luc:built_environment ;

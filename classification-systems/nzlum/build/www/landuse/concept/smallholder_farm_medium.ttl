@@ -1,0 +1,42 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix luc: <https://nzlum.landcareresearch.co.nz/landuse/concept/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+luc:smallholder_farm skos:notation "2.9.0" ;
+    skos:prefLabel "Smallholder farm"@en .
+
+luc:smallholder_farm_medium.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat luc:smallholder_farm_medium.jsonld,
+        luc:smallholder_farm_medium.rdf,
+        luc:smallholder_farm_medium.ttl .
+
+luc:smallholder_farm_medium.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic luc:smallholder_farm_medium .
+
+luc:smallholder_farm_medium.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic luc:smallholder_farm_medium .
+
+luc:smallholder_farm_medium.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic luc:smallholder_farm_medium .
+
+luc:smallholder_farm_medium a skos:Concept ;
+    skos:altLabel "Smallholder farm 4–8 ha"@en ;
+    skos:broader luc:smallholder_farm ;
+    skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
+        "New at v0.5.0."@en ;
+    skos:definition "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."@en ;
+    skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
+    skos:inScheme lus:nzlum0.5.0 ;
+    skos:notation "2.9.2" ;
+    skos:prefLabel "Smallholder farm – medium"@en ;
+    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
+    foaf:isPrimaryTopicOf luc:smallholder_farm_medium.html ;
+    lu:colour "#BBAF24" .
+

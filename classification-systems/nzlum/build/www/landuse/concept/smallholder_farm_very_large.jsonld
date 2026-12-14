@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "luc": "https://nzlum.landcareresearch.co.nz/landuse/concept/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "luc:smallholder_farm",
+      "skos:notation": "2.9.0",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm"
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "luc:smallholder_farm_very_large.html"
+      },
+      "lu:colour": "#E5D64F",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 20–40 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."
+      },
+      "skos:editorialNote": {
+        "@language": "en",
+        "@value": "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.4",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – very large"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "luc:smallholder_farm_very_large.jsonld"
+        },
+        {
+          "@id": "luc:smallholder_farm_very_large.rdf"
+        },
+        {
+          "@id": "luc:smallholder_farm_very_large.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "luc:smallholder_farm_very_large"
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "luc:smallholder_farm_very_large"
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "luc:smallholder_farm_very_large"
+      }
+    }
+  ]
+}

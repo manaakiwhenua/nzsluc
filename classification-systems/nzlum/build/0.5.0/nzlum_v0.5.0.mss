@@ -336,6 +336,26 @@
       polygon-fill: #E5D64F;
     }
 
+    // 2.9.1 Smallholder farm – small
+    [lu_code = '2.9.1'] {
+      polygon-fill: #A59B01;
+    }
+
+    // 2.9.2 Smallholder farm – medium
+    [lu_code = '2.9.2'] {
+      polygon-fill: #BBAF24;
+    }
+
+    // 2.9.3 Smallholder farm – large
+    [lu_code = '2.9.3'] {
+      polygon-fill: #CFC23A;
+    }
+
+    // 2.9.4 Smallholder farm – very large
+    [lu_code = '2.9.4'] {
+      polygon-fill: #E5D64F;
+    }
+
     // 3.0.0 Built environment
     [lu_code = '3.0.0'] {
       polygon-fill: #8E7A78;

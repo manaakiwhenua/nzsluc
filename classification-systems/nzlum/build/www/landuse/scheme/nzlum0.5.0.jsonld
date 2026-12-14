@@ -3055,6 +3055,15 @@
       "skos:broader": {
         "@id": "luc:residential"
       },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "At v0.5.0, the size guideline refers larger properties to 2.9.0 Smallholder farm."
+        }
+      ],
       "skos:definition": {
         "@language": "en",
         "@value": "Residential properties with low-intensity (non-commercial) land management practices on land in rural or peri-urban areas."
@@ -3078,7 +3087,7 @@
       "skos:usageNote": [
         {
           "@language": "en",
-          "@value": "As a general guideline, properties with a dwelling, and between 0.4 ha and 2 ha in size, should be considered rural residential. Larger properties should be considered under class 2, especially if the zone context is non-residential, and even if they are declared residential or lifestyle in the District Valuation Roll."
+          "@value": "As a general guideline, properties with a dwelling, and between 0.4 ha and 2 ha in size, should be considered rural residential. Larger properties should be considered under class 2 (typically 2.9.0 Smallholder farm, for properties up to 40 ha), especially if the zone context is non-residential, and even if they are declared residential or lifestyle in the District Valuation Roll."
         },
         {
           "@language": "en",
@@ -3226,10 +3235,19 @@
       "skos:broader": {
         "@id": "luc:production_agriculture_plantations"
       },
-      "skos:changeNote": {
-        "@language": "en",
-        "@value": "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."
-      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."
+        },
+        {
+          "@language": "en",
+          "@value": "At v0.5.0, subdivided by property size into 2.9.1–2.9.4, and the 40 ha upper limit made firm."
+        }
+      ],
       "skos:definition": {
         "@language": "en",
         "@value": "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."
@@ -3237,6 +3255,20 @@
       "skos:inScheme": {
         "@id": "lus:nzlum0.5.0"
       },
+      "skos:narrower": [
+        {
+          "@id": "luc:smallholder_farm_large"
+        },
+        {
+          "@id": "luc:smallholder_farm_medium"
+        },
+        {
+          "@id": "luc:smallholder_farm_small"
+        },
+        {
+          "@id": "luc:smallholder_farm_very_large"
+        }
+      ],
       "skos:notation": "2.9.0",
       "skos:prefLabel": {
         "@language": "en",
@@ -3259,9 +3291,161 @@
         },
         {
           "@language": "en",
-          "@value": "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area in the range 2–40 ha. Properties substantially exceeding 40 ha with lifestyle NDVR codes should typically be excluded, in favour of classification under 2.2.2 or 2.2.3."
+          "@value": "Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles. Use a tertiary class where the land area is known; use 2.9.0 where it is not."
+        },
+        {
+          "@language": "en",
+          "@value": "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area greater than 2 ha and up to 40 ha. Properties exceeding 40 ha are not smallholder farms, even with lifestyle NDVR codes; classify them under 2.2.2, 2.2.3 or another class 2 use."
         }
       ]
+    },
+    {
+      "@id": "luc:smallholder_farm_large",
+      "@type": "skos:Concept",
+      "lu:colour": "#CFC23A",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 8–20 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – large"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_medium",
+      "@type": "skos:Concept",
+      "lu:colour": "#BBAF24",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 4–8 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – medium"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_small",
+      "@type": "skos:Concept",
+      "lu:colour": "#A59B01",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 2–4 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – small"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
+    },
+    {
+      "@id": "luc:smallholder_farm_very_large",
+      "@type": "skos:Concept",
+      "lu:colour": "#E5D64F",
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm 20–40 ha"
+      },
+      "skos:broader": {
+        "@id": "luc:smallholder_farm"
+      },
+      "skos:changeNote": [
+        {
+          "@id": "https://github.com/manaakiwhenua/nzsluc/issues/90"
+        },
+        {
+          "@language": "en",
+          "@value": "New at v0.5.0."
+        }
+      ],
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."
+      },
+      "skos:inScheme": {
+        "@id": "lus:nzlum0.5.0"
+      },
+      "skos:notation": "2.9.4",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Smallholder farm – very large"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
+      }
     },
     {
       "@id": "luc:solar_electricity_generation",

@@ -376,7 +376,30 @@
     > As a subclass of 2.0.0, commodities and management practices may still be recorded.
     
     > [!TIP]
-    > Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area in the range 2–40 ha. Properties substantially exceeding 40 ha with lifestyle NDVR codes should typically be excluded, in favour of classification under 2.2.2 or 2.2.3.
+    > Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area greater than 2 ha and up to 40 ha. Properties exceeding 40 ha are not smallholder farms, even with lifestyle NDVR codes; classify them under 2.2.2, 2.2.3 or another class 2 use.
+    
+    > [!TIP]
+    > Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles. Use a tertiary class where the land area is known; use 2.9.0 where it is not.
+
+    - **2.9.1 Smallholder farm – small** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYOpsRAAMqAULfQ+/jAAAAAElFTkSuQmCC" width="16" height="16" alt="#A59B01"> `#A59B01`
+      A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha.
+      > [!NOTE]
+      > Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.
+
+    - **2.9.2 Smallholder farm – medium** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYvV4FAAO3AY/2lAZgAAAAAElFTkSuQmCC" width="16" height="16" alt="#BBAF24"> `#BBAF24`
+      A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha.
+      > [!NOTE]
+      > Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.
+
+    - **2.9.3 Smallholder farm – large** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGM4f8gKAAQvAcwIbffJAAAAAElFTkSuQmCC" width="16" height="16" alt="#CFC23A"> `#CFC23A`
+      A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha.
+      > [!NOTE]
+      > Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.
+
+    - **2.9.4 Smallholder farm – very large** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4es0fAASuAgtR5jNCAAAAAElFTkSuQmCC" width="16" height="16" alt="#E5D64F"> `#E5D64F`
+      A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha.
+      > [!NOTE]
+      > Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.
 
 - **3.0.0 Built environment** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPoq6oAAAMaAYGUlZJTAAAAAElFTkSuQmCC" width="16" height="16" alt="#8E7A78"> `#8E7A78`
   Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface.
@@ -433,7 +456,7 @@
       > Typically featuring larger parcel sizes amidst agricultural or natural surroundings. Concordant with the ‘Rural lifestyle zone’ from the Zone Framework Standard.
       
       > [!TIP]
-      > As a general guideline, properties with a dwelling, and between 0.4 ha and 2 ha in size, should be considered rural residential. Larger properties should be considered under class 2, especially if the zone context is non-residential, and even if they are declared residential or lifestyle in the District Valuation Roll.
+      > As a general guideline, properties with a dwelling, and between 0.4 ha and 2 ha in size, should be considered rural residential. Larger properties should be considered under class 2 (typically 2.9.0 Smallholder farm, for properties up to 40 ha), especially if the zone context is non-residential, and even if they are declared residential or lifestyle in the District Valuation Roll.
       
       > [!TIP]
       > Properties in this size interval and without a dwelling could be in transition to residential.
