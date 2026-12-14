@@ -1,0 +1,49 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:crown_entity skos:notation "crown entity" .
+
+hld:crown_entity_research skos:notation "crown entity research" .
+
+hld:local_authority skos:notation "local authority" .
+
+hld:local_authority_regional skos:notation "local authority regional" .
+
+hld:local_authority_territorial skos:notation "local authority territorial" .
+
+hld:public_holders.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:public_holders.jsonld,
+        hld:public_holders.rdf,
+        hld:public_holders.ttl .
+
+hld:public_holders.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:public_holders .
+
+hld:public_holders.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:public_holders .
+
+hld:public_holders.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:public_holders .
+
+hld:state_enterprise skos:notation "state enterprise" .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:public_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:crown_entity,
+        hld:crown_entity_research,
+        hld:local_authority,
+        hld:local_authority_regional,
+        hld:local_authority_territorial,
+        hld:state_enterprise ;
+    skos:prefLabel "Local authorities and public bodies"@en ;
+    foaf:isPrimaryTopicOf hld:public_holders.html .
+

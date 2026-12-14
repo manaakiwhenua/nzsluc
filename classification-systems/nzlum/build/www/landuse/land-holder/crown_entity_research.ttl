@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:public_holders skos:member hld:crown_entity_research ;
+    skos:prefLabel "Local authorities and public bodies"@en .
+
+hld:crown_entity skos:notation "crown entity" .
+
+hld:crown_entity_research.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:crown_entity_research.jsonld,
+        hld:crown_entity_research.rdf,
+        hld:crown_entity_research.ttl .
+
+hld:crown_entity_research.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:crown_entity_research .
+
+hld:crown_entity_research.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:crown_entity_research .
+
+hld:crown_entity_research.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:crown_entity_research .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:crown_entity_research a skos:Concept ;
+    skos:broader hld:crown_entity ;
+    skos:definition "A Crown research institute or other Crown-owned research organisation."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown entity research" ;
+    foaf:isPrimaryTopicOf hld:crown_entity_research.html .
+

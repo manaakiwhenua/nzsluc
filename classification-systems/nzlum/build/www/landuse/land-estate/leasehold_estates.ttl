@@ -1,0 +1,46 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:leasehold skos:notation "leasehold" .
+
+est:leasehold_crown skos:notation "leasehold crown" .
+
+est:leasehold_crown_pastoral skos:notation "leasehold crown pastoral" .
+
+est:leasehold_crown_perpetual skos:notation "leasehold crown perpetual" .
+
+est:leasehold_crown_renewable skos:notation "leasehold crown renewable" .
+
+est:leasehold_estates.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:leasehold_estates.jsonld,
+        est:leasehold_estates.rdf,
+        est:leasehold_estates.ttl .
+
+est:leasehold_estates.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:leasehold_estates .
+
+est:leasehold_estates.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:leasehold_estates .
+
+est:leasehold_estates.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:leasehold_estates .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:leasehold_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:leasehold,
+        est:leasehold_crown,
+        est:leasehold_crown_pastoral,
+        est:leasehold_crown_perpetual,
+        est:leasehold_crown_renewable ;
+    skos:prefLabel "Leasehold estates"@en ;
+    foaf:isPrimaryTopicOf est:leasehold_estates.html .
+

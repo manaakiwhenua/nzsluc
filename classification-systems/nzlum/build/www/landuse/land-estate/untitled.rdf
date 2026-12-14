@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/no_estate">
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled">
+        <skos:definition xml:lang="en">Land for which there is no Record of Title, and so no registered estate.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>untitled</skos:notation>
+        <skos:scopeNote xml:lang="en">Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">An empty value means not recorded, not untitled.</skos:usageNote>
+        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled.html"/>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">No registered estate</skos:prefLabel>
+  </rdf:Description>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled.html">
+    <dct:format>text/html</dct:format>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled.jsonld">
+        <dct:format>application/ld+json</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled.rdf">
+        <dct:format>application/rdf+xml</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled.ttl">
+        <dct:format>text/turtle</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled"/>
+      </foaf:Document>
+    </dct:hasFormat>
+  </foaf:Document>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates">
+    <dct:title xml:lang="en">NZLUM land estates</dct:title>
+  </rdf:Description>
+</rdf:RDF>

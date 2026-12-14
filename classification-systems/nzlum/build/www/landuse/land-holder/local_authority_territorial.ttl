@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:public_holders skos:member hld:local_authority_territorial ;
+    skos:prefLabel "Local authorities and public bodies"@en .
+
+hld:local_authority skos:notation "local authority" .
+
+hld:local_authority_territorial.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:local_authority_territorial.jsonld,
+        hld:local_authority_territorial.rdf,
+        hld:local_authority_territorial.ttl .
+
+hld:local_authority_territorial.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:local_authority_territorial .
+
+hld:local_authority_territorial.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:local_authority_territorial .
+
+hld:local_authority_territorial.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:local_authority_territorial .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:local_authority_territorial a skos:Concept ;
+    skos:broader hld:local_authority ;
+    skos:definition "A city or district council, or a unitary authority acting in its territorial capacity."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority territorial" ;
+    foaf:isPrimaryTopicOf hld:local_authority_territorial.html .
+

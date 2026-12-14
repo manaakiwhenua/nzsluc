@@ -2,7 +2,9 @@
 @prefix com: <https://nzlum.landcareresearch.co.nz/landuse/commodity/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
 @prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
 @prefix lu_person: <https://nzlum.landcareresearch.co.nz/landuse/doc/person/> .
 @prefix lu_proverb: <https://nzlum.landcareresearch.co.nz/landuse/doc/proverb/> .
@@ -15,6 +17,7 @@
 @prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sta: <https://nzlum.landcareresearch.co.nz/landuse/land-status/> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -605,6 +608,83 @@ luc:transport_communication a skos:Concept ;
     skos:prefLabel "Transport and communication"@en ;
     skos:usageNote "Zoning of land for roading or rail purposes that has not yet been constructed should be captured as attributes."@en ;
     lu:colour "#72737E" .
+
+est:freehold_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:freehold,
+        est:life_estate ;
+    skos:prefLabel "Freehold estates"@en .
+
+est:leasehold_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:leasehold,
+        est:leasehold_crown,
+        est:leasehold_crown_pastoral,
+        est:leasehold_crown_perpetual,
+        est:leasehold_crown_renewable ;
+    skos:prefLabel "Leasehold estates"@en .
+
+est:no_estate a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:untitled ;
+    skos:prefLabel "No registered estate"@en .
+
+est:stratum_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:stratum,
+        est:stratum_freehold,
+        est:stratum_leasehold ;
+    skos:prefLabel "Stratum estates"@en .
+
+hld:crown_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:crown,
+        hld:crown_conservation,
+        hld:crown_defence,
+        hld:crown_department,
+        hld:crown_linz ;
+    skos:prefLabel "Crown"@en .
+
+hld:maori_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:iwi,
+        hld:maori_trust_incorporation ;
+    skos:prefLabel "Māori collective holders"@en .
+
+hld:private_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:private,
+        hld:private_company,
+        hld:private_individual ;
+    skos:prefLabel "Private"@en .
+
+hld:public_holders a skos:Collection ;
+    skos:inScheme lus:land_holders ;
+    skos:member hld:crown_entity,
+        hld:crown_entity_research,
+        hld:local_authority,
+        hld:local_authority_regional,
+        hld:local_authority_territorial,
+        hld:state_enterprise ;
+    skos:prefLabel "Local authorities and public bodies"@en .
+
+sta:crown_land a skos:Collection ;
+    skos:inScheme lus:land_statuses ;
+    skos:member sta:crown,
+        sta:crown_reserved_for_maori ;
+    skos:prefLabel "Crown land"@en .
+
+sta:general_land a skos:Collection ;
+    skos:inScheme lus:land_statuses ;
+    skos:member sta:general,
+        sta:general_maori_owned ;
+    skos:prefLabel "General land"@en .
+
+sta:maori_land a skos:Collection ;
+    skos:inScheme lus:land_statuses ;
+    skos:member sta:maori_customary,
+        sta:maori_freehold ;
+    skos:prefLabel "Māori land"@en .
 
 mgmt:animal a skos:Collection ;
     skos:inScheme lus:management_practices ;
@@ -2640,6 +2720,160 @@ lu_proverb:kotahi_te_aho a dct:BibliographicResource ;
     dct:description "One strand of flax is easy to break, but many strands together will stand strong."@en,
         "Kotahi te aho ka whati, ki te kāpuia e kore e whati."@mi .
 
+est:freehold a skos:Concept ;
+    skos:definition "An estate in fee simple: the most complete form of ownership of land, held without limit of time."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "freehold" ;
+    skos:scopeNote "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."@en ;
+    skos:usageNote "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."@en .
+
+est:leasehold_crown_pastoral a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown pastoral" ;
+    skos:scopeNote "Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review."@en .
+
+est:leasehold_crown_perpetual a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown perpetual" .
+
+est:leasehold_crown_renewable a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A renewable lease of Crown land under the Land Act 1948."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown renewable" .
+
+est:life_estate a skos:Concept ;
+    skos:definition "An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "life estate" .
+
+est:stratum_freehold a skos:Concept ;
+    skos:broader est:stratum ;
+    skos:definition "A stratum estate in freehold: a unit title over freehold base land."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "stratum freehold" .
+
+est:stratum_leasehold a skos:Concept ;
+    skos:broader est:stratum ;
+    skos:definition "A stratum estate in leasehold: a unit title over leasehold base land."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "stratum leasehold" .
+
+est:untitled a skos:Concept ;
+    skos:definition "Land for which there is no Record of Title, and so no registered estate."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "untitled" ;
+    skos:scopeNote "Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded."@en ;
+    skos:usageNote "An empty value means not recorded, not untitled."@en .
+
+hld:crown_conservation a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Land administered by the Department of Conservation, including public conservation land and reserves it administers."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown conservation" .
+
+hld:crown_defence a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Land held for defence purposes and administered by the New Zealand Defence Force."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown defence" .
+
+hld:crown_department a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Land held for the purposes of a public service department or departmental agency other than those with their own term, such as land for schools, prisons or courts."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown department" .
+
+hld:crown_entity_research a skos:Concept ;
+    skos:broader hld:crown_entity ;
+    skos:definition "A Crown research institute or other Crown-owned research organisation."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown entity research" .
+
+hld:crown_linz a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown linz" .
+
+hld:iwi a skos:Concept ;
+    skos:definition "An iwi or hapū entity, such as a post-settlement governance entity or rūnanga."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "iwi" .
+
+hld:local_authority_regional a skos:Concept ;
+    skos:broader hld:local_authority ;
+    skos:definition "A regional council, or a unitary authority acting in its regional capacity."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority regional" .
+
+hld:local_authority_territorial a skos:Concept ;
+    skos:broader hld:local_authority ;
+    skos:definition "A city or district council, or a unitary authority acting in its territorial capacity."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority territorial" .
+
+hld:maori_trust_incorporation a skos:Concept ;
+    skos:definition "A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "māori trust or incorporation" .
+
+hld:private_company a skos:Concept ;
+    skos:broader hld:private ;
+    skos:definition "A company, partnership, trust (other than a Māori land trust) or other private organisation."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private company" .
+
+hld:private_individual a skos:Concept ;
+    skos:broader hld:private ;
+    skos:definition "One or more natural persons."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private individual" ;
+    skos:usageNote "Inferred as a type only. Names must not be recorded."@en .
+
+hld:state_enterprise a skos:Concept ;
+    skos:definition "A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority."@en ;
+    skos:example "KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "state enterprise" .
+
+sta:crown a skos:Concept ;
+    skos:definition "Crown land: land, other than Māori customary land and Crown land reserved for Māori, that has not been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "crown" ;
+    skos:scopeNote "Includes public conservation land, unallocated Crown land, and reserves vested in the Crown, whoever administers them."@en .
+
+sta:crown_reserved_for_maori a skos:Concept ;
+    skos:definition "Crown land reserved for Māori: Crown land that is held by the Crown for the benefit of Māori (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "crown reserved for māori" .
+
+sta:general a skos:Concept ;
+    skos:definition "General land: land, other than Māori freehold land and General land owned by Māori, that has been alienated from the Crown for a subsisting estate in fee simple (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "general" ;
+    skos:scopeNote "Includes land held in fee simple by local authorities, state-owned enterprises and Crown entity companies, which is no longer Crown land."@en .
+
+sta:general_maori_owned a skos:Concept ;
+    skos:definition "General land owned by Māori: General land that is beneficially owned by a Māori or by a group of persons of whom a majority are Māori (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "general māori-owned" .
+
+sta:maori_customary a skos:Concept ;
+    skos:definition "Māori customary land: land held by Māori in accordance with tikanga Māori (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "māori customary" .
+
+sta:maori_freehold a skos:Concept ;
+    skos:definition "Māori freehold land: land the beneficial ownership of which has been determined by the Māori Land Court by freehold order (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "māori freehold" ;
+    skos:scopeNote "The status persists until the Māori Land Court orders a change. Such land is usually held in fee simple, so it also carries the land estate term 'freehold'."@en .
+
 mgmt:barn_laid a skos:Concept ;
     skos:inScheme lus:management_practices ;
     skos:notation "barn laid" .
@@ -3167,6 +3401,19 @@ luc:unused_land a skos:Concept ;
     skos:notation "1.4.2" ;
     skos:prefLabel "Unused land"@en .
 
+est:leasehold a skos:Concept ;
+    skos:definition "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold" ;
+    skos:scopeNote "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."@en ;
+    skos:usageNote "Prefer a more specific term where the lease is of Crown land and its type is known."@en .
+
+hld:crown_entity a skos:Concept ;
+    skos:definition "A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified."@en ;
+    skos:example "Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown entity" .
+
 mgmt:biodynamic a skos:Concept ;
     skos:inScheme lus:management_practices ;
     skos:notation "biodynamic" .
@@ -3224,6 +3471,23 @@ luc:unused_and_transitioning a skos:Concept ;
         "Does not per se include land undergoing natural succession in the context of changing plant species."@en,
         "Unused land (in the sense of non-productive, non-conservation or non-built uses), such as cliffs, rock faces, boulders, and tors, and where there are relatively low levels of disturbance, may be included."@en ;
     lu:colour "#C8C69F" .
+
+est:stratum a skos:Concept ;
+    skos:definition "A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "stratum" ;
+    skos:usageNote "Prefer 'stratum freehold' or 'stratum leasehold' where known."@en .
+
+hld:local_authority a skos:Concept ;
+    skos:definition "A regional council, territorial authority or unitary authority, or a council-controlled organisation; the type is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "local authority" ;
+    skos:scopeNote "Local authorities are not the Crown. Land they hold in fee simple is General land; reserves vested in the Crown that they administer are Crown land (see the land statuses term list)."@en .
+
+hld:private a skos:Concept ;
+    skos:definition "A private person or body; the type is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private" .
 
 perm:fishing_customary a skos:Concept ;
     skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
@@ -3323,6 +3587,12 @@ luc:vacant_transitioning_land_urban a skos:Concept ;
     skos:prefLabel "Vacant and transitioning land"@en ;
     lu:colour "#D69B97" .
 
+est:leasehold_crown a skos:Concept ;
+    skos:broader est:leasehold ;
+    skos:definition "A lease of Crown land; the type of Crown lease is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown" .
+
 perm:minerals_permit a skos:Concept ;
     skos:definition "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."@en ;
     skos:inScheme lus:permissions ;
@@ -3400,6 +3670,12 @@ luc:vacant_and_transitioning_land a skos:Concept ;
     skos:prefLabel "Vacant and transitioning land"@en ;
     skos:scopeNote "In the case of greenfield development where land use is transitioning to a built-environment category, classify under 3.9.0 Vacant and transitioning land (or a subclass) rather than 2.8.0."@en ;
     lu:colour "#BCBFE1" .
+
+hld:crown a skos:Concept ;
+    skos:definition "The Crown, acting through a Minister or a department; the administering agency is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown" ;
+    skos:usageNote "Prefer a more specific term where the administering agency is known."@en .
 
 luc:intensive_animal_production a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
@@ -3583,6 +3859,11 @@ luc:utilities a skos:Concept ;
     skos:prefLabel "Utilities"@en ;
     lu:colour "#F8ADFA" .
 
+lus:land_statuses a skos:ConceptScheme ;
+    dct:created "2026-12-14"^^xsd:date ;
+    dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
+    dct:title "NZLUM land statuses"@en .
+
 lus:nzlum0.3.0 a skos:ConceptScheme ;
     dct:isReplacedBy lus:nzlum0.4.0 ;
     dct:isVersionOf lus:nzlum ;
@@ -3628,6 +3909,11 @@ luc:built_environment a skos:Concept ;
     skos:scopeNote "Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character."@en ;
     skos:topConceptOf lus:nzlum0.4.0 .
 
+lus:land_estates a skos:ConceptScheme ;
+    dct:created "2026-12-14"^^xsd:date ;
+    dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
+    dct:title "NZLUM land estates"@en .
+
 wtr:lake a skos:Concept ;
     skos:inScheme lus:water_features ;
     skos:notation "lake" ;
@@ -3644,6 +3930,11 @@ lus:nzlum0.5.0 a skos:ConceptScheme ;
         luc:conservation,
         luc:production_agriculture_plantations ;
     adms:status lu_status:draft .
+
+lus:land_holders a skos:ConceptScheme ;
+    dct:created "2026-12-14"^^xsd:date ;
+    dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
+    dct:title "NZLUM land holders"@en .
 
 lus:permissions a skos:ConceptScheme ;
     dct:created "2026-12-09"^^xsd:date ;

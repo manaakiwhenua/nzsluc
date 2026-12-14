@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/freehold_estates">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-14</dct:created>
+        <dct:source rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/97"/>
+        <dct:title xml:lang="en">NZLUM land estates</dct:title>
+        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates.html"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/freehold">
+        <skos:definition xml:lang="en">An estate in fee simple: the most complete form of ownership of land, held without limit of time.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>freehold</skos:notation>
+        <skos:scopeNote xml:lang="en">Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/life_estate">
+        <skos:definition xml:lang="en">An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>life estate</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Freehold estates</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold">
+        <skos:definition xml:lang="en">An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold</skos:notation>
+        <skos:scopeNote xml:lang="en">Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the lease is of Crown land and its type is known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold"/>
+        <skos:definition xml:lang="en">A lease of Crown land; the type of Crown lease is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_pastoral">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+        <skos:definition xml:lang="en">A pastoral lease of Crown land under the Crown Pastoral Land Act 1998 (formerly the Land Act 1948), granting exclusive pasturage over the land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown pastoral</skos:notation>
+        <skos:scopeNote xml:lang="en">Crown pastoral leases are mostly in the South Island high country. Land may leave this tenure through tenure review.</skos:scopeNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_perpetual">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+        <skos:definition xml:lang="en">A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown perpetual</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_renewable">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+        <skos:definition xml:lang="en">A renewable lease of Crown land under the Land Act 1948.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>leasehold crown renewable</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Leasehold estates</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/no_estate">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/untitled">
+        <skos:definition xml:lang="en">Land for which there is no Record of Title, and so no registered estate.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>untitled</skos:notation>
+        <skos:scopeNote xml:lang="en">Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">An empty value means not recorded, not untitled.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">No registered estate</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum_estates">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum">
+        <skos:definition xml:lang="en">A stratum estate in a unit under the Unit Titles Act 2010 (or the Unit Titles Act 1972), together with a share in the common property; whether the underlying estate is freehold or leasehold is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>stratum</skos:notation>
+        <skos:usageNote xml:lang="en">Prefer 'stratum freehold' or 'stratum leasehold' where known.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum_freehold">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum"/>
+        <skos:definition xml:lang="en">A stratum estate in freehold: a unit title over freehold base land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>stratum freehold</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum_leasehold">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/stratum"/>
+        <skos:definition xml:lang="en">A stratum estate in leasehold: a unit title over leasehold base land.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+        <skos:notation>stratum leasehold</skos:notation>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Stratum estates</skos:prefLabel>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates.html">
+    <dct:format>text/html</dct:format>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates.jsonld">
+        <dct:format>application/ld+json</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates.rdf">
+        <dct:format>application/rdf+xml</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates.ttl">
+        <dct:format>text/turtle</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates"/>
+      </foaf:Document>
+    </dct:hasFormat>
+  </foaf:Document>
+</rdf:RDF>

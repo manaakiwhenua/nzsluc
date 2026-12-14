@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:crown_holders skos:member hld:crown_linz ;
+    skos:prefLabel "Crown"@en .
+
+hld:crown skos:notation "crown" .
+
+hld:crown_linz.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:crown_linz.jsonld,
+        hld:crown_linz.rdf,
+        hld:crown_linz.ttl .
+
+hld:crown_linz.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:crown_linz .
+
+hld:crown_linz.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:crown_linz .
+
+hld:crown_linz.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:crown_linz .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:crown_linz a skos:Concept ;
+    skos:broader hld:crown ;
+    skos:definition "Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown linz" ;
+    foaf:isPrimaryTopicOf hld:crown_linz.html .
+

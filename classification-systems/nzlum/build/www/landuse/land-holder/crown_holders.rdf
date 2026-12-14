@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown">
+    <skos:notation>crown</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_conservation">
+    <skos:notation>crown conservation</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_defence">
+    <skos:notation>crown defence</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_department">
+    <skos:notation>crown department</skos:notation>
+  </rdf:Description>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders">
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders">
+        <dct:title xml:lang="en">NZLUM land holders</dct:title>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_conservation"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_defence"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_department"/>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_linz">
+        <skos:notation>crown linz</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Crown</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-holder/crown_holders"/>
+  </foaf:Document>
+</rdf:RDF>

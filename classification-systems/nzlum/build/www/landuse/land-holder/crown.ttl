@@ -1,0 +1,36 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:crown_holders skos:member hld:crown ;
+    skos:prefLabel "Crown"@en .
+
+hld:crown.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:crown.jsonld,
+        hld:crown.rdf,
+        hld:crown.ttl .
+
+hld:crown.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:crown .
+
+hld:crown.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:crown .
+
+hld:crown.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:crown .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:crown a skos:Concept ;
+    skos:definition "The Crown, acting through a Minister or a department; the administering agency is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "crown" ;
+    skos:usageNote "Prefer a more specific term where the administering agency is known."@en ;
+    foaf:isPrimaryTopicOf hld:crown.html .
+

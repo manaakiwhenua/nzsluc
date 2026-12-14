@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "est:freehold",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "est:freehold.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An estate in fee simple: the most complete form of ownership of land, held without limit of time."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "freehold",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."
+      }
+    },
+    {
+      "@id": "est:freehold.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "est:freehold.jsonld"
+        },
+        {
+          "@id": "est:freehold.rdf"
+        },
+        {
+          "@id": "est:freehold.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "est:freehold.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "est:freehold"
+      }
+    },
+    {
+      "@id": "est:freehold.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "est:freehold"
+      }
+    },
+    {
+      "@id": "est:freehold.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "est:freehold"
+      }
+    },
+    {
+      "@id": "est:freehold_estates",
+      "skos:member": {
+        "@id": "est:freehold"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Freehold estates"
+      }
+    },
+    {
+      "@id": "lus:land_estates",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:crown",
+      "skos:notation": "crown"
+    },
+    {
+      "@id": "hld:crown_conservation",
+      "skos:notation": "crown conservation"
+    },
+    {
+      "@id": "hld:crown_defence",
+      "skos:notation": "crown defence"
+    },
+    {
+      "@id": "hld:crown_department",
+      "skos:notation": "crown department"
+    },
+    {
+      "@id": "hld:crown_holders",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:crown_holders.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:crown"
+        },
+        {
+          "@id": "hld:crown_conservation"
+        },
+        {
+          "@id": "hld:crown_defence"
+        },
+        {
+          "@id": "hld:crown_department"
+        },
+        {
+          "@id": "hld:crown_linz"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown"
+      }
+    },
+    {
+      "@id": "hld:crown_holders.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:crown_holders.jsonld"
+        },
+        {
+          "@id": "hld:crown_holders.rdf"
+        },
+        {
+          "@id": "hld:crown_holders.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:crown_holders.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_holders"
+      }
+    },
+    {
+      "@id": "hld:crown_holders.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_holders"
+      }
+    },
+    {
+      "@id": "hld:crown_holders.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_holders"
+      }
+    },
+    {
+      "@id": "hld:crown_linz",
+      "skos:notation": "crown linz"
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}

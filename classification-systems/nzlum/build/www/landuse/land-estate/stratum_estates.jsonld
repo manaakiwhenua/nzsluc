@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "est:stratum",
+      "skos:notation": "stratum"
+    },
+    {
+      "@id": "est:stratum_estates",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "est:stratum_estates.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:member": [
+        {
+          "@id": "est:stratum"
+        },
+        {
+          "@id": "est:stratum_freehold"
+        },
+        {
+          "@id": "est:stratum_leasehold"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Stratum estates"
+      }
+    },
+    {
+      "@id": "est:stratum_estates.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "est:stratum_estates.jsonld"
+        },
+        {
+          "@id": "est:stratum_estates.rdf"
+        },
+        {
+          "@id": "est:stratum_estates.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "est:stratum_estates.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "est:stratum_estates"
+      }
+    },
+    {
+      "@id": "est:stratum_estates.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "est:stratum_estates"
+      }
+    },
+    {
+      "@id": "est:stratum_estates.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "est:stratum_estates"
+      }
+    },
+    {
+      "@id": "est:stratum_freehold",
+      "skos:notation": "stratum freehold"
+    },
+    {
+      "@id": "est:stratum_leasehold",
+      "skos:notation": "stratum leasehold"
+    },
+    {
+      "@id": "lus:land_estates",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    }
+  ]
+}

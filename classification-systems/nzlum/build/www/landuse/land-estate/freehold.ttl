@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:freehold_estates skos:member est:freehold ;
+    skos:prefLabel "Freehold estates"@en .
+
+est:freehold.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:freehold.jsonld,
+        est:freehold.rdf,
+        est:freehold.ttl .
+
+est:freehold.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:freehold .
+
+est:freehold.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:freehold .
+
+est:freehold.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:freehold .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:freehold a skos:Concept ;
+    skos:definition "An estate in fee simple: the most complete form of ownership of land, held without limit of time."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "freehold" ;
+    skos:scopeNote "Includes undivided shares in the fee simple, as held under cross-leases and by owners of jointly owned access lots. Māori freehold land is a status of land (see the land statuses term list), not a kind of estate; it is usually held in fee simple and so carries this term too."@en ;
+    skos:usageNote "Record with 'leasehold' where a leasehold estate is also registered over the land, as under a ground lease or cross-lease."@en ;
+    foaf:isPrimaryTopicOf est:freehold.html .
+

@@ -71,7 +71,7 @@ Potential attributes could include the following.
 - **Commodities**  (as in ALUM): captures information about crops and livestock that allows for further distinction within a land-use class and may be useful in the context of biosecurity, economic modelling, nutrient modelling, greenhouse gas estimation, site-selection, etc.
 - **Management practices** (as in ALUM): captures additional information not otherwise captured in the class hierarchy, such as irrigation, crop pasture rotations, free range stock, or wintering off of dairy stock. ALUM maintains a list of 44 management practices with agreed names (a controlled vocabulary, or enumeration – a set of named constants). This set of names was compiled from existing sources, such as the Australian Bureau of Statistics, Meat and Livestock Australia, Horticulture Innovation Australia, Grains Research and Development Corporation, and state and territory lists. NZLUM adoptis this list but allows some extensions. Management practices are expected to apply only to particular land-use codes, so they must be used in conjunction with stated codes.
 - **Permissions**: captures activities that are allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or similar legal instrument, independently of its land use: for example a hunting area, a marine reserve, a Crown minerals permit or a conservation concession. A management practice records what is done; a permission records what is allowed. See [Permissions](#permissions).
-- **Tenure**: relates to the potential for changes to land use and land-use management practices (because tenure may constrain possible land-use changes). Information relating to land tenure could be captured in two attributes: `land_estate` and `land_status`. How land is owned, and by whom, is an important consideration for how land may be used or managed. Recognising that tenure is an extension of the considerations of ALUM (on which this classification system is based), it is important to note that Boffa Miskell Limited (2023) identified the need for land tenure status as a requirement for a land information system to address the needs of councils to monitor and implement freshwater regulations, and to map urban growth.
+- **Tenure**: relates to the potential for changes to land use and land-use management practices (because tenure may constrain possible land-use changes). Tenure is recorded as separate atomic attributes: how land is held (`land_estate`), its legal status (`land_status`), who holds it (`land_holder`), and how it is divided into titles (title structure). See [Tenure](#tenure). Boffa Miskell Limited (2023) identified land tenure status as a requirement for a land information system to address the needs of councils to monitor and implement freshwater regulations, and to map urban growth.
 - **Zoning**: such as that described in the 2019 New Zealand Planning Standards (e.g. rural zone, Māori purpose zone) will help to identify future land-use changes and can be matched with additional information such as land-cover information to confirm current use. Once again, the need for zoning information as a dimension of land information was identified in Boffa Miskell 2023; it is especially relevant for councils considering patterns of urban expansion and intensification.
 - **Land cover**: this is particularly relevant in the context of identifying crop rotations within various primary production classes. These would probably be framed as land cover at the time of mapping. There would need to be further decisions regarding the appropriate land-cover terminology, so this idea has not progressed beyond an initial proposal.
 - **Permeability**: whether land is considered ‘sealed’ or ‘unsealed’. This allows further delineation within classes, particularly in the built environment, which probably contains mixtures of sealed and unsealed land (e.g. in residential areas and road corridors).
@@ -142,8 +142,16 @@ This section specifies the proposed data structure for the attribution of land-u
 | manage | (sorted set of) string | `irrigation spray,organic` | Management practices; multiple practices are to be specified with comma separation with optional whitespace characters |
 | manage_ancillary | string | `free standing` | Management practices relating to the ancillary use code(s)
 | permission | (sorted set of) string | `hunting open,minerals permit exploration` | Permissions (activities allowed, restricted or prohibited by a legal instrument), from the [permissions](#permissions) term list; multiple permissions are to be specified with comma separation with optional whitespace characters. Absent means not recorded: there may be none, or they may not have been checked; it is not an assertion that none apply |
-| land_estate | string | `freehold` | Estate type |
-| land_status | string | [TBD] | Land status type (public–private continuum; terminology to be determined) |
+| land_estate | (sorted set of) string | `freehold,leasehold` | Estates in the land, from the [land estates](#land_estate) term list. Absent means not recorded; `untitled` means there is no Record of Title |
+| land_status | string | `general` | Legal status of the land (Te Ture Whenua Māori Act 1993, s 129), from the [land statuses](#land_status) term list |
+| land_holder | (sorted set of) string | `local authority territorial` | Type of person or body that holds or administers the land, from the [land holders](#land_holder) term list. Types only, never names |
+| title_area_ha | number | `0.0712` | Area (ha) of the parcels held exclusively by the title the unit falls in; for land held in shares, the area of the shared parcel. See [title structure](#title-structure) |
+| parcel_freehold_titles | integer | `1` | Number of titles holding the freehold of the unit's parcel, wholly or as a share |
+| parcel_leasehold_titles | integer | `0` | Number of titles holding a leasehold estate over the unit's parcel |
+| rating_unit_area_ha | number | `12.0` | Land area (ha) of the rating unit (District Valuation Roll) |
+| rating_unit_title_count | integer | `2` | Number of titles in the rating unit |
+| title_issued | string (date range) | `[1997-07-04,2018-09-10]` | Earliest to latest issue date of the freehold titles holding the land, in interval notation |
+| parcel_plan_date | date | `1997-03-12` | Date of the survey plan that created the unit's parcel |
 | water | string | `lake` | Water type (`null` for non-water) |
 | zone | string | `Large format retail zone` | District plan zone; terminology to be taken from the Zone Framework Standard (National Planning Standards, 2019) |
 | permeability | string | `sealed` | Permeability type (`sealed` or `unsealed`) |
@@ -190,74 +198,71 @@ The term list is available as:
 
 ## Tenure
 
-Information relating to land tenure should be captured in two attributes: `land_estate` and `land_status`. How land is owned, and by whom, is an important consideration for how land may be used or managed. This information is included because it directly participates in the intended use of the land use classification system, though it is auxiliary.
+How land is held, by what legal status, by whom, and how it is divided into titles are important considerations for how land may be used or managed. They are auxiliary to the land-use classes, and are recorded as separate atomic attributes rather than as one "tenure" value. All of them are recorded whatever the land-use class.
 
 Please see: [LINZ: Tenure review](https://www.linz.govt.nz/our-work/crown-property-management/pastoral-land/tenure-review)
 
 ### `land_estate`
 
-Controlled vocabulary of types of tenure in New Zealand
+How land is held: the estates in land registered under the Land Transfer Act 2017. The attribute is a sorted set, because land can carry more than one estate, such as a freehold with a leasehold over it. Terms run from general to specific (`leasehold`, `leasehold crown`, `leasehold crown pastoral`), and include `freehold`, `life estate`, the Crown lease types, stratum estates (unit titles), and `untitled` for land with no Record of Title.
 
-- `freehold` or (to be more specific) `māori freehold`, i.e. estate in fee simple
-- `leasehold` or (to be more specific) `crown leasehold` (e.g. a Crown pastoral lease)
-- `cross lease`
-- `stratum estate`, i.e. forms of unit title, according to whether land that has been subdivided was freehold or leasehold; `stratum estate in freehold`, `stratum estate in leasehold` (to be more specific)
+Composite arrangements are expressed by combining estate terms with the title structure attributes, not by terms of their own:
+
+| Arrangement | `land_estate` | `parcel_freehold_titles` | `parcel_leasehold_titles` |
+|---|---|---|---|
+| Ordinary freehold | `freehold` | 1 | 0 |
+| Ground lease | `freehold,leasehold` | 1 | 1 |
+| Cross-lease (two flats) | `freehold,leasehold` | 2 | 2 |
+| Jointly owned access lot | `freehold` | > 1 | 0 |
+| Unit title | `stratum freehold` | number of units | 0 |
+| Crown pastoral lease | `leasehold crown pastoral` | 0 | 1 |
+
+The term list is available as:
+
+- [Markdown table](build/land_estates.md)
+- [Excel spreadsheet](build/land_estates.xlsx)
+- [RDF (Turtle)](rdf/term-lists/land-estates.ttl)
 
 ### `land_status`
 
-A non-exhaustive list of land status types organised along a gradient from Crown (public) to private.
+The legal status of the land. Te Ture Whenua Māori Act 1993, s 129, gives all land in New Zealand one of six statuses, which are the terms: `māori customary`, `māori freehold`, `general māori-owned`, `general`, `crown reserved for māori` and `crown`.
 
-_To be determined_: a controlled vocabulary to describe these by reference to some systematic grouping and authoritative list of terms.
+Status is not the same as estate or holder. Māori freehold land is a status, and is usually held in fee simple (`land_estate` `freehold`). Land held in fee simple by a local authority, state-owned enterprise or Crown entity company has been alienated from the Crown, so it is General land. A reserve vested in the Crown is Crown land even where a council administers it.
 
-1. Crown
-    1. Department of Conservation
-    1. Territorial Local Authorities
-        1. Regional councils
-        1. Unitary authorities
-        1. City councils
-        1. District councils
-    1. Offices of Parliament
-    1. State services departments
-        1. Public service departments
-        1. Departmental agencies
-        1. State services organisations outside the core public service, e.g.
-            - NZDF
-            - NZ Police
-    1. Land Information New Zealand (LINZ), with respect to unallocated Crown land
-1. Intermediate
-    1. State-owned enterprises, e.g.
-        - AsureQuality
-        - Electricity Corporation of New Zealand
-        - Kiwirail
-        - Landcorp
-        - MetService
-        - Transpower New Zealand
-    1. State-(part-)owned enterprises, e.g.
-        - AgResearch
-        - Air New Zealand (51.95% government ownership)
-        - Christchurch Airport (25%)
-        - Housing New Zealand Corporation
-        - Landcare Research
-        - Genesis Energy Limited (52.4%)
-        - Mercury Energy (51.15%)
-        - Meridian Energy (51.02%)
-        - Scion
-        - Plant & Food Research
-    1. Non-SOE Crown-owned companies, e.g.
-        - Crown Research Institutes
-        - TVNZ
-        - RNZ
-    1. Universities
-    1. Institutes of Technology and Polytechnics
-    1. Wānanga (those that have been granted _Crown entity_ status)
-    1. Council-controlled organisations (e.g. Ports of Auckland)
-1. Private
-    1. Businesses (corporations, companies)
-    1. Trusts
-    1. Families
-    1. Individuals
-    1. Iwi
+The term list is available as:
 
+- [Markdown table](build/land_statuses.md)
+- [Excel spreadsheet](build/land_statuses.xlsx)
+- [RDF (Turtle)](rdf/term-lists/land-statuses.ttl)
+
+### `land_holder`
+
+The type of person or body that holds or administers the land, along a gradient from the Crown to private holders. The main groups are:
+
+- the Crown (e.g. `crown conservation`, `crown linz`, `crown defence`);
+- local authorities and public bodies (`local authority regional`, `local authority territorial`, `state enterprise`, `crown entity`);
+- Māori collective holders (`iwi`, `māori trust or incorporation`);
+- private holders (`private company`, `private individual`).
+
+Only types are recorded. The names of owners are personal information and must never be recorded.
+
+The term list is available as:
+
+- [Markdown table](build/land_holders.md)
+- [Excel spreadsheet](build/land_holders.xlsx)
+- [RDF (Turtle)](rdf/term-lists/land-holders.ttl)
+
+### Title structure
+
+These attributes describe how land is divided into separately held titles. Together with the rating unit, they show fragmentation and subdivision whatever the land use. They are numbers and dates, not terms.
+
+- `title_area_ha`: the area of the parcels that the title holds exclusively (with one freehold holder). For land held in shares (cross-leases, unit titles, jointly owned access lots), it is the area of the shared parcel.
+- `parcel_freehold_titles` and `parcel_leasehold_titles`: the number of titles holding the freehold of the parcel, and a leasehold over it. More than one freehold title means the parcel is held in shares.
+- `rating_unit_area_ha` and `rating_unit_title_count`: the land area of the rating unit, and the number of titles in it. A rating unit with several titles is subdivided but held together.
+- `title_issued`: the range of issue dates of the freehold titles holding the land. Titles are sometimes reissued, so this is the latest date by which the land had been divided, not necessarily the date it was divided.
+- `parcel_plan_date`: the date of the survey plan that created the parcel. This is usually a better estimate of when the land was divided.
+
+Size classes (for example the land-fragmentation classes of 2–4, 4–8, 8–20 and 20–40 ha) are not recorded. Derive them from the areas when analysing or styling.
 
 ## Geographic scale
 

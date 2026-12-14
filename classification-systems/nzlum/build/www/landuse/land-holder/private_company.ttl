@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:private_holders skos:member hld:private_company ;
+    skos:prefLabel "Private"@en .
+
+hld:private skos:notation "private" .
+
+hld:private_company.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:private_company.jsonld,
+        hld:private_company.rdf,
+        hld:private_company.ttl .
+
+hld:private_company.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:private_company .
+
+hld:private_company.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:private_company .
+
+hld:private_company.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:private_company .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:private_company a skos:Concept ;
+    skos:broader hld:private ;
+    skos:definition "A company, partnership, trust (other than a Māori land trust) or other private organisation."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private company" ;
+    foaf:isPrimaryTopicOf hld:private_company.html .
+

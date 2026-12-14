@@ -1,0 +1,90 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "est:leasehold",
+      "skos:notation": "leasehold"
+    },
+    {
+      "@id": "est:leasehold_crown",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "est:leasehold_crown.html"
+      },
+      "skos:broader": {
+        "@id": "est:leasehold"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A lease of Crown land; the type of Crown lease is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "leasehold crown"
+    },
+    {
+      "@id": "est:leasehold_crown.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "est:leasehold_crown.jsonld"
+        },
+        {
+          "@id": "est:leasehold_crown.rdf"
+        },
+        {
+          "@id": "est:leasehold_crown.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "est:leasehold_crown.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "est:leasehold_crown"
+      }
+    },
+    {
+      "@id": "est:leasehold_crown.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "est:leasehold_crown"
+      }
+    },
+    {
+      "@id": "est:leasehold_crown.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "est:leasehold_crown"
+      }
+    },
+    {
+      "@id": "est:leasehold_estates",
+      "skos:member": {
+        "@id": "est:leasehold_crown"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Leasehold estates"
+      }
+    },
+    {
+      "@id": "lus:land_estates",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    }
+  ]
+}

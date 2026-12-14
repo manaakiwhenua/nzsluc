@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold">
+    <skos:notation>leasehold</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown">
+    <skos:notation>leasehold crown</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_pastoral">
+    <skos:notation>leasehold crown pastoral</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_perpetual">
+    <skos:notation>leasehold crown perpetual</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_renewable">
+    <skos:notation>leasehold crown renewable</skos:notation>
+  </rdf:Description>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates">
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_estates">
+        <dct:title xml:lang="en">NZLUM land estates</dct:title>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_pastoral"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_perpetual"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_crown_renewable"/>
+    <skos:prefLabel xml:lang="en">Leasehold estates</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/land-estate/leasehold_estates"/>
+  </foaf:Document>
+</rdf:RDF>

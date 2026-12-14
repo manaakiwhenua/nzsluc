@@ -1,0 +1,37 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:leasehold_estates skos:member est:leasehold ;
+    skos:prefLabel "Leasehold estates"@en .
+
+est:leasehold.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:leasehold.jsonld,
+        est:leasehold.rdf,
+        est:leasehold.ttl .
+
+est:leasehold.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:leasehold .
+
+est:leasehold.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:leasehold .
+
+est:leasehold.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:leasehold .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:leasehold a skos:Concept ;
+    skos:definition "An estate in land held under a lease for a term, granting exclusive possession; the type of lease is not specified."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold" ;
+    skos:scopeNote "Includes the leasehold of a flat under a cross-lease, and ground leases over freehold land, including leases of Māori freehold land."@en ;
+    skos:usageNote "Prefer a more specific term where the lease is of Crown land and its type is known."@en ;
+    foaf:isPrimaryTopicOf est:leasehold.html .
+

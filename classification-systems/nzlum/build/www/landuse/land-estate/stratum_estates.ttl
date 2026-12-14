@@ -1,0 +1,40 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:stratum skos:notation "stratum" .
+
+est:stratum_estates.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:stratum_estates.jsonld,
+        est:stratum_estates.rdf,
+        est:stratum_estates.ttl .
+
+est:stratum_estates.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:stratum_estates .
+
+est:stratum_estates.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:stratum_estates .
+
+est:stratum_estates.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:stratum_estates .
+
+est:stratum_freehold skos:notation "stratum freehold" .
+
+est:stratum_leasehold skos:notation "stratum leasehold" .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:stratum_estates a skos:Collection ;
+    skos:inScheme lus:land_estates ;
+    skos:member est:stratum,
+        est:stratum_freehold,
+        est:stratum_leasehold ;
+    skos:prefLabel "Stratum estates"@en ;
+    foaf:isPrimaryTopicOf est:stratum_estates.html .
+

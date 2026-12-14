@@ -1,0 +1,90 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:crown",
+      "skos:notation": "crown"
+    },
+    {
+      "@id": "hld:crown_conservation",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:crown_conservation.html"
+      },
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land administered by the Department of Conservation, including public conservation land and reserves it administers."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown conservation"
+    },
+    {
+      "@id": "hld:crown_conservation.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:crown_conservation.jsonld"
+        },
+        {
+          "@id": "hld:crown_conservation.rdf"
+        },
+        {
+          "@id": "hld:crown_conservation.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:crown_conservation.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_conservation"
+      }
+    },
+    {
+      "@id": "hld:crown_conservation.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_conservation"
+      }
+    },
+    {
+      "@id": "hld:crown_conservation.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:crown_conservation"
+      }
+    },
+    {
+      "@id": "hld:crown_holders",
+      "skos:member": {
+        "@id": "hld:crown_conservation"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown"
+      }
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}

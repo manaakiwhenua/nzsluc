@@ -1,0 +1,35 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hld: <https://nzlum.landcareresearch.co.nz/landuse/land-holder/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+hld:private_holders skos:member hld:private ;
+    skos:prefLabel "Private"@en .
+
+hld:private.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat hld:private.jsonld,
+        hld:private.rdf,
+        hld:private.ttl .
+
+hld:private.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic hld:private .
+
+hld:private.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic hld:private .
+
+hld:private.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic hld:private .
+
+lus:land_holders dct:title "NZLUM land holders"@en .
+
+hld:private a skos:Concept ;
+    skos:definition "A private person or body; the type is not specified."@en ;
+    skos:inScheme lus:land_holders ;
+    skos:notation "private" ;
+    foaf:isPrimaryTopicOf hld:private.html .
+

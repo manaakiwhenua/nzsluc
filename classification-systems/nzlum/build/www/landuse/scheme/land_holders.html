@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>NZLUM land holders · NZLUM</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/landuse/nzlum-ld.css">
+<link rel="canonical" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders">
+<link rel="alternate" type="text/turtle" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.ttl" title="Turtle">
+<link rel="alternate" type="application/ld+json" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.jsonld" title="JSON-LD">
+<link rel="alternate" type="application/rdf+xml" href="https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders.rdf" title="RDF/XML">
+<script type="application/ld+json">{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:crown",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The Crown, acting through a Minister or a department; the administering agency is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the administering agency is known."
+      }
+    },
+    {
+      "@id": "hld:crown_conservation",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land administered by the Department of Conservation, including public conservation land and reserves it administers."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown conservation"
+    },
+    {
+      "@id": "hld:crown_defence",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land held for defence purposes and administered by the New Zealand Defence Force."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown defence"
+    },
+    {
+      "@id": "hld:crown_department",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land held for the purposes of a public service department or departmental agency other than those with their own term, such as land for schools, prisons or courts."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown department"
+    },
+    {
+      "@id": "hld:crown_entity",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown entity under the Crown Entities Act 2004 (including Crown entity companies), other than those with their own term; the type is not specified."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "Kāinga Ora, Waka Kotahi NZ Transport Agency, Heritage New Zealand Pouhere Taonga."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown entity"
+    },
+    {
+      "@id": "hld:crown_entity_research",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown_entity"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A Crown research institute or other Crown-owned research organisation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown entity research"
+    },
+    {
+      "@id": "hld:crown_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:crown"
+        },
+        {
+          "@id": "hld:crown_conservation"
+        },
+        {
+          "@id": "hld:crown_defence"
+        },
+        {
+          "@id": "hld:crown_department"
+        },
+        {
+          "@id": "hld:crown_linz"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Crown"
+      }
+    },
+    {
+      "@id": "hld:crown_linz",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:crown"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Crown land administered by Toitū Te Whenua Land Information New Zealand, including unallocated Crown land and Crown pastoral land."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "crown linz"
+    },
+    {
+      "@id": "hld:iwi",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An iwi or hapū entity, such as a post-settlement governance entity or rūnanga."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "iwi"
+    },
+    {
+      "@id": "hld:local_authority",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A regional council, territorial authority or unitary authority, or a council-controlled organisation; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Local authorities are not the Crown. Land they hold in fee simple is General land; reserves vested in the Crown that they administer are Crown land (see the land statuses term list)."
+      }
+    },
+    {
+      "@id": "hld:local_authority_regional",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:local_authority"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A regional council, or a unitary authority acting in its regional capacity."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority regional"
+    },
+    {
+      "@id": "hld:local_authority_territorial",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:local_authority"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A city or district council, or a unitary authority acting in its territorial capacity."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "local authority territorial"
+    },
+    {
+      "@id": "hld:maori_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:iwi"
+        },
+        {
+          "@id": "hld:maori_trust_incorporation"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Māori collective holders"
+      }
+    },
+    {
+      "@id": "hld:maori_trust_incorporation",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "māori trust or incorporation"
+    },
+    {
+      "@id": "hld:private",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A private person or body; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private"
+    },
+    {
+      "@id": "hld:private_company",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:private"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A company, partnership, trust (other than a Māori land trust) or other private organisation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private company"
+    },
+    {
+      "@id": "hld:private_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:private"
+        },
+        {
+          "@id": "hld:private_company"
+        },
+        {
+          "@id": "hld:private_individual"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Private"
+      }
+    },
+    {
+      "@id": "hld:private_individual",
+      "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "hld:private"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "One or more natural persons."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private individual",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Inferred as a type only. Names must not be recorded."
+      }
+    },
+    {
+      "@id": "hld:public_holders",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:member": [
+        {
+          "@id": "hld:crown_entity"
+        },
+        {
+          "@id": "hld:crown_entity_research"
+        },
+        {
+          "@id": "hld:local_authority"
+        },
+        {
+          "@id": "hld:local_authority_regional"
+        },
+        {
+          "@id": "hld:local_authority_territorial"
+        },
+        {
+          "@id": "hld:state_enterprise"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Local authorities and public bodies"
+      }
+    },
+    {
+      "@id": "hld:state_enterprise",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A state-owned enterprise under the State-Owned Enterprises Act 1986, or a mixed-ownership company in which the Crown holds a majority."
+      },
+      "skos:example": {
+        "@language": "en",
+        "@value": "KiwiRail, Transpower, Pāmu (Landcorp), Meridian Energy."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "state enterprise"
+    },
+    {
+      "@id": "lus:land_holders",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-14"
+      },
+      "dct:source": {
+        "@id": "https://github.com/manaakiwhenua/nzsluc/issues/97"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      },
+      "foaf:isPrimaryTopicOf": {
+        "@id": "lus:land_holders.html"
+      }
+    },
+    {
+      "@id": "lus:land_holders.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "lus:land_holders.jsonld"
+        },
+        {
+          "@id": "lus:land_holders.rdf"
+        },
+        {
+          "@id": "lus:land_holders.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "lus:land_holders.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "lus:land_holders"
+      }
+    },
+    {
+      "@id": "lus:land_holders.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "lus:land_holders"
+      }
+    },
+    {
+      "@id": "lus:land_holders.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "lus:land_holders"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM land holders</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/land_holders</p></div><h2>Sources</h2><ul class="plain"><li><a href="https://github.com/manaakiwhenua/nzsluc/issues/97">https://github.com/manaakiwhenua/nzsluc/issues/97</a></li></ul><h2>Collections</h2><ul class="plain"><li><a href="/landuse/land-holder/crown_holders">Crown</a> (5)</li><li><a href="/landuse/land-holder/public_holders">Local authorities and public bodies</a> (6)</li><li><a href="/landuse/land-holder/maori_holders">Māori collective holders</a> (2)</li><li><a href="/landuse/land-holder/private_holders">Private</a> (3)</li></ul><h2>Concepts (16)</h2><ul class="plain cols"><li><a href="/landuse/land-holder/crown">crown</a><ul class="plain"><li><a href="/landuse/land-holder/crown_conservation">crown conservation</a></li><li><a href="/landuse/land-holder/crown_defence">crown defence</a></li><li><a href="/landuse/land-holder/crown_department">crown department</a></li><li><a href="/landuse/land-holder/crown_linz">crown linz</a></li></ul></li><li><a href="/landuse/land-holder/crown_entity">crown entity</a><ul class="plain"><li><a href="/landuse/land-holder/crown_entity_research">crown entity research</a></li></ul></li><li><a href="/landuse/land-holder/iwi">iwi</a></li><li><a href="/landuse/land-holder/local_authority">local authority</a><ul class="plain"><li><a href="/landuse/land-holder/local_authority_regional">local authority regional</a></li><li><a href="/landuse/land-holder/local_authority_territorial">local authority territorial</a></li></ul></li><li><a href="/landuse/land-holder/maori_trust_incorporation">māori trust or incorporation</a></li><li><a href="/landuse/land-holder/private">private</a><ul class="plain"><li><a href="/landuse/land-holder/private_company">private company</a></li><li><a href="/landuse/land-holder/private_individual">private individual</a></li></ul></li><li><a href="/landuse/land-holder/state_enterprise">state enterprise</a></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:created</td><td>2026-12-14<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/land_holders.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/land_holders.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/land_holders.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+</body>
+</html>

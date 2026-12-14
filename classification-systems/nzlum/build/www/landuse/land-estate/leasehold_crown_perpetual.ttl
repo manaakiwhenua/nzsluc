@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:leasehold_estates skos:member est:leasehold_crown_perpetual ;
+    skos:prefLabel "Leasehold estates"@en .
+
+est:leasehold_crown skos:notation "leasehold crown" .
+
+est:leasehold_crown_perpetual.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:leasehold_crown_perpetual.jsonld,
+        est:leasehold_crown_perpetual.rdf,
+        est:leasehold_crown_perpetual.ttl .
+
+est:leasehold_crown_perpetual.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:leasehold_crown_perpetual .
+
+est:leasehold_crown_perpetual.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:leasehold_crown_perpetual .
+
+est:leasehold_crown_perpetual.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:leasehold_crown_perpetual .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:leasehold_crown_perpetual a skos:Concept ;
+    skos:broader est:leasehold_crown ;
+    skos:definition "A lease in perpetuity of Crown land, granted under the Land Act 1948 or earlier land Acts."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "leasehold crown perpetual" ;
+    foaf:isPrimaryTopicOf est:leasehold_crown_perpetual.html .
+

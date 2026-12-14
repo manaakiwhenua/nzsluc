@@ -1,0 +1,35 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sta: <https://nzlum.landcareresearch.co.nz/landuse/land-status/> .
+
+sta:crown_land skos:member sta:crown_reserved_for_maori ;
+    skos:prefLabel "Crown land"@en .
+
+sta:crown_reserved_for_maori.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat sta:crown_reserved_for_maori.jsonld,
+        sta:crown_reserved_for_maori.rdf,
+        sta:crown_reserved_for_maori.ttl .
+
+sta:crown_reserved_for_maori.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic sta:crown_reserved_for_maori .
+
+sta:crown_reserved_for_maori.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic sta:crown_reserved_for_maori .
+
+sta:crown_reserved_for_maori.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic sta:crown_reserved_for_maori .
+
+lus:land_statuses dct:title "NZLUM land statuses"@en .
+
+sta:crown_reserved_for_maori a skos:Concept ;
+    skos:definition "Crown land reserved for Māori: Crown land that is held by the Crown for the benefit of Māori (Te Ture Whenua Māori Act 1993, s 129)."@en ;
+    skos:inScheme lus:land_statuses ;
+    skos:notation "crown reserved for māori" ;
+    foaf:isPrimaryTopicOf sta:crown_reserved_for_maori.html .
+

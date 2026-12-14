@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:private",
+      "skos:notation": "private"
+    },
+    {
+      "@id": "hld:private_holders",
+      "skos:member": {
+        "@id": "hld:private_individual"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Private"
+      }
+    },
+    {
+      "@id": "hld:private_individual",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:private_individual.html"
+      },
+      "skos:broader": {
+        "@id": "hld:private"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "One or more natural persons."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "private individual",
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Inferred as a type only. Names must not be recorded."
+      }
+    },
+    {
+      "@id": "hld:private_individual.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:private_individual.jsonld"
+        },
+        {
+          "@id": "hld:private_individual.rdf"
+        },
+        {
+          "@id": "hld:private_individual.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:private_individual.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:private_individual"
+      }
+    },
+    {
+      "@id": "hld:private_individual.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:private_individual"
+      }
+    },
+    {
+      "@id": "hld:private_individual.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:private_individual"
+      }
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}

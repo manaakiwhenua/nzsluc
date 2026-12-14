@@ -1,0 +1,35 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix est: <https://nzlum.landcareresearch.co.nz/landuse/land-estate/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+est:freehold_estates skos:member est:life_estate ;
+    skos:prefLabel "Freehold estates"@en .
+
+est:life_estate.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat est:life_estate.jsonld,
+        est:life_estate.rdf,
+        est:life_estate.ttl .
+
+est:life_estate.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic est:life_estate .
+
+est:life_estate.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic est:life_estate .
+
+est:life_estate.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic est:life_estate .
+
+lus:land_estates dct:title "NZLUM land estates"@en .
+
+est:life_estate a skos:Concept ;
+    skos:definition "An estate in land that lasts for the life of a person, after which the land passes to the holder of the remainder."@en ;
+    skos:inScheme lus:land_estates ;
+    skos:notation "life estate" ;
+    foaf:isPrimaryTopicOf est:life_estate.html .
+

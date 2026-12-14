@@ -1,0 +1,91 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "est": "https://nzlum.landcareresearch.co.nz/landuse/land-estate/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "est:no_estate",
+      "skos:member": {
+        "@id": "est:untitled"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "No registered estate"
+      }
+    },
+    {
+      "@id": "est:untitled",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "est:untitled.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Land for which there is no Record of Title, and so no registered estate."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_estates"
+      },
+      "skos:notation": "untitled",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Not strictly an estate. Included so that land known to be untitled (for example much Crown land, and Māori customary land) is distinguished from land whose estate has not been recorded."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "An empty value means not recorded, not untitled."
+      }
+    },
+    {
+      "@id": "est:untitled.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "est:untitled.jsonld"
+        },
+        {
+          "@id": "est:untitled.rdf"
+        },
+        {
+          "@id": "est:untitled.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "est:untitled.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "est:untitled"
+      }
+    },
+    {
+      "@id": "est:untitled.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "est:untitled"
+      }
+    },
+    {
+      "@id": "est:untitled.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "est:untitled"
+      }
+    },
+    {
+      "@id": "lus:land_estates",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land estates"
+      }
+    }
+  ]
+}

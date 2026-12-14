@@ -1,0 +1,83 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sta": "https://nzlum.landcareresearch.co.nz/landuse/land-status/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:land_statuses",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land statuses"
+      }
+    },
+    {
+      "@id": "sta:maori_customary",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "sta:maori_customary.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Māori customary land: land held by Māori in accordance with tikanga Māori (Te Ture Whenua Māori Act 1993, s 129)."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_statuses"
+      },
+      "skos:notation": "māori customary"
+    },
+    {
+      "@id": "sta:maori_customary.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "sta:maori_customary.jsonld"
+        },
+        {
+          "@id": "sta:maori_customary.rdf"
+        },
+        {
+          "@id": "sta:maori_customary.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "sta:maori_customary.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "sta:maori_customary"
+      }
+    },
+    {
+      "@id": "sta:maori_customary.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "sta:maori_customary"
+      }
+    },
+    {
+      "@id": "sta:maori_customary.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "sta:maori_customary"
+      }
+    },
+    {
+      "@id": "sta:maori_land",
+      "skos:member": {
+        "@id": "sta:maori_customary"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Māori land"
+      }
+    }
+  ]
+}

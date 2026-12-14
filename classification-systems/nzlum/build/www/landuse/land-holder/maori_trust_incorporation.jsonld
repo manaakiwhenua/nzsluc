@@ -1,0 +1,83 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "hld": "https://nzlum.landcareresearch.co.nz/landuse/land-holder/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "hld:maori_holders",
+      "skos:member": {
+        "@id": "hld:maori_trust_incorporation"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Māori collective holders"
+      }
+    },
+    {
+      "@id": "hld:maori_trust_incorporation",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "hld:maori_trust_incorporation.html"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A trust or incorporation constituted under Te Ture Whenua Māori Act 1993 (such as an ahu whenua or whānau trust, or a Māori incorporation) that holds or administers land for its owners."
+      },
+      "skos:inScheme": {
+        "@id": "lus:land_holders"
+      },
+      "skos:notation": "māori trust or incorporation"
+    },
+    {
+      "@id": "hld:maori_trust_incorporation.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "hld:maori_trust_incorporation.jsonld"
+        },
+        {
+          "@id": "hld:maori_trust_incorporation.rdf"
+        },
+        {
+          "@id": "hld:maori_trust_incorporation.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "hld:maori_trust_incorporation.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "hld:maori_trust_incorporation"
+      }
+    },
+    {
+      "@id": "hld:maori_trust_incorporation.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "hld:maori_trust_incorporation"
+      }
+    },
+    {
+      "@id": "hld:maori_trust_incorporation.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "hld:maori_trust_incorporation"
+      }
+    },
+    {
+      "@id": "lus:land_holders",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM land holders"
+      }
+    }
+  ]
+}
