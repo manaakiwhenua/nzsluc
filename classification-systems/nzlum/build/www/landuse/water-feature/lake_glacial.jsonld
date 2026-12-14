@@ -79,6 +79,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:lake_glacial"
       }
+    },
+    {
+      "@id": "wtr:lakes",
+      "skos:member": {
+        "@id": "wtr:lake_glacial"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
     }
   ]
 }

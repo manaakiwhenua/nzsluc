@@ -28,7 +28,7 @@
       },
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-09"
+        "@value": "2026-12-14"
       },
       "dct:title": {
         "@language": "en",
@@ -96,6 +96,31 @@
       }
     },
     {
+      "@id": "wtr:coastal_marine",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:marine"
+        },
+        {
+          "@id": "wtr:mud"
+        },
+        {
+          "@id": "wtr:reef"
+        },
+        {
+          "@id": "wtr:sand"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Coastal and marine"
+      }
+    },
+    {
       "@id": "wtr:drain",
       "@type": "skos:Concept",
       "lu:colour": "#C3DFFF",
@@ -112,6 +137,20 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "ice"
+    },
+    {
+      "@id": "wtr:ice_cover",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": {
+        "@id": "wtr:ice"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ice"
+      }
     },
     {
       "@id": "wtr:lagoon",
@@ -406,6 +445,64 @@
       }
     },
     {
+      "@id": "wtr:lakes",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:lake"
+        },
+        {
+          "@id": "wtr:lake_aeolian"
+        },
+        {
+          "@id": "wtr:lake_barrier_bar"
+        },
+        {
+          "@id": "wtr:lake_constructed"
+        },
+        {
+          "@id": "wtr:lake_dam"
+        },
+        {
+          "@id": "wtr:lake_glacial"
+        },
+        {
+          "@id": "wtr:lake_landslide"
+        },
+        {
+          "@id": "wtr:lake_mine"
+        },
+        {
+          "@id": "wtr:lake_phytogenic"
+        },
+        {
+          "@id": "wtr:lake_riverine"
+        },
+        {
+          "@id": "wtr:lake_solution"
+        },
+        {
+          "@id": "wtr:lake_tectonic"
+        },
+        {
+          "@id": "wtr:lake_volcanic"
+        },
+        {
+          "@id": "wtr:lake_wetland"
+        },
+        {
+          "@id": "wtr:lake_wetland_complex"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
+    },
+    {
       "@id": "wtr:mangrove",
       "@type": "skos:Concept",
       "lu:colour": "#83B09E",
@@ -442,6 +539,25 @@
       "skos:notation": "pond"
     },
     {
+      "@id": "wtr:ponds_lagoons",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:lagoon"
+        },
+        {
+          "@id": "wtr:pond"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ponds and lagoons"
+      }
+    },
+    {
       "@id": "wtr:reef",
       "@type": "skos:Concept",
       "lu:colour": "#A9B0AD",
@@ -460,6 +576,28 @@
       "skos:notation": "river"
     },
     {
+      "@id": "wtr:rivers_canals_drains",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:canal"
+        },
+        {
+          "@id": "wtr:drain"
+        },
+        {
+          "@id": "wtr:river"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rivers, canals and drains"
+      }
+    },
+    {
       "@id": "wtr:sand",
       "@type": "skos:Concept",
       "lu:colour": "#FFFABA",
@@ -476,12 +614,31 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "swamp"
+    },
+    {
+      "@id": "wtr:wetlands",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:mangrove"
+        },
+        {
+          "@id": "wtr:swamp"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Wetlands"
+      }
     }
   ]
 }
 </script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM water features</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features</p></div><h2>About</h2><dl><dt>Issued</dt><dd>2026-07-09<span class="lang">xsd:date</span></dd></dl><h2>Concepts (27)</h2><ul class="plain cols"><li><a href="/landuse/water-feature/canal">canal</a></li><li><a href="/landuse/water-feature/drain">drain</a></li><li><a href="/landuse/water-feature/ice">ice</a></li><li><a href="/landuse/water-feature/lagoon">lagoon</a></li><li><a href="/landuse/water-feature/lake">lake</a><ul class="plain"><li><a href="/landuse/water-feature/lake_aeolian">lake aeolian</a></li><li><a href="/landuse/water-feature/lake_barrier_bar">lake barrier bar</a></li><li><a href="/landuse/water-feature/lake_constructed">lake constructed</a></li><li><a href="/landuse/water-feature/lake_dam">lake dam</a></li><li><a href="/landuse/water-feature/lake_glacial">lake glacial</a></li><li><a href="/landuse/water-feature/lake_landslide">lake landslide</a></li><li><a href="/landuse/water-feature/lake_mine">lake mine</a></li><li><a href="/landuse/water-feature/lake_phytogenic">lake phytogenic</a></li><li><a href="/landuse/water-feature/lake_riverine">lake riverine</a></li><li><a href="/landuse/water-feature/lake_solution">lake solution</a></li><li><a href="/landuse/water-feature/lake_tectonic">lake tectonic</a></li><li><a href="/landuse/water-feature/lake_volcanic">lake volcanic</a></li><li><a href="/landuse/water-feature/lake_wetland">lake wetland</a></li><li><a href="/landuse/water-feature/lake_wetland_complex">lake wetland complex</a></li></ul></li><li><a href="/landuse/water-feature/mangrove">mangrove</a></li><li><a href="/landuse/water-feature/marine">marine</a></li><li><a href="/landuse/water-feature/mud">mud</a></li><li><a href="/landuse/water-feature/pond">pond</a></li><li><a href="/landuse/water-feature/reef">reef</a></li><li><a href="/landuse/water-feature/river">river</a></li><li><a href="/landuse/water-feature/sand">sand</a></li><li><a href="/landuse/water-feature/swamp">swamp</a></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:modified</td><td>2026-12-09<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/water_features.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/water_features.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/water_features.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
+<header class="site"><div class="wrap"><a href="/"><strong>NZLUM</strong></a><nav><a href="/landuse/">Vocabulary index</a><a href="/landuse/code/">Code lookup</a><a href="/classification/system">Classification</a></nav></div></header><main><div class="wrap"><div class="hero" style="--hero:var(--c-scheme)"><h1>NZLUM water features</h1><div><span class="chip kind" style="--k:var(--c-scheme)">skos:ConceptScheme</span></div><p class="uri">https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features</p></div><h2>About</h2><dl><dt>Issued</dt><dd>2026-07-09<span class="lang">xsd:date</span></dd></dl><h2>Collections</h2><ul class="plain"><li><a href="/landuse/water-feature/coastal_marine">Coastal and marine</a> (4)</li><li><a href="/landuse/water-feature/ice_cover">Ice</a> (1)</li><li><a href="/landuse/water-feature/lakes">Lakes</a> (15)</li><li><a href="/landuse/water-feature/ponds_lagoons">Ponds and lagoons</a> (2)</li><li><a href="/landuse/water-feature/rivers_canals_drains">Rivers, canals and drains</a> (3)</li><li><a href="/landuse/water-feature/wetlands">Wetlands</a> (2)</li></ul><h2>Concepts (27)</h2><ul class="plain cols"><li><a href="/landuse/water-feature/canal">canal</a></li><li><a href="/landuse/water-feature/drain">drain</a></li><li><a href="/landuse/water-feature/ice">ice</a></li><li><a href="/landuse/water-feature/lagoon">lagoon</a></li><li><a href="/landuse/water-feature/lake">lake</a><ul class="plain"><li><a href="/landuse/water-feature/lake_aeolian">lake aeolian</a></li><li><a href="/landuse/water-feature/lake_barrier_bar">lake barrier bar</a></li><li><a href="/landuse/water-feature/lake_constructed">lake constructed</a></li><li><a href="/landuse/water-feature/lake_dam">lake dam</a></li><li><a href="/landuse/water-feature/lake_glacial">lake glacial</a></li><li><a href="/landuse/water-feature/lake_landslide">lake landslide</a></li><li><a href="/landuse/water-feature/lake_mine">lake mine</a></li><li><a href="/landuse/water-feature/lake_phytogenic">lake phytogenic</a></li><li><a href="/landuse/water-feature/lake_riverine">lake riverine</a></li><li><a href="/landuse/water-feature/lake_solution">lake solution</a></li><li><a href="/landuse/water-feature/lake_tectonic">lake tectonic</a></li><li><a href="/landuse/water-feature/lake_volcanic">lake volcanic</a></li><li><a href="/landuse/water-feature/lake_wetland">lake wetland</a></li><li><a href="/landuse/water-feature/lake_wetland_complex">lake wetland complex</a></li></ul></li><li><a href="/landuse/water-feature/mangrove">mangrove</a></li><li><a href="/landuse/water-feature/marine">marine</a></li><li><a href="/landuse/water-feature/mud">mud</a></li><li><a href="/landuse/water-feature/pond">pond</a></li><li><a href="/landuse/water-feature/reef">reef</a></li><li><a href="/landuse/water-feature/river">river</a></li><li><a href="/landuse/water-feature/sand">sand</a></li><li><a href="/landuse/water-feature/swamp">swamp</a></li></ul><h2>Download</h2><p>The RDF documents for this scheme contain the <em>complete</em> vocabulary as published in this version, not just the scheme's own metadata.</p><h2>Other statements</h2><table><tr><th>Property</th><th>Value</th></tr><tr><td>dct:modified</td><td>2026-12-14<span class="lang">xsd:date</span></td></tr></table><h2 id="formats">Other formats</h2><ul class="plain"><li><a href="/landuse/scheme/water_features.ttl" type="text/turtle">Turtle</a> <span class="uri">text/turtle</span></li><li><a href="/landuse/scheme/water_features.jsonld" type="application/ld+json">JSON-LD</a> <span class="uri">application/ld+json</span></li><li><a href="/landuse/scheme/water_features.rdf" type="application/rdf+xml">RDF/XML</a> <span class="uri">application/rdf+xml</span></li></ul><p class="uri">Append <code>.ttl</code>, <code>.jsonld</code> or <code>.rdf</code> to the URI. The URI itself returns this page.</p></div></main><footer><div class="wrap">Manaaki Whenua – Landcare Research · <a href="/">nzlum.landcareresearch.co.nz</a> · Source: <a href="https://github.com/manaakiwhenua/nzsluc">manaakiwhenua/nzsluc</a> · Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></footer>
 </body>
 </html>

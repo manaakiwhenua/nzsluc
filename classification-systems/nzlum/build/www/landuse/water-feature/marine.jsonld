@@ -16,6 +16,16 @@
       }
     },
     {
+      "@id": "wtr:coastal_marine",
+      "skos:member": {
+        "@id": "wtr:marine"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Coastal and marine"
+      }
+    },
+    {
       "@id": "wtr:marine",
       "@type": "skos:Concept",
       "foaf:isPrimaryTopicOf": {

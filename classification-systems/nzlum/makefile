@@ -108,7 +108,10 @@ collections-all:
 	  $(BUILD)/management_practices.md $(BUILD)/management_practices.xlsx ; \
 	echo "Generating permissions collection export..."; \
 	./scripts/export_collections.py rdf/term-lists/permissions.ttl lus:permissions \
-	  $(BUILD)/permissions.md $(BUILD)/permissions.xlsx
+	  $(BUILD)/permissions.md $(BUILD)/permissions.xlsx ; \
+	echo "Generating water features collection export..."; \
+	./scripts/export_collections.py $(WATER) lus:water_features \
+	  $(BUILD)/water_features.md $(BUILD)/water_features.xlsx
 
 clean:
 	rm -rf $(BUILD)

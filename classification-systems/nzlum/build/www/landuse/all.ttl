@@ -712,165 +712,56 @@ perm:hunting_areas a skos:Collection ;
         perm:hunting_restricted ;
     skos:prefLabel "Hunting areas"@en .
 
-wtr:canal a skos:Concept ;
-    skos:definition "An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation."@en ;
+wtr:coastal_marine a skos:Collection ;
     skos:inScheme lus:water_features ;
-    skos:notation "canal" ;
-    skos:scopeNote "Distinguished from 'drain', which removes water from land."@en ;
-    lu:colour "#C3DFFF" .
+    skos:member wtr:marine,
+        wtr:mud,
+        wtr:reef,
+        wtr:sand ;
+    skos:prefLabel "Coastal and marine"@en .
 
-wtr:drain a skos:Concept ;
+wtr:ice_cover a skos:Collection ;
     skos:inScheme lus:water_features ;
-    skos:notation "drain" ;
-    lu:colour "#C3DFFF" .
+    skos:member wtr:ice ;
+    skos:prefLabel "Ice"@en .
 
-wtr:ice a skos:Concept ;
+wtr:lakes a skos:Collection ;
     skos:inScheme lus:water_features ;
-    skos:notation "ice" ;
-    lu:colour "#EDF5FF" .
+    skos:member wtr:lake,
+        wtr:lake_aeolian,
+        wtr:lake_barrier_bar,
+        wtr:lake_constructed,
+        wtr:lake_dam,
+        wtr:lake_glacial,
+        wtr:lake_landslide,
+        wtr:lake_mine,
+        wtr:lake_phytogenic,
+        wtr:lake_riverine,
+        wtr:lake_solution,
+        wtr:lake_tectonic,
+        wtr:lake_volcanic,
+        wtr:lake_wetland,
+        wtr:lake_wetland_complex ;
+    skos:prefLabel "Lakes"@en .
 
-wtr:lagoon a skos:Concept ;
+wtr:ponds_lagoons a skos:Collection ;
     skos:inScheme lus:water_features ;
-    skos:notation "lagoon" ;
-    lu:colour "#C3DFFF" .
+    skos:member wtr:lagoon,
+        wtr:pond ;
+    skos:prefLabel "Ponds and lagoons"@en .
 
-wtr:lake_aeolian a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed by wind action, typically a dune lake dammed by wind-blown sand."@en ;
+wtr:rivers_canals_drains a skos:Collection ;
     skos:inScheme lus:water_features ;
-    skos:notation "lake aeolian" ;
-    skos:scopeNote "FENZ geomorphic class W."@en .
+    skos:member wtr:canal,
+        wtr:drain,
+        wtr:river ;
+    skos:prefLabel "Rivers, canals and drains"@en .
 
-wtr:lake_barrier_bar a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed where a bar of sediment, such as a coastal barrier or river bar, has dammed a valley or embayment."@en ;
+wtr:wetlands a skos:Collection ;
     skos:inScheme lus:water_features ;
-    skos:notation "lake barrier bar" ;
-    skos:scopeNote "FENZ geomorphic class B."@en .
-
-wtr:lake_constructed a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "An artificial lake formed by excavation or embankment rather than by damming a watercourse."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake constructed" ;
-    skos:scopeNote "FENZ artificial class C."@en .
-
-wtr:lake_dam a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A lake impounded or substantially raised by a dam, whatever its purpose (hydroelectricity, water supply, irrigation, flood control)."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake dam" ;
-    skos:scopeNote "FENZ artificial class D. The water body is infrastructure: the land use is decided by the dam's purpose, 3.5.2 for hydroelectricity and 3.5.7 for water supply."@en .
-
-wtr:lake_glacial a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed by glacial action, occupying an ice-scoured basin or dammed by moraine."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake glacial" ;
-    skos:scopeNote "FENZ geomorphic class G."@en .
-
-wtr:lake_landslide a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed where a landslide has dammed a valley."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake landslide" ;
-    skos:scopeNote "FENZ geomorphic class L."@en .
-
-wtr:lake_mine a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A lake occupying a disused mine or quarry pit."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake mine" ;
-    skos:scopeNote "FENZ artificial class M."@en .
-
-wtr:lake_phytogenic a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed by the growth of vegetation, such as a peat lake."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake phytogenic" ;
-    skos:scopeNote "FENZ geomorphic class P."@en .
-
-wtr:lake_riverine a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed by river processes, such as an oxbow or floodplain lake."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake riverine" ;
-    skos:scopeNote "FENZ geomorphic class R."@en .
-
-wtr:lake_solution a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed by the dissolution of soluble rock such as limestone (karst)."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake solution" ;
-    skos:scopeNote "FENZ geomorphic class S."@en .
-
-wtr:lake_tectonic a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake formed by earth movement, such as faulting or subsidence."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake tectonic" ;
-    skos:scopeNote "FENZ geomorphic class T."@en .
-
-wtr:lake_volcanic a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A natural lake occupying a volcanic crater or caldera, or a basin dammed by volcanic deposits."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake volcanic" ;
-    skos:scopeNote "FENZ geomorphic class V."@en .
-
-wtr:lake_wetland a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A lake that forms part of a wetland."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake wetland" ;
-    skos:scopeNote "FENZ wetland class WL."@en .
-
-wtr:lake_wetland_complex a skos:Concept ;
-    skos:broader wtr:lake ;
-    skos:definition "A lake within a complex of wetlands."@en ;
-    skos:inScheme lus:water_features ;
-    skos:notation "lake wetland complex" ;
-    skos:scopeNote "FENZ wetland class WC."@en .
-
-wtr:mangrove a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "mangrove" ;
-    lu:colour "#83B09E" .
-
-wtr:marine a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "marine" ;
-    lu:colour "#C3DFFF" .
-
-wtr:mud a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "mud" ;
-    lu:colour "#D9C49E" .
-
-wtr:pond a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "pond" ;
-    lu:colour "#C3DFFF" .
-
-wtr:reef a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "reef" ;
-    lu:colour "#A9B0AD" .
-
-wtr:river a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "river" ;
-    lu:colour "#C3DFFF" .
-
-wtr:sand a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "sand" ;
-    lu:colour "#FFFABA" .
-
-wtr:swamp a skos:Concept ;
-    skos:inScheme lus:water_features ;
-    skos:notation "swamp" ;
-    lu:colour "#83B09E" .
+    skos:member wtr:mangrove,
+        wtr:swamp ;
+    skos:prefLabel "Wetlands"@en .
 
 com:almonds a skos:Concept ;
     skos:inScheme lus:commodities ;
@@ -3006,6 +2897,166 @@ lu_status:published a rdfs:Resource ;
 lu_status:superseded a rdfs:Resource ;
     rdfs:label "Superseded"@en .
 
+wtr:canal a skos:Concept ;
+    skos:definition "An artificial open channel built to convey water, for example for hydroelectricity, irrigation or navigation."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "canal" ;
+    skos:scopeNote "Distinguished from 'drain', which removes water from land."@en ;
+    lu:colour "#C3DFFF" .
+
+wtr:drain a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "drain" ;
+    lu:colour "#C3DFFF" .
+
+wtr:ice a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "ice" ;
+    lu:colour "#EDF5FF" .
+
+wtr:lagoon a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lagoon" ;
+    lu:colour "#C3DFFF" .
+
+wtr:lake_aeolian a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed by wind action, typically a dune lake dammed by wind-blown sand."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake aeolian" ;
+    skos:scopeNote "FENZ geomorphic class W."@en .
+
+wtr:lake_barrier_bar a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed where a bar of sediment, such as a coastal barrier or river bar, has dammed a valley or embayment."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake barrier bar" ;
+    skos:scopeNote "FENZ geomorphic class B."@en .
+
+wtr:lake_constructed a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "An artificial lake formed by excavation or embankment rather than by damming a watercourse."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake constructed" ;
+    skos:scopeNote "FENZ artificial class C."@en .
+
+wtr:lake_dam a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A lake impounded or substantially raised by a dam, whatever its purpose (hydroelectricity, water supply, irrigation, flood control)."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake dam" ;
+    skos:scopeNote "FENZ artificial class D. The water body is infrastructure: the land use is decided by the dam's purpose, 3.5.2 for hydroelectricity and 3.5.7 for water supply."@en .
+
+wtr:lake_glacial a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed by glacial action, occupying an ice-scoured basin or dammed by moraine."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake glacial" ;
+    skos:scopeNote "FENZ geomorphic class G."@en .
+
+wtr:lake_landslide a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed where a landslide has dammed a valley."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake landslide" ;
+    skos:scopeNote "FENZ geomorphic class L."@en .
+
+wtr:lake_mine a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A lake occupying a disused mine or quarry pit."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake mine" ;
+    skos:scopeNote "FENZ artificial class M."@en .
+
+wtr:lake_phytogenic a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed by the growth of vegetation, such as a peat lake."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake phytogenic" ;
+    skos:scopeNote "FENZ geomorphic class P."@en .
+
+wtr:lake_riverine a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed by river processes, such as an oxbow or floodplain lake."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake riverine" ;
+    skos:scopeNote "FENZ geomorphic class R."@en .
+
+wtr:lake_solution a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed by the dissolution of soluble rock such as limestone (karst)."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake solution" ;
+    skos:scopeNote "FENZ geomorphic class S."@en .
+
+wtr:lake_tectonic a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake formed by earth movement, such as faulting or subsidence."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake tectonic" ;
+    skos:scopeNote "FENZ geomorphic class T."@en .
+
+wtr:lake_volcanic a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A natural lake occupying a volcanic crater or caldera, or a basin dammed by volcanic deposits."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake volcanic" ;
+    skos:scopeNote "FENZ geomorphic class V."@en .
+
+wtr:lake_wetland a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A lake that forms part of a wetland."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake wetland" ;
+    skos:scopeNote "FENZ wetland class WL."@en .
+
+wtr:lake_wetland_complex a skos:Concept ;
+    skos:broader wtr:lake ;
+    skos:definition "A lake within a complex of wetlands."@en ;
+    skos:inScheme lus:water_features ;
+    skos:notation "lake wetland complex" ;
+    skos:scopeNote "FENZ wetland class WC."@en .
+
+wtr:mangrove a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "mangrove" ;
+    lu:colour "#83B09E" .
+
+wtr:marine a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "marine" ;
+    lu:colour "#C3DFFF" .
+
+wtr:mud a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "mud" ;
+    lu:colour "#D9C49E" .
+
+wtr:pond a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "pond" ;
+    lu:colour "#C3DFFF" .
+
+wtr:reef a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "reef" ;
+    lu:colour "#A9B0AD" .
+
+wtr:river a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "river" ;
+    lu:colour "#C3DFFF" .
+
+wtr:sand a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "sand" ;
+    lu:colour "#FFFABA" .
+
+wtr:swamp a skos:Concept ;
+    skos:inScheme lus:water_features ;
+    skos:notation "swamp" ;
+    lu:colour "#83B09E" .
+
 ns1:nzsluc a doap:GitRepository ;
     doap:browse ns1:nzsluc .
 
@@ -3600,7 +3651,7 @@ lus:permissions a skos:ConceptScheme ;
 
 lus:water_features a skos:ConceptScheme ;
     dct:issued "2026-07-09"^^xsd:date ;
-    dct:modified "2026-12-09"^^xsd:date ;
+    dct:modified "2026-12-14"^^xsd:date ;
     dct:title "NZLUM water features"@en .
 
 lus:management_practices a skos:ConceptScheme ;

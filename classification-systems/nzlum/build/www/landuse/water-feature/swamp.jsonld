@@ -66,6 +66,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:swamp"
       }
+    },
+    {
+      "@id": "wtr:wetlands",
+      "skos:member": {
+        "@id": "wtr:swamp"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Wetlands"
+      }
     }
   ]
 }

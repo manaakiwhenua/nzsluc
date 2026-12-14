@@ -5,6 +5,9 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
+wtr:rivers_canals_drains skos:member wtr:canal ;
+    skos:prefLabel "Rivers, canals and drains"@en .
+
 lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:canal.html a foaf:Document ;

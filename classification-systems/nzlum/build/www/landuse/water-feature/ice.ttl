@@ -5,6 +5,9 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
+wtr:ice_cover skos:member wtr:ice ;
+    skos:prefLabel "Ice"@en .
+
 lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:ice.html a foaf:Document ;

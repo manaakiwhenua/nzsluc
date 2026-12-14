@@ -66,6 +66,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:ice"
       }
+    },
+    {
+      "@id": "wtr:ice_cover",
+      "skos:member": {
+        "@id": "wtr:ice"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ice"
+      }
     }
   ]
 }

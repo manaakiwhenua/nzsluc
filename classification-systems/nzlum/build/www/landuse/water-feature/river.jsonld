@@ -66,6 +66,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:river"
       }
+    },
+    {
+      "@id": "wtr:rivers_canals_drains",
+      "skos:member": {
+        "@id": "wtr:river"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rivers, canals and drains"
+      }
     }
   ]
 }

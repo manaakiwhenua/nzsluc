@@ -1,0 +1,76 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
+
+lus:water_features dct:title "NZLUM water features"@en .
+
+wtr:lake skos:notation "lake" .
+
+wtr:lake_aeolian skos:notation "lake aeolian" .
+
+wtr:lake_barrier_bar skos:notation "lake barrier bar" .
+
+wtr:lake_constructed skos:notation "lake constructed" .
+
+wtr:lake_dam skos:notation "lake dam" .
+
+wtr:lake_glacial skos:notation "lake glacial" .
+
+wtr:lake_landslide skos:notation "lake landslide" .
+
+wtr:lake_mine skos:notation "lake mine" .
+
+wtr:lake_phytogenic skos:notation "lake phytogenic" .
+
+wtr:lake_riverine skos:notation "lake riverine" .
+
+wtr:lake_solution skos:notation "lake solution" .
+
+wtr:lake_tectonic skos:notation "lake tectonic" .
+
+wtr:lake_volcanic skos:notation "lake volcanic" .
+
+wtr:lake_wetland skos:notation "lake wetland" .
+
+wtr:lake_wetland_complex skos:notation "lake wetland complex" .
+
+wtr:lakes.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat wtr:lakes.jsonld,
+        wtr:lakes.rdf,
+        wtr:lakes.ttl .
+
+wtr:lakes.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic wtr:lakes .
+
+wtr:lakes.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic wtr:lakes .
+
+wtr:lakes.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic wtr:lakes .
+
+wtr:lakes a skos:Collection ;
+    skos:inScheme lus:water_features ;
+    skos:member wtr:lake,
+        wtr:lake_aeolian,
+        wtr:lake_barrier_bar,
+        wtr:lake_constructed,
+        wtr:lake_dam,
+        wtr:lake_glacial,
+        wtr:lake_landslide,
+        wtr:lake_mine,
+        wtr:lake_phytogenic,
+        wtr:lake_riverine,
+        wtr:lake_solution,
+        wtr:lake_tectonic,
+        wtr:lake_volcanic,
+        wtr:lake_wetland,
+        wtr:lake_wetland_complex ;
+    skos:prefLabel "Lakes"@en ;
+    foaf:isPrimaryTopicOf wtr:lakes.html .
+

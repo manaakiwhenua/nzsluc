@@ -7939,7 +7939,7 @@
       },
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-09"
+        "@value": "2026-12-14"
       },
       "dct:title": {
         "@language": "en",
@@ -9013,6 +9013,31 @@
       }
     },
     {
+      "@id": "wtr:coastal_marine",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:marine"
+        },
+        {
+          "@id": "wtr:mud"
+        },
+        {
+          "@id": "wtr:reef"
+        },
+        {
+          "@id": "wtr:sand"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Coastal and marine"
+      }
+    },
+    {
       "@id": "wtr:drain",
       "@type": "skos:Concept",
       "lu:colour": "#C3DFFF",
@@ -9029,6 +9054,20 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "ice"
+    },
+    {
+      "@id": "wtr:ice_cover",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": {
+        "@id": "wtr:ice"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ice"
+      }
     },
     {
       "@id": "wtr:lagoon",
@@ -9323,6 +9362,64 @@
       }
     },
     {
+      "@id": "wtr:lakes",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:lake"
+        },
+        {
+          "@id": "wtr:lake_aeolian"
+        },
+        {
+          "@id": "wtr:lake_barrier_bar"
+        },
+        {
+          "@id": "wtr:lake_constructed"
+        },
+        {
+          "@id": "wtr:lake_dam"
+        },
+        {
+          "@id": "wtr:lake_glacial"
+        },
+        {
+          "@id": "wtr:lake_landslide"
+        },
+        {
+          "@id": "wtr:lake_mine"
+        },
+        {
+          "@id": "wtr:lake_phytogenic"
+        },
+        {
+          "@id": "wtr:lake_riverine"
+        },
+        {
+          "@id": "wtr:lake_solution"
+        },
+        {
+          "@id": "wtr:lake_tectonic"
+        },
+        {
+          "@id": "wtr:lake_volcanic"
+        },
+        {
+          "@id": "wtr:lake_wetland"
+        },
+        {
+          "@id": "wtr:lake_wetland_complex"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
+    },
+    {
       "@id": "wtr:mangrove",
       "@type": "skos:Concept",
       "lu:colour": "#83B09E",
@@ -9359,6 +9456,25 @@
       "skos:notation": "pond"
     },
     {
+      "@id": "wtr:ponds_lagoons",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:lagoon"
+        },
+        {
+          "@id": "wtr:pond"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ponds and lagoons"
+      }
+    },
+    {
       "@id": "wtr:reef",
       "@type": "skos:Concept",
       "lu:colour": "#A9B0AD",
@@ -9377,6 +9493,28 @@
       "skos:notation": "river"
     },
     {
+      "@id": "wtr:rivers_canals_drains",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:canal"
+        },
+        {
+          "@id": "wtr:drain"
+        },
+        {
+          "@id": "wtr:river"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rivers, canals and drains"
+      }
+    },
+    {
       "@id": "wtr:sand",
       "@type": "skos:Concept",
       "lu:colour": "#FFFABA",
@@ -9393,6 +9531,25 @@
         "@id": "lus:water_features"
       },
       "skos:notation": "swamp"
+    },
+    {
+      "@id": "wtr:wetlands",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:water_features"
+      },
+      "skos:member": [
+        {
+          "@id": "wtr:mangrove"
+        },
+        {
+          "@id": "wtr:swamp"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Wetlands"
+      }
     }
   ]
 }

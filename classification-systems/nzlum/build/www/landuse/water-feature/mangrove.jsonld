@@ -66,6 +66,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:mangrove"
       }
+    },
+    {
+      "@id": "wtr:wetlands",
+      "skos:member": {
+        "@id": "wtr:mangrove"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Wetlands"
+      }
     }
   ]
 }

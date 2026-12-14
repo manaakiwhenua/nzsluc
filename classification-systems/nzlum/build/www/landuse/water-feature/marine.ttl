@@ -5,6 +5,9 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
+wtr:coastal_marine skos:member wtr:marine ;
+    skos:prefLabel "Coastal and marine"@en .
+
 lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:marine.html a foaf:Document ;
