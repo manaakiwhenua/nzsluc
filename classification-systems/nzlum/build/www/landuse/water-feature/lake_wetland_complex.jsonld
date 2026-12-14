@@ -79,6 +79,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:lake_wetland_complex"
       }
+    },
+    {
+      "@id": "wtr:lakes",
+      "skos:member": {
+        "@id": "wtr:lake_wetland_complex"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
     }
   ]
 }

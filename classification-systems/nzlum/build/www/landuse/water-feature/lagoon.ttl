@@ -5,6 +5,9 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
+wtr:ponds_lagoons skos:member wtr:lagoon ;
+    skos:prefLabel "Ponds and lagoons"@en .
+
 lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:lagoon.html a foaf:Document ;

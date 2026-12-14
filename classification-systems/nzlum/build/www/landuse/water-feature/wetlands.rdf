@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features">
+    <dct:title xml:lang="en">NZLUM water features</dct:title>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/mangrove">
+    <skos:notation>mangrove</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/swamp">
+    <skos:notation>swamp</skos:notation>
+  </rdf:Description>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/mangrove"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/swamp"/>
+    <skos:prefLabel xml:lang="en">Wetlands</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/water-feature/wetlands"/>
+  </foaf:Document>
+</rdf:RDF>

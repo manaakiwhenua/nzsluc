@@ -4,6 +4,9 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
+wtr:lakes skos:member wtr:lake_glacial ;
+    skos:prefLabel "Lakes"@en .
+
 lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:lake skos:notation "lake" .

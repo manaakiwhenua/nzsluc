@@ -79,6 +79,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:lake_landslide"
       }
+    },
+    {
+      "@id": "wtr:lakes",
+      "skos:member": {
+        "@id": "wtr:lake_landslide"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
     }
   ]
 }

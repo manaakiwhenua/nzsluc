@@ -79,6 +79,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:lake_solution"
       }
+    },
+    {
+      "@id": "wtr:lakes",
+      "skos:member": {
+        "@id": "wtr:lake_solution"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Lakes"
+      }
     }
   ]
 }

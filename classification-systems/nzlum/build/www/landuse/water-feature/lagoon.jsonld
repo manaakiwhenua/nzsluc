@@ -66,6 +66,16 @@
       "foaf:primaryTopic": {
         "@id": "wtr:lagoon"
       }
+    },
+    {
+      "@id": "wtr:ponds_lagoons",
+      "skos:member": {
+        "@id": "wtr:lagoon"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Ponds and lagoons"
+      }
     }
   ]
 }

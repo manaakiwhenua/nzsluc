@@ -8,7 +8,66 @@
 lus:water_features a skos:ConceptScheme ;
   dct:title "NZLUM water features"@en ;
   dct:issued "2026-07-09"^^xsd:date ;
-  dct:modified "2026-12-09"^^xsd:date .
+  dct:modified "2026-12-14"^^xsd:date .
+
+# Collections group the terms for export (build/water_features.md, .xlsx).
+
+wtr:lakes a skos:Collection ;
+  skos:inScheme lus:water_features ;
+  skos:prefLabel "Lakes"@en ;
+  skos:member
+    wtr:lake,
+    wtr:lake_dam,
+    wtr:lake_constructed,
+    wtr:lake_mine,
+    wtr:lake_wetland,
+    wtr:lake_wetland_complex,
+    wtr:lake_barrier_bar,
+    wtr:lake_aeolian,
+    wtr:lake_glacial,
+    wtr:lake_landslide,
+    wtr:lake_phytogenic,
+    wtr:lake_riverine,
+    wtr:lake_solution,
+    wtr:lake_tectonic,
+    wtr:lake_volcanic .
+
+wtr:rivers_canals_drains a skos:Collection ;
+  skos:inScheme lus:water_features ;
+  skos:prefLabel "Rivers, canals and drains"@en ;
+  skos:member
+    wtr:river,
+    wtr:canal,
+    wtr:drain .
+
+wtr:ponds_lagoons a skos:Collection ;
+  skos:inScheme lus:water_features ;
+  skos:prefLabel "Ponds and lagoons"@en ;
+  skos:member
+    wtr:pond,
+    wtr:lagoon .
+
+wtr:wetlands a skos:Collection ;
+  skos:inScheme lus:water_features ;
+  skos:prefLabel "Wetlands"@en ;
+  skos:member
+    wtr:swamp,
+    wtr:mangrove .
+
+wtr:coastal_marine a skos:Collection ;
+  skos:inScheme lus:water_features ;
+  skos:prefLabel "Coastal and marine"@en ;
+  skos:member
+    wtr:marine,
+    wtr:reef,
+    wtr:mud,
+    wtr:sand .
+
+wtr:ice_cover a skos:Collection ;
+  skos:inScheme lus:water_features ;
+  skos:prefLabel "Ice"@en ;
+  skos:member
+    wtr:ice .
 
 wtr:drain a skos:Concept ;
   skos:inScheme lus:water_features ;

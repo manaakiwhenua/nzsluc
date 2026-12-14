@@ -5,6 +5,9 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wtr: <https://nzlum.landcareresearch.co.nz/landuse/water-feature/> .
 
+wtr:wetlands skos:member wtr:swamp ;
+    skos:prefLabel "Wetlands"@en .
+
 lus:water_features dct:title "NZLUM water features"@en .
 
 wtr:swamp.html a foaf:Document ;

@@ -36,7 +36,7 @@ Certain land uses can only occur on water (e.g. aquaculture and fisheries); some
 
 Currently there is inconsistency in our proposal with respect to how water features should be captured; see, for instance the water features under class 2 (Production agriculture and plantations) and class 3 (Built environment). This inconsistency should be resolved before applying this draft classification system, because a final decision about the treatment of water will affect future organisational changes to the classification system. Water also has a special status for Māori, and engagement with iwi/Māori in the further development of this classification system is required. Here we do make the case that including water as a land cover attribute, rather than a class, does have merit.
 
-Following the pattern of ALUM attributes (for commodities and management practices), we propose that a water attribute should have an associated, controlled set of terms that could be applied to a geographical unit. An incomplete short list (using English language terminology) is:
+Following the pattern of ALUM attributes (for commodities and management practices), we propose that a water attribute should have an associated, controlled set of terms that could be applied to a geographical unit. An initial, incomplete short list (using English language terminology) was:
 
 - `lake`
 - `reservoir`
@@ -50,7 +50,15 @@ Following the pattern of ALUM attributes (for commodities and management practic
 - `intertidal`
 - `marine`
 
+The current terms are in the water features term list (below).
+
 Subtypes could be used to disambiguate where information allows. For example, just as the list of commodities allows for either `cattle` (i.e. unspecified) and `cattle dairy`, `cattle beef`, `cattle meat` to accommodate some additional information, one could imagine the use of `marine inshore`, `wetland stormwater`, and `wetland bog`. The parallel or exclusive use of te reo Māori terms could be helpful to create subtypes along dimensions that are important to Māori, and adds the potential for localism and flexibility on top of the classification system as it pertains to water. (Treating water as a primary class would not allow this to the same extent.) The water features term list now does this for lakes: `lake` has subtypes following the FENZ Lakes classes (`lake dam`, `lake glacial`, `lake volcanic`, and so on), and `canal` is distinguished from `drain`.
+
+The water features term list is available as:
+
+- [Markdown table](build/water_features.md)
+- [Excel spreadsheet](build/water_features.xlsx)
+- [RDF (Turtle)](rdf/term-lists/water-features.ttl)
 
 Overall, this draft classification system is proposed as a ‘general purpose’ land-use classification in the context of grouping the nature of interaction of land-use activities with the use of soil and water resources relevant for land-use change modelling or environmental management. The development of the system will allow for some end-user reclassification of land use (e.g. on the basis of irrigated vs non-irrigated land to meet alternative purposes), although in other cases (e.g. for LUCAS LUM) and the specification of pre-1990 forest, or to better reflect te ao Māori values, additional classification systems would still more than likely be required.
 
