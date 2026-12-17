@@ -1,0 +1,797 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "@type": "skos:ConceptScheme",
+      "dct:created": {
+        "@type": "xsd:date",
+        "@value": "2026-12-18"
+      },
+      "dct:source": {
+        "@id": "https://environment.govt.nz/publications/national-planning-standards/"
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      },
+      "foaf:isPrimaryTopicOf": {
+        "@id": "lus:zones.html"
+      },
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "These are the zones of the National Planning Standards (2019, updated February 2022), made under the Resource Management Act 1991, and apply to district plans made under it. The Planning Act 2026 replaces that Act and will introduce new national standard zones; until those are published, this list applies to operative plans. See https://github.com/manaakiwhenua/nzsluc/issues/106."
+      }
+    },
+    {
+      "@id": "lus:zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "lus:zones.jsonld"
+        },
+        {
+          "@id": "lus:zones.rdf"
+        },
+        {
+          "@id": "lus:zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "lus:zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "lus:zones"
+      }
+    },
+    {
+      "@id": "lus:zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "lus:zones"
+      }
+    },
+    {
+      "@id": "lus:zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "lus:zones"
+      }
+    },
+    {
+      "@id": "zon:airport",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of airports and other aerodromes as well as operational areas and facilities, administrative, commercial and industrial activities associated with airports and other aerodromes."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "airport",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:city_centre",
+      "@type": "skos:Concept",
+      "lu:colour": "#894465",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is the main centre for the district or region."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "city centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:commercial",
+      "@type": "skos:Concept",
+      "lu:colour": "#E36175",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of commercial and community activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "commercial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:city_centre"
+        },
+        {
+          "@id": "zon:commercial"
+        },
+        {
+          "@id": "zon:large_format_retail"
+        },
+        {
+          "@id": "zon:local_centre"
+        },
+        {
+          "@id": "zon:metropolitan_centre"
+        },
+        {
+          "@id": "zon:mixed_use"
+        },
+        {
+          "@id": "zon:neighbourhood_centre"
+        },
+        {
+          "@id": "zon:town_centre"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commercial and mixed use zones"
+      }
+    },
+    {
+      "@id": "zon:corrections",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the efficient operation and development of prisons and associated facilities and activities and the security requirements of prisons. The zone may also be used for new and changing approaches to prisoner reintegration and rehabilitation."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "corrections",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:future_urban",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas suitable for urbanisation in the future and for activities that are compatible with and do not compromise potential future urban use."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "future urban",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:general_industrial",
+      "@type": "skos:Concept",
+      "lu:colour": "#B073FF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of industrial activities. The zone may also be used for activities that are compatible with the adverse effects generated from industrial activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "general industrial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:general_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#F5F57A",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for residential activities with a mix of building types, and other compatible activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "general residential",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:general_rural",
+      "@type": "skos:Concept",
+      "lu:colour": "#C8CAA0",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for primary production activities, including intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "general rural",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:heavy_industrial",
+      "@type": "skos:Concept",
+      "lu:colour": "#8550CC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for industrial activities that generate potentially significant adverse effects. The zone may also be used for associated activities that are compatible with the potentially significant adverse effects generated from industrial activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "heavy industrial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:high_density_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#FFB561",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for residential activities with high concentration and bulk of buildings, such as apartments, and other compatible activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "high density residential",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:hospital",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of locally or regionally important medical, surgical or psychiatric care facilities, as well as health care services and facilities, administrative and commercial activities associated with these facilities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "hospital",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:industrial_zones",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:general_industrial"
+        },
+        {
+          "@id": "zon:heavy_industrial"
+        },
+        {
+          "@id": "zon:light_industrial"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Industrial zones"
+      }
+    },
+    {
+      "@id": "zon:large_format_retail",
+      "@type": "skos:Concept",
+      "lu:colour": "#FF73DF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for commercial activities which require large floor or yard areas."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "large format retail",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:large_lot_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#F2EBCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for residential activities and buildings such as detached houses on lots larger than those of the Low density residential and General residential zones, and where there are particular landscape characteristics, physical limitations or other constraints to more intensive development."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "large lot residential",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:light_industrial",
+      "@type": "skos:Concept",
+      "lu:colour": "#CFABF5",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of industrial activities, and associated activities, with adverse effects (such as noise, odour, dust, fumes and smoke) that are reasonable to residential activities sensitive to these effects."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "light industrial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:local_centre",
+      "@type": "skos:Concept",
+      "lu:colour": "#F58F94",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of commercial and community activities that service the needs of the residential catchment."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "local centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:low_density_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#FFFFBE",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for residential activities and buildings consistent with a suburban scale and subdivision pattern, such as one to two storey houses with yards and landscaping, and other compatible activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "low density residential",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:maori_purpose",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of activities that specifically meet Māori cultural needs including but not limited to residential and commercial activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "māori purpose",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:medium_density_residential",
+      "@type": "skos:Concept",
+      "lu:colour": "#FEDB7D",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for residential activities with moderate concentration and bulk of buildings, such as detached, semi-detached and terraced housing, low-rise apartments, and other compatible activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "medium density residential",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:metropolitan_centre",
+      "@type": "skos:Concept",
+      "lu:colour": "#FFB5FF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is a focal point for sub-regional urban catchments."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "metropolitan centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. Mapped in the Mapping Standard with a hatch, not a flat colour: RGB 255, 181, 255 with RGB 168, 0, 132 at 45 degrees, separation 10. lu:colour gives the background colour only."
+      }
+    },
+    {
+      "@id": "zon:mixed_use",
+      "@type": "skos:Concept",
+      "lu:colour": "#E600A9",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a compatible mixture of residential, commercial, light industrial, recreational and/or community activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "mixed use",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:natural_open_space",
+      "@type": "skos:Concept",
+      "lu:colour": "#38AD00",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas where the natural environment is retained and activities, buildings and other structures are compatible with the characteristics of the zone."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "natural open space",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:neighbourhood_centre",
+      "@type": "skos:Concept",
+      "lu:colour": "#FFB5C7",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for small-scale commercial and community activities that service the needs of the immediate residential neighbourhood."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "neighbourhood centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:open_space",
+      "@type": "skos:Concept",
+      "lu:colour": "#B8F09C",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of passive and active recreational activities, along with limited associated facilities and structures."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "open space",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:open_space_recreation_zones",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:natural_open_space"
+        },
+        {
+          "@id": "zon:open_space"
+        },
+        {
+          "@id": "zon:sport_active_recreation"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Open space and recreation zones"
+      }
+    },
+    {
+      "@id": "zon:port",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of ports as well as operational areas and facilities, administrative, commercial and industrial activities associated with ports."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "port",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:residential_zones",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:general_residential"
+        },
+        {
+          "@id": "zon:high_density_residential"
+        },
+        {
+          "@id": "zon:large_lot_residential"
+        },
+        {
+          "@id": "zon:low_density_residential"
+        },
+        {
+          "@id": "zon:medium_density_residential"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Residential zones"
+      }
+    },
+    {
+      "@id": "zon:rural_lifestyle",
+      "@type": "skos:Concept",
+      "lu:colour": "#E3CB9A",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a residential lifestyle within a rural environment on lots smaller than those of the General rural and Rural production zones, while still enabling primary production to occur."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "rural lifestyle",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:rural_production",
+      "@type": "skos:Concept",
+      "lu:colour": "#A8B57A",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for primary production activities that rely on the productive nature of the land and intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "rural production",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:rural_zones",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:general_rural"
+        },
+        {
+          "@id": "zon:rural_lifestyle"
+        },
+        {
+          "@id": "zon:rural_production"
+        },
+        {
+          "@id": "zon:settlement"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rural zones"
+      }
+    },
+    {
+      "@id": "zon:settlement",
+      "@type": "skos:Concept",
+      "lu:colour": "#D9DE12",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a cluster of residential, commercial, light industrial and/or community activities that are located in rural areas or coastal environments."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "settlement",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:special_purpose",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "An additional special purpose zone created by a local authority under direction 3 of the Zone Framework Standard, which is not one of the special purpose zones in table 13."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "special purpose",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, direction 3; colour from 13. Mapping Standard, table 19."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply."
+      }
+    },
+    {
+      "@id": "zon:special_purpose_zones",
+      "@type": "skos:Collection",
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:airport"
+        },
+        {
+          "@id": "zon:corrections"
+        },
+        {
+          "@id": "zon:future_urban"
+        },
+        {
+          "@id": "zon:hospital"
+        },
+        {
+          "@id": "zon:maori_purpose"
+        },
+        {
+          "@id": "zon:port"
+        },
+        {
+          "@id": "zon:special_purpose"
+        },
+        {
+          "@id": "zon:stadium"
+        },
+        {
+          "@id": "zon:tertiary_education"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Special purpose zones"
+      }
+    },
+    {
+      "@id": "zon:sport_active_recreation",
+      "@type": "skos:Concept",
+      "lu:colour": "#89CD66",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of indoor and outdoor sport and active recreational activities and associated facilities and structures."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "sport and active recreation",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:stadium",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of large-scale sports and recreation facilities, buildings and structures. It may accommodate a range of large-scale sports, leisure, entertainment, art, recreation, and/or event and cultural activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "stadium",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:tertiary_education",
+      "@type": "skos:Concept",
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of tertiary education facilities and associated activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "tertiary education",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:town_centre",
+      "@type": "skos:Concept",
+      "lu:colour": "#C7046F",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for: in smaller urban areas, a range of commercial, community, recreational and residential activities; in larger urban areas, a range of commercial, community, recreational and residential activities that service the needs of the immediate and neighbouring suburbs."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "town centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    }
+  ]
+}

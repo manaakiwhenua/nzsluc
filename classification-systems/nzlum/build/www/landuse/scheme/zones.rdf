@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:lu="https://nzlum.landcareresearch.co.nz/landuse/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/commercial_mixed_use_zones">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones">
+        <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-18</dct:created>
+        <dct:source rdf:resource="https://environment.govt.nz/publications/national-planning-standards/"/>
+        <dct:title xml:lang="en">NZLUM zones</dct:title>
+        <skos:scopeNote xml:lang="en">These are the zones of the National Planning Standards (2019, updated February 2022), made under the Resource Management Act 1991, and apply to district plans made under it. The Planning Act 2026 replaces that Act and will introduce new national standard zones; until those are published, this list applies to operative plans. See https://github.com/manaakiwhenua/nzsluc/issues/106.</skos:scopeNote>
+        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones.html"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/city_centre">
+        <skos:definition xml:lang="en">Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is the main centre for the district or region.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>city centre</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#894465</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/commercial">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of commercial and community activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>commercial</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#E36175</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/large_format_retail">
+        <skos:definition xml:lang="en">Areas used predominantly for commercial activities which require large floor or yard areas.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>large format retail</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#FF73DF</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/local_centre">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of commercial and community activities that service the needs of the residential catchment.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>local centre</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#F58F94</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/metropolitan_centre">
+        <skos:definition xml:lang="en">Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is a focal point for sub-regional urban catchments.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>metropolitan centre</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. Mapped in the Mapping Standard with a hatch, not a flat colour: RGB 255, 181, 255 with RGB 168, 0, 132 at 45 degrees, separation 10. lu:colour gives the background colour only.</skos:scopeNote>
+        <lu:colour>#FFB5FF</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/mixed_use">
+        <skos:definition xml:lang="en">Areas used predominantly for a compatible mixture of residential, commercial, light industrial, recreational and/or community activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>mixed use</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#E600A9</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/neighbourhood_centre">
+        <skos:definition xml:lang="en">Areas used predominantly for small-scale commercial and community activities that service the needs of the immediate residential neighbourhood.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>neighbourhood centre</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#FFB5C7</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/town_centre">
+        <skos:definition xml:lang="en">Areas used predominantly for: in smaller urban areas, a range of commercial, community, recreational and residential activities; in larger urban areas, a range of commercial, community, recreational and residential activities that service the needs of the immediate and neighbouring suburbs.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>town centre</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#C7046F</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Commercial and mixed use zones</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/industrial_zones">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/general_industrial">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of industrial activities. The zone may also be used for activities that are compatible with the adverse effects generated from industrial activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>general industrial</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#B073FF</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/heavy_industrial">
+        <skos:definition xml:lang="en">Areas used predominantly for industrial activities that generate potentially significant adverse effects. The zone may also be used for associated activities that are compatible with the potentially significant adverse effects generated from industrial activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>heavy industrial</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#8550CC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/light_industrial">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of industrial activities, and associated activities, with adverse effects (such as noise, odour, dust, fumes and smoke) that are reasonable to residential activities sensitive to these effects.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>light industrial</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#CFABF5</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Industrial zones</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/open_space_recreation_zones">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/natural_open_space">
+        <skos:definition xml:lang="en">Areas where the natural environment is retained and activities, buildings and other structures are compatible with the characteristics of the zone.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>natural open space</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#38AD00</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/open_space">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of passive and active recreational activities, along with limited associated facilities and structures.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>open space</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#B8F09C</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/sport_active_recreation">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of indoor and outdoor sport and active recreational activities and associated facilities and structures.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>sport and active recreation</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#89CD66</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Open space and recreation zones</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/residential_zones">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/general_residential">
+        <skos:definition xml:lang="en">Areas used predominantly for residential activities with a mix of building types, and other compatible activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>general residential</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#F5F57A</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/high_density_residential">
+        <skos:definition xml:lang="en">Areas used predominantly for residential activities with high concentration and bulk of buildings, such as apartments, and other compatible activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>high density residential</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#FFB561</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/large_lot_residential">
+        <skos:definition xml:lang="en">Areas used predominantly for residential activities and buildings such as detached houses on lots larger than those of the Low density residential and General residential zones, and where there are particular landscape characteristics, physical limitations or other constraints to more intensive development.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>large lot residential</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#F2EBCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/low_density_residential">
+        <skos:definition xml:lang="en">Areas used predominantly for residential activities and buildings consistent with a suburban scale and subdivision pattern, such as one to two storey houses with yards and landscaping, and other compatible activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>low density residential</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#FFFFBE</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/medium_density_residential">
+        <skos:definition xml:lang="en">Areas used predominantly for residential activities with moderate concentration and bulk of buildings, such as detached, semi-detached and terraced housing, low-rise apartments, and other compatible activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>medium density residential</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#FEDB7D</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Residential zones</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/rural_zones">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/general_rural">
+        <skos:definition xml:lang="en">Areas used predominantly for primary production activities, including intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>general rural</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#C8CAA0</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/rural_lifestyle">
+        <skos:definition xml:lang="en">Areas used predominantly for a residential lifestyle within a rural environment on lots smaller than those of the General rural and Rural production zones, while still enabling primary production to occur.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>rural lifestyle</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#E3CB9A</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/rural_production">
+        <skos:definition xml:lang="en">Areas used predominantly for primary production activities that rely on the productive nature of the land and intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>rural production</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#A8B57A</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/settlement">
+        <skos:definition xml:lang="en">Areas used predominantly for a cluster of residential, commercial, light industrial and/or community activities that are located in rural areas or coastal environments.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>settlement</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <lu:colour>#D9DE12</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Rural zones</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/airport">
+        <skos:definition xml:lang="en">Areas used predominantly for the operation and development of airports and other aerodromes as well as operational areas and facilities, administrative, commercial and industrial activities associated with airports and other aerodromes.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>airport</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/corrections">
+        <skos:definition xml:lang="en">Areas used predominantly for the efficient operation and development of prisons and associated facilities and activities and the security requirements of prisons. The zone may also be used for new and changing approaches to prisoner reintegration and rehabilitation.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>corrections</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/future_urban">
+        <skos:definition xml:lang="en">Areas suitable for urbanisation in the future and for activities that are compatible with and do not compromise potential future urban use.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>future urban</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/hospital">
+        <skos:definition xml:lang="en">Areas used predominantly for the operation and development of locally or regionally important medical, surgical or psychiatric care facilities, as well as health care services and facilities, administrative and commercial activities associated with these facilities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>hospital</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/maori_purpose">
+        <skos:definition xml:lang="en">Areas used predominantly for a range of activities that specifically meet Māori cultural needs including but not limited to residential and commercial activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>māori purpose</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/port">
+        <skos:definition xml:lang="en">Areas used predominantly for the operation and development of ports as well as operational areas and facilities, administrative, commercial and industrial activities associated with ports.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>port</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose">
+        <skos:definition xml:lang="en">An additional special purpose zone created by a local authority under direction 3 of the Zone Framework Standard, which is not one of the special purpose zones in table 13.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>special purpose</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, direction 3; colour from 13. Mapping Standard, table 19.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply.</skos:usageNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/stadium">
+        <skos:definition xml:lang="en">Areas used predominantly for the operation and development of large-scale sports and recreation facilities, buildings and structures. It may accommodate a range of large-scale sports, leisure, entertainment, art, recreation, and/or event and cultural activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>stadium</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/tertiary_education">
+        <skos:definition xml:lang="en">Areas used predominantly for the operation and development of tertiary education facilities and associated activities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+        <skos:notation>tertiary education</skos:notation>
+        <skos:scopeNote xml:lang="en">National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour.</skos:scopeNote>
+        <lu:colour>#CCCCCC</lu:colour>
+      </skos:Concept>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Special purpose zones</skos:prefLabel>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones.html">
+    <dct:format>text/html</dct:format>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones.jsonld">
+        <dct:format>application/ld+json</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones.rdf">
+        <dct:format>application/rdf+xml</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+      </foaf:Document>
+    </dct:hasFormat>
+    <dct:hasFormat>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones.ttl">
+        <dct:format>text/turtle</dct:format>
+        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+      </foaf:Document>
+    </dct:hasFormat>
+  </foaf:Document>
+</rdf:RDF>

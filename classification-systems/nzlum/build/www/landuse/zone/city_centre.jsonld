@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:city_centre",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:city_centre.html"
+      },
+      "lu:colour": "#894465",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is the main centre for the district or region."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "city centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:city_centre.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:city_centre.jsonld"
+        },
+        {
+          "@id": "zon:city_centre.rdf"
+        },
+        {
+          "@id": "zon:city_centre.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:city_centre.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:city_centre"
+      }
+    },
+    {
+      "@id": "zon:city_centre.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:city_centre"
+      }
+    },
+    {
+      "@id": "zon:city_centre.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:city_centre"
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones",
+      "skos:member": {
+        "@id": "zon:city_centre"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commercial and mixed use zones"
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:general_rural",
+      "skos:notation": "general rural"
+    },
+    {
+      "@id": "zon:rural_lifestyle",
+      "skos:notation": "rural lifestyle"
+    },
+    {
+      "@id": "zon:rural_production",
+      "skos:notation": "rural production"
+    },
+    {
+      "@id": "zon:rural_zones",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:rural_zones.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:general_rural"
+        },
+        {
+          "@id": "zon:rural_lifestyle"
+        },
+        {
+          "@id": "zon:rural_production"
+        },
+        {
+          "@id": "zon:settlement"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rural zones"
+      }
+    },
+    {
+      "@id": "zon:rural_zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:rural_zones.jsonld"
+        },
+        {
+          "@id": "zon:rural_zones.rdf"
+        },
+        {
+          "@id": "zon:rural_zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:rural_zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:rural_zones"
+      }
+    },
+    {
+      "@id": "zon:rural_zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:rural_zones"
+      }
+    },
+    {
+      "@id": "zon:rural_zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:rural_zones"
+      }
+    },
+    {
+      "@id": "zon:settlement",
+      "skos:notation": "settlement"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:general_industrial",
+      "skos:notation": "general industrial"
+    },
+    {
+      "@id": "zon:heavy_industrial",
+      "skos:notation": "heavy industrial"
+    },
+    {
+      "@id": "zon:industrial_zones",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:industrial_zones.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:general_industrial"
+        },
+        {
+          "@id": "zon:heavy_industrial"
+        },
+        {
+          "@id": "zon:light_industrial"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Industrial zones"
+      }
+    },
+    {
+      "@id": "zon:industrial_zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:industrial_zones.jsonld"
+        },
+        {
+          "@id": "zon:industrial_zones.rdf"
+        },
+        {
+          "@id": "zon:industrial_zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:industrial_zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:industrial_zones"
+      }
+    },
+    {
+      "@id": "zon:industrial_zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:industrial_zones"
+      }
+    },
+    {
+      "@id": "zon:industrial_zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:industrial_zones"
+      }
+    },
+    {
+      "@id": "zon:light_industrial",
+      "skos:notation": "light industrial"
+    }
+  ]
+}

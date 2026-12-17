@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:special_purpose_zones",
+      "skos:member": {
+        "@id": "zon:tertiary_education"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Special purpose zones"
+      }
+    },
+    {
+      "@id": "zon:tertiary_education",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:tertiary_education.html"
+      },
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of tertiary education facilities and associated activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "tertiary education",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:tertiary_education.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:tertiary_education.jsonld"
+        },
+        {
+          "@id": "zon:tertiary_education.rdf"
+        },
+        {
+          "@id": "zon:tertiary_education.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:tertiary_education.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:tertiary_education"
+      }
+    },
+    {
+      "@id": "zon:tertiary_education.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:tertiary_education"
+      }
+    },
+    {
+      "@id": "zon:tertiary_education.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:tertiary_education"
+      }
+    }
+  ]
+}

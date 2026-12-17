@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:rural_lifestyle",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:rural_lifestyle.html"
+      },
+      "lu:colour": "#E3CB9A",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a residential lifestyle within a rural environment on lots smaller than those of the General rural and Rural production zones, while still enabling primary production to occur."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "rural lifestyle",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:rural_lifestyle.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:rural_lifestyle.jsonld"
+        },
+        {
+          "@id": "zon:rural_lifestyle.rdf"
+        },
+        {
+          "@id": "zon:rural_lifestyle.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:rural_lifestyle.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:rural_lifestyle"
+      }
+    },
+    {
+      "@id": "zon:rural_lifestyle.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:rural_lifestyle"
+      }
+    },
+    {
+      "@id": "zon:rural_lifestyle.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:rural_lifestyle"
+      }
+    },
+    {
+      "@id": "zon:rural_zones",
+      "skos:member": {
+        "@id": "zon:rural_lifestyle"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rural zones"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:general_rural skos:notation "general rural" .
+
+zon:rural_lifestyle skos:notation "rural lifestyle" .
+
+zon:rural_production skos:notation "rural production" .
+
+zon:rural_zones.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:rural_zones.jsonld,
+        zon:rural_zones.rdf,
+        zon:rural_zones.ttl .
+
+zon:rural_zones.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:rural_zones .
+
+zon:rural_zones.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:rural_zones .
+
+zon:rural_zones.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:rural_zones .
+
+zon:settlement skos:notation "settlement" .
+
+zon:rural_zones a skos:Collection ;
+    skos:inScheme lus:zones ;
+    skos:member zon:general_rural,
+        zon:rural_lifestyle,
+        zon:rural_production,
+        zon:settlement ;
+    skos:prefLabel "Rural zones"@en ;
+    foaf:isPrimaryTopicOf zon:rural_zones.html .
+

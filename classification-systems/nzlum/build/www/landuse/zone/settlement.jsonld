@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:rural_zones",
+      "skos:member": {
+        "@id": "zon:settlement"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Rural zones"
+      }
+    },
+    {
+      "@id": "zon:settlement",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:settlement.html"
+      },
+      "lu:colour": "#D9DE12",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a cluster of residential, commercial, light industrial and/or community activities that are located in rural areas or coastal environments."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "settlement",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:settlement.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:settlement.jsonld"
+        },
+        {
+          "@id": "zon:settlement.rdf"
+        },
+        {
+          "@id": "zon:settlement.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:settlement.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:settlement"
+      }
+    },
+    {
+      "@id": "zon:settlement.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:settlement"
+      }
+    },
+    {
+      "@id": "zon:settlement.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:settlement"
+      }
+    }
+  ]
+}

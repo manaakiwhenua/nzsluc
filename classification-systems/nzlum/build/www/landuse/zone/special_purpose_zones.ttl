@@ -1,0 +1,58 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:airport skos:notation "airport" .
+
+zon:corrections skos:notation "corrections" .
+
+zon:future_urban skos:notation "future urban" .
+
+zon:hospital skos:notation "hospital" .
+
+zon:maori_purpose skos:notation "māori purpose" .
+
+zon:port skos:notation "port" .
+
+zon:special_purpose skos:notation "special purpose" .
+
+zon:special_purpose_zones.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:special_purpose_zones.jsonld,
+        zon:special_purpose_zones.rdf,
+        zon:special_purpose_zones.ttl .
+
+zon:special_purpose_zones.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:special_purpose_zones .
+
+zon:special_purpose_zones.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:special_purpose_zones .
+
+zon:special_purpose_zones.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:special_purpose_zones .
+
+zon:stadium skos:notation "stadium" .
+
+zon:tertiary_education skos:notation "tertiary education" .
+
+zon:special_purpose_zones a skos:Collection ;
+    skos:inScheme lus:zones ;
+    skos:member zon:airport,
+        zon:corrections,
+        zon:future_urban,
+        zon:hospital,
+        zon:maori_purpose,
+        zon:port,
+        zon:special_purpose,
+        zon:stadium,
+        zon:tertiary_education ;
+    skos:prefLabel "Special purpose zones"@en ;
+    foaf:isPrimaryTopicOf zon:special_purpose_zones.html .
+

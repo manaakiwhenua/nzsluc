@@ -1,0 +1,137 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:airport",
+      "skos:notation": "airport"
+    },
+    {
+      "@id": "zon:corrections",
+      "skos:notation": "corrections"
+    },
+    {
+      "@id": "zon:future_urban",
+      "skos:notation": "future urban"
+    },
+    {
+      "@id": "zon:hospital",
+      "skos:notation": "hospital"
+    },
+    {
+      "@id": "zon:maori_purpose",
+      "skos:notation": "māori purpose"
+    },
+    {
+      "@id": "zon:port",
+      "skos:notation": "port"
+    },
+    {
+      "@id": "zon:special_purpose",
+      "skos:notation": "special purpose"
+    },
+    {
+      "@id": "zon:special_purpose_zones",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:special_purpose_zones.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:airport"
+        },
+        {
+          "@id": "zon:corrections"
+        },
+        {
+          "@id": "zon:future_urban"
+        },
+        {
+          "@id": "zon:hospital"
+        },
+        {
+          "@id": "zon:maori_purpose"
+        },
+        {
+          "@id": "zon:port"
+        },
+        {
+          "@id": "zon:special_purpose"
+        },
+        {
+          "@id": "zon:stadium"
+        },
+        {
+          "@id": "zon:tertiary_education"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Special purpose zones"
+      }
+    },
+    {
+      "@id": "zon:special_purpose_zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:special_purpose_zones.jsonld"
+        },
+        {
+          "@id": "zon:special_purpose_zones.rdf"
+        },
+        {
+          "@id": "zon:special_purpose_zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:special_purpose_zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:special_purpose_zones"
+      }
+    },
+    {
+      "@id": "zon:special_purpose_zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:special_purpose_zones"
+      }
+    },
+    {
+      "@id": "zon:special_purpose_zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:special_purpose_zones"
+      }
+    },
+    {
+      "@id": "zon:stadium",
+      "skos:notation": "stadium"
+    },
+    {
+      "@id": "zon:tertiary_education",
+      "skos:notation": "tertiary education"
+    }
+  ]
+}

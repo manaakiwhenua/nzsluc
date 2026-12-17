@@ -6,7 +6,7 @@ BUILD = build
 OUT = $(BUILD)/$(VERSION)
 WATER = rdf/term-lists/water-features.ttl
 WATER_SCHEME = https://nzlum.landcareresearch.co.nz/landuse/scheme/water_features
-TERM_LISTS = rdf/term-lists/commodities.ttl rdf/term-lists/management-practices.ttl rdf/term-lists/permissions.ttl $(WATER) rdf/term-lists/land-estates.ttl rdf/term-lists/land-statuses.ttl rdf/term-lists/land-holders.ttl
+TERM_LISTS = rdf/term-lists/commodities.ttl rdf/term-lists/management-practices.ttl rdf/term-lists/permissions.ttl $(WATER) rdf/term-lists/land-estates.ttl rdf/term-lists/land-statuses.ttl rdf/term-lists/land-holders.ttl rdf/term-lists/zones.ttl
 SITE = https://nzlum.landcareresearch.co.nz
 BASE = $(SITE)/landuse/
 WWW = $(BUILD)/www
@@ -120,7 +120,10 @@ collections-all:
 	  $(BUILD)/land_statuses.md $(BUILD)/land_statuses.xlsx ; \
 	echo "Generating land holders collection export..."; \
 	./scripts/export_collections.py rdf/term-lists/land-holders.ttl lus:land_holders \
-	  $(BUILD)/land_holders.md $(BUILD)/land_holders.xlsx
+	  $(BUILD)/land_holders.md $(BUILD)/land_holders.xlsx ; \
+	echo "Generating zones collection export..."; \
+	./scripts/export_collections.py rdf/term-lists/zones.ttl lus:zones \
+	  $(BUILD)/zones.md $(BUILD)/zones.xlsx
 
 clean:
 	rm -rf $(BUILD)

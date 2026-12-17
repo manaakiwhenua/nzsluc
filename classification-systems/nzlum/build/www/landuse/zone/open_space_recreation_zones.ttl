@@ -1,0 +1,40 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:natural_open_space skos:notation "natural open space" .
+
+zon:open_space skos:notation "open space" .
+
+zon:open_space_recreation_zones.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:open_space_recreation_zones.jsonld,
+        zon:open_space_recreation_zones.rdf,
+        zon:open_space_recreation_zones.ttl .
+
+zon:open_space_recreation_zones.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:open_space_recreation_zones .
+
+zon:open_space_recreation_zones.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:open_space_recreation_zones .
+
+zon:open_space_recreation_zones.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:open_space_recreation_zones .
+
+zon:sport_active_recreation skos:notation "sport and active recreation" .
+
+zon:open_space_recreation_zones a skos:Collection ;
+    skos:inScheme lus:zones ;
+    skos:member zon:natural_open_space,
+        zon:open_space,
+        zon:sport_active_recreation ;
+    skos:prefLabel "Open space and recreation zones"@en ;
+    foaf:isPrimaryTopicOf zon:open_space_recreation_zones.html .
+

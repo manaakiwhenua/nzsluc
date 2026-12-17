@@ -1,0 +1,55 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:city_centre skos:notation "city centre" .
+
+zon:commercial skos:notation "commercial" .
+
+zon:commercial_mixed_use_zones.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:commercial_mixed_use_zones.jsonld,
+        zon:commercial_mixed_use_zones.rdf,
+        zon:commercial_mixed_use_zones.ttl .
+
+zon:commercial_mixed_use_zones.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:commercial_mixed_use_zones .
+
+zon:commercial_mixed_use_zones.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:commercial_mixed_use_zones .
+
+zon:commercial_mixed_use_zones.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:commercial_mixed_use_zones .
+
+zon:large_format_retail skos:notation "large format retail" .
+
+zon:local_centre skos:notation "local centre" .
+
+zon:metropolitan_centre skos:notation "metropolitan centre" .
+
+zon:mixed_use skos:notation "mixed use" .
+
+zon:neighbourhood_centre skos:notation "neighbourhood centre" .
+
+zon:town_centre skos:notation "town centre" .
+
+zon:commercial_mixed_use_zones a skos:Collection ;
+    skos:inScheme lus:zones ;
+    skos:member zon:city_centre,
+        zon:commercial,
+        zon:large_format_retail,
+        zon:local_centre,
+        zon:metropolitan_centre,
+        zon:mixed_use,
+        zon:neighbourhood_centre,
+        zon:town_centre ;
+    skos:prefLabel "Commercial and mixed use zones"@en ;
+    foaf:isPrimaryTopicOf zon:commercial_mixed_use_zones.html .
+

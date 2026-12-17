@@ -1,0 +1,109 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:general_residential",
+      "skos:notation": "general residential"
+    },
+    {
+      "@id": "zon:high_density_residential",
+      "skos:notation": "high density residential"
+    },
+    {
+      "@id": "zon:large_lot_residential",
+      "skos:notation": "large lot residential"
+    },
+    {
+      "@id": "zon:low_density_residential",
+      "skos:notation": "low density residential"
+    },
+    {
+      "@id": "zon:medium_density_residential",
+      "skos:notation": "medium density residential"
+    },
+    {
+      "@id": "zon:residential_zones",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:residential_zones.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:general_residential"
+        },
+        {
+          "@id": "zon:high_density_residential"
+        },
+        {
+          "@id": "zon:large_lot_residential"
+        },
+        {
+          "@id": "zon:low_density_residential"
+        },
+        {
+          "@id": "zon:medium_density_residential"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Residential zones"
+      }
+    },
+    {
+      "@id": "zon:residential_zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:residential_zones.jsonld"
+        },
+        {
+          "@id": "zon:residential_zones.rdf"
+        },
+        {
+          "@id": "zon:residential_zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:residential_zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:residential_zones"
+      }
+    },
+    {
+      "@id": "zon:residential_zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:residential_zones"
+      }
+    },
+    {
+      "@id": "zon:residential_zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:residential_zones"
+      }
+    }
+  ]
+}
