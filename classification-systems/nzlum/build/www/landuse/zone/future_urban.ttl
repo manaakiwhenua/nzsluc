@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:special_purpose_zones skos:member zon:future_urban ;
+    skos:prefLabel "Special purpose zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:future_urban.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:future_urban.jsonld,
+        zon:future_urban.rdf,
+        zon:future_urban.ttl .
+
+zon:future_urban.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:future_urban .
+
+zon:future_urban.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:future_urban .
+
+zon:future_urban.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:future_urban .
+
+zon:future_urban a skos:Concept ;
+    skos:definition "Areas suitable for urbanisation in the future and for activities that are compatible with and do not compromise potential future urban use."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "future urban" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+    foaf:isPrimaryTopicOf zon:future_urban.html ;
+    lu:colour "#CCCCCC" .
+

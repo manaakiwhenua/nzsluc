@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones",
+      "skos:member": {
+        "@id": "zon:metropolitan_centre"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commercial and mixed use zones"
+      }
+    },
+    {
+      "@id": "zon:metropolitan_centre",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:metropolitan_centre.html"
+      },
+      "lu:colour": "#FFB5FF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is a focal point for sub-regional urban catchments."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "metropolitan centre",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. Mapped in the Mapping Standard with a hatch, not a flat colour: RGB 255, 181, 255 with RGB 168, 0, 132 at 45 degrees, separation 10. lu:colour gives the background colour only."
+      }
+    },
+    {
+      "@id": "zon:metropolitan_centre.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:metropolitan_centre.jsonld"
+        },
+        {
+          "@id": "zon:metropolitan_centre.rdf"
+        },
+        {
+          "@id": "zon:metropolitan_centre.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:metropolitan_centre.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:metropolitan_centre"
+      }
+    },
+    {
+      "@id": "zon:metropolitan_centre.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:metropolitan_centre"
+      }
+    },
+    {
+      "@id": "zon:metropolitan_centre.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:metropolitan_centre"
+      }
+    }
+  ]
+}

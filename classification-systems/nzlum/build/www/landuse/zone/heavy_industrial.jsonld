@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:heavy_industrial",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:heavy_industrial.html"
+      },
+      "lu:colour": "#8550CC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for industrial activities that generate potentially significant adverse effects. The zone may also be used for associated activities that are compatible with the potentially significant adverse effects generated from industrial activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "heavy industrial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:heavy_industrial.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:heavy_industrial.jsonld"
+        },
+        {
+          "@id": "zon:heavy_industrial.rdf"
+        },
+        {
+          "@id": "zon:heavy_industrial.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:heavy_industrial.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:heavy_industrial"
+      }
+    },
+    {
+      "@id": "zon:heavy_industrial.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:heavy_industrial"
+      }
+    },
+    {
+      "@id": "zon:heavy_industrial.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:heavy_industrial"
+      }
+    },
+    {
+      "@id": "zon:industrial_zones",
+      "skos:member": {
+        "@id": "zon:heavy_industrial"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Industrial zones"
+      }
+    }
+  ]
+}

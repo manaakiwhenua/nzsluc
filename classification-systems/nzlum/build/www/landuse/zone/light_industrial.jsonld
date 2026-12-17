@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:industrial_zones",
+      "skos:member": {
+        "@id": "zon:light_industrial"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Industrial zones"
+      }
+    },
+    {
+      "@id": "zon:light_industrial",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:light_industrial.html"
+      },
+      "lu:colour": "#CFABF5",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of industrial activities, and associated activities, with adverse effects (such as noise, odour, dust, fumes and smoke) that are reasonable to residential activities sensitive to these effects."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "light industrial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:light_industrial.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:light_industrial.jsonld"
+        },
+        {
+          "@id": "zon:light_industrial.rdf"
+        },
+        {
+          "@id": "zon:light_industrial.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:light_industrial.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:light_industrial"
+      }
+    },
+    {
+      "@id": "zon:light_industrial.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:light_industrial"
+      }
+    },
+    {
+      "@id": "zon:light_industrial.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:light_industrial"
+      }
+    }
+  ]
+}

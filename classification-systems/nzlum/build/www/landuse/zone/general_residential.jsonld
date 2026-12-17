@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:general_residential",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:general_residential.html"
+      },
+      "lu:colour": "#F5F57A",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for residential activities with a mix of building types, and other compatible activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "general residential",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:general_residential.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:general_residential.jsonld"
+        },
+        {
+          "@id": "zon:general_residential.rdf"
+        },
+        {
+          "@id": "zon:general_residential.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:general_residential.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:general_residential"
+      }
+    },
+    {
+      "@id": "zon:general_residential.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:general_residential"
+      }
+    },
+    {
+      "@id": "zon:general_residential.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:general_residential"
+      }
+    },
+    {
+      "@id": "zon:residential_zones",
+      "skos:member": {
+        "@id": "zon:general_residential"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Residential zones"
+      }
+    }
+  ]
+}

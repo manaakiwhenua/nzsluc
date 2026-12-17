@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:natural_open_space",
+      "skos:notation": "natural open space"
+    },
+    {
+      "@id": "zon:open_space",
+      "skos:notation": "open space"
+    },
+    {
+      "@id": "zon:open_space_recreation_zones",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:open_space_recreation_zones.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:natural_open_space"
+        },
+        {
+          "@id": "zon:open_space"
+        },
+        {
+          "@id": "zon:sport_active_recreation"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Open space and recreation zones"
+      }
+    },
+    {
+      "@id": "zon:open_space_recreation_zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:open_space_recreation_zones.jsonld"
+        },
+        {
+          "@id": "zon:open_space_recreation_zones.rdf"
+        },
+        {
+          "@id": "zon:open_space_recreation_zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:open_space_recreation_zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:open_space_recreation_zones"
+      }
+    },
+    {
+      "@id": "zon:open_space_recreation_zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:open_space_recreation_zones"
+      }
+    },
+    {
+      "@id": "zon:open_space_recreation_zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:open_space_recreation_zones"
+      }
+    },
+    {
+      "@id": "zon:sport_active_recreation",
+      "skos:notation": "sport and active recreation"
+    }
+  ]
+}

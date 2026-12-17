@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones",
+      "skos:member": {
+        "@id": "zon:large_format_retail"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commercial and mixed use zones"
+      }
+    },
+    {
+      "@id": "zon:large_format_retail",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:large_format_retail.html"
+      },
+      "lu:colour": "#FF73DF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for commercial activities which require large floor or yard areas."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "large format retail",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:large_format_retail.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:large_format_retail.jsonld"
+        },
+        {
+          "@id": "zon:large_format_retail.rdf"
+        },
+        {
+          "@id": "zon:large_format_retail.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:large_format_retail.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:large_format_retail"
+      }
+    },
+    {
+      "@id": "zon:large_format_retail.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:large_format_retail"
+      }
+    },
+    {
+      "@id": "zon:large_format_retail.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:large_format_retail"
+      }
+    }
+  ]
+}

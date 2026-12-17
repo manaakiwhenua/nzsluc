@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:rural_zones skos:member zon:settlement ;
+    skos:prefLabel "Rural zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:settlement.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:settlement.jsonld,
+        zon:settlement.rdf,
+        zon:settlement.ttl .
+
+zon:settlement.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:settlement .
+
+zon:settlement.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:settlement .
+
+zon:settlement.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:settlement .
+
+zon:settlement a skos:Concept ;
+    skos:definition "Areas used predominantly for a cluster of residential, commercial, light industrial and/or community activities that are located in rural areas or coastal environments."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "settlement" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+    foaf:isPrimaryTopicOf zon:settlement.html ;
+    lu:colour "#D9DE12" .
+

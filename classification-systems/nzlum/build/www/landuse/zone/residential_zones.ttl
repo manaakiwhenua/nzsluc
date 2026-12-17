@@ -1,0 +1,46 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:general_residential skos:notation "general residential" .
+
+zon:high_density_residential skos:notation "high density residential" .
+
+zon:large_lot_residential skos:notation "large lot residential" .
+
+zon:low_density_residential skos:notation "low density residential" .
+
+zon:medium_density_residential skos:notation "medium density residential" .
+
+zon:residential_zones.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:residential_zones.jsonld,
+        zon:residential_zones.rdf,
+        zon:residential_zones.ttl .
+
+zon:residential_zones.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:residential_zones .
+
+zon:residential_zones.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:residential_zones .
+
+zon:residential_zones.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:residential_zones .
+
+zon:residential_zones a skos:Collection ;
+    skos:inScheme lus:zones ;
+    skos:member zon:general_residential,
+        zon:high_density_residential,
+        zon:large_lot_residential,
+        zon:low_density_residential,
+        zon:medium_density_residential ;
+    skos:prefLabel "Residential zones"@en ;
+    foaf:isPrimaryTopicOf zon:residential_zones.html .
+

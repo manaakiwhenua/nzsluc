@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:open_space_recreation_zones",
+      "skos:member": {
+        "@id": "zon:sport_active_recreation"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Open space and recreation zones"
+      }
+    },
+    {
+      "@id": "zon:sport_active_recreation",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:sport_active_recreation.html"
+      },
+      "lu:colour": "#89CD66",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of indoor and outdoor sport and active recreational activities and associated facilities and structures."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "sport and active recreation",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:sport_active_recreation.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:sport_active_recreation.jsonld"
+        },
+        {
+          "@id": "zon:sport_active_recreation.rdf"
+        },
+        {
+          "@id": "zon:sport_active_recreation.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:sport_active_recreation.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:sport_active_recreation"
+      }
+    },
+    {
+      "@id": "zon:sport_active_recreation.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:sport_active_recreation"
+      }
+    },
+    {
+      "@id": "zon:sport_active_recreation.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:sport_active_recreation"
+      }
+    }
+  ]
+}

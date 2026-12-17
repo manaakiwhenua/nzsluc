@@ -72,7 +72,7 @@ Potential attributes could include the following.
 - **Management practices** (as in ALUM): captures additional information not otherwise captured in the class hierarchy, such as irrigation, crop pasture rotations, free range stock, or wintering off of dairy stock. ALUM maintains a list of 44 management practices with agreed names (a controlled vocabulary, or enumeration – a set of named constants). This set of names was compiled from existing sources, such as the Australian Bureau of Statistics, Meat and Livestock Australia, Horticulture Innovation Australia, Grains Research and Development Corporation, and state and territory lists. NZLUM adoptis this list but allows some extensions. Management practices are expected to apply only to particular land-use codes, so they must be used in conjunction with stated codes.
 - **Permissions**: captures activities that are allowed, restricted or prohibited on a geographical unit by a permit, concession, reserve or similar legal instrument, independently of its land use: for example a hunting area, a marine reserve, a Crown minerals permit or a conservation concession. A management practice records what is done; a permission records what is allowed. See [Permissions](#permissions).
 - **Tenure**: relates to the potential for changes to land use and land-use management practices (because tenure may constrain possible land-use changes). Tenure is recorded as separate atomic attributes: how land is held (`land_estate`), its legal status (`land_status`), who holds it (`land_holder`), and how it is divided into titles (title structure). See [Tenure](#tenure). Boffa Miskell Limited (2023) identified land tenure status as a requirement for a land information system to address the needs of councils to monitor and implement freshwater regulations, and to map urban growth.
-- **Zoning**: such as that described in the 2019 New Zealand Planning Standards (e.g. rural zone, Māori purpose zone) will help to identify future land-use changes and can be matched with additional information such as land-cover information to confirm current use. Once again, the need for zoning information as a dimension of land information was identified in Boffa Miskell 2023; it is especially relevant for councils considering patterns of urban expansion and intensification.
+- **Zoning**: the district plan zones of the 2019 National Planning Standards (e.g. general rural zone, Māori purpose zone) will help to identify future land-use changes and can be matched with additional information such as land-cover information to confirm current use. See [Zones](#zones). Once again, the need for zoning information as a dimension of land information was identified in Boffa Miskell 2023; it is especially relevant for councils considering patterns of urban expansion and intensification.
 - **Land cover**: this is particularly relevant in the context of identifying crop rotations within various primary production classes. These would probably be framed as land cover at the time of mapping. There would need to be further decisions regarding the appropriate land-cover terminology, so this idea has not progressed beyond an initial proposal.
 - **Permeability**: whether land is considered ‘sealed’ or ‘unsealed’. This allows further delineation within classes, particularly in the built environment, which probably contains mixtures of sealed and unsealed land (e.g. in residential areas and road corridors).
 - **Water**: as discussed above.
@@ -153,7 +153,7 @@ This section specifies the proposed data structure for the attribution of land-u
 | title_issued | string (date range) | `[1997-07-04,2018-09-10]` | Earliest to latest issue date of the freehold titles holding the land, in interval notation |
 | parcel_plan_date | date | `1997-03-12` | Date of the survey plan that created the unit's parcel |
 | water | string | `lake` | Water type (`null` for non-water) |
-| zone | string | `Large format retail zone` | District plan zone; terminology to be taken from the Zone Framework Standard (National Planning Standards, 2019) |
+| zone | (sorted set of) string | `general residential` | District plan zone(s), from the [zones](#zones) term list (Zone Framework Standard, National Planning Standards 2019, updated February 2022). *Draft:* see the proposals under [Zones](#zones) |
 | permeability | string | `sealed` | Permeability type (`sealed` or `unsealed`) |
 | confidence | integer | `3` | Confidence 1-4, a qualitative assessment relating to the overall operator confidence in the assigned classification |
 | luc_date | date | `2024-05-26` | Date of land use classification, "last modified" |
@@ -264,6 +264,25 @@ These attributes describe how land is divided into separately held titles. Toget
 - `parcel_plan_date`: the date of the survey plan that created the parcel. This is usually a better estimate of when the land was divided.
 
 Size classes (for example the land-fragmentation classes of 2–4, 4–8, 8–20 and 20–40 ha) are not recorded. Derive them from the areas when analysing or styling.
+
+## Zones
+
+The `zone` attribute records the district plan zone. Its terms are the 31 zones of the Zone Framework Standard in the [National Planning Standards](https://environment.govt.nz/publications/national-planning-standards/) (2019, updated February 2022), table 13, which district plans must use wherever a plan zone is consistent with a zone's description. Notations are the zone names in lower case without the word "zone" (`large format retail`); each definition is the standard's description of the zone. The terms are grouped in the six zone chapters of the District Plan Structure Standard (residential; rural; commercial and mixed use; industrial; open space and recreation; special purpose), and each carries the zone's colour from the Mapping Standard, table 19, as `lu:colour`. All special purpose zones share one colour, and the metropolitan centre zone is mapped with a hatch, of which `lu:colour` gives the background.
+
+> [!NOTE]
+> The following are **proposals**, still to be confirmed:
+>
+> - `zone` is a sorted set: every district plan zone that applies to the geographical unit, since a parcel can be split-zoned.
+> - Zones are taken from the **operative** district plan. Zones in a proposed plan or plan change are not recorded. Record the plan and its date in `source_data` and `source_date`.
+> - A plan zone that is not named as in table 13 (for example in a plan that has not yet adopted the standards) is recorded as the table 13 zone whose description it is consistent with, as the standard's direction 2 requires of plans themselves. Where no zone is consistent with it, `zone` is left absent and the plan's zone name is given in `comment`.
+> - An additional special purpose zone created by a council under direction 3 is recorded as `special purpose`, with the plan's zone name in `comment`. `special purpose` is not a broader term of the table 13 special purpose zones.
+> - Overlays, precincts, specific controls, areas and designations are separate spatial layers in the standards, not zones, and are not recorded in `zone`.
+
+The term list is available as:
+
+- [Markdown table](build/zones.md)
+- [Excel spreadsheet](build/zones.xlsx)
+- [RDF (Turtle)](rdf/term-lists/zones.ttl)
 
 ## Geographic scale
 

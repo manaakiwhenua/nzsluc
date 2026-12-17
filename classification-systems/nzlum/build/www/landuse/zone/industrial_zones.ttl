@@ -1,0 +1,40 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:general_industrial skos:notation "general industrial" .
+
+zon:heavy_industrial skos:notation "heavy industrial" .
+
+zon:industrial_zones.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:industrial_zones.jsonld,
+        zon:industrial_zones.rdf,
+        zon:industrial_zones.ttl .
+
+zon:industrial_zones.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:industrial_zones .
+
+zon:industrial_zones.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:industrial_zones .
+
+zon:industrial_zones.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:industrial_zones .
+
+zon:light_industrial skos:notation "light industrial" .
+
+zon:industrial_zones a skos:Collection ;
+    skos:inScheme lus:zones ;
+    skos:member zon:general_industrial,
+        zon:heavy_industrial,
+        zon:light_industrial ;
+    skos:prefLabel "Industrial zones"@en ;
+    foaf:isPrimaryTopicOf zon:industrial_zones.html .
+

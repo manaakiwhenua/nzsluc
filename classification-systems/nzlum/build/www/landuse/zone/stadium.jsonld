@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:special_purpose_zones",
+      "skos:member": {
+        "@id": "zon:stadium"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Special purpose zones"
+      }
+    },
+    {
+      "@id": "zon:stadium",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:stadium.html"
+      },
+      "lu:colour": "#CCCCCC",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for the operation and development of large-scale sports and recreation facilities, buildings and structures. It may accommodate a range of large-scale sports, leisure, entertainment, art, recreation, and/or event and cultural activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "stadium",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."
+      }
+    },
+    {
+      "@id": "zon:stadium.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:stadium.jsonld"
+        },
+        {
+          "@id": "zon:stadium.rdf"
+        },
+        {
+          "@id": "zon:stadium.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:stadium.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:stadium"
+      }
+    },
+    {
+      "@id": "zon:stadium.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:stadium"
+      }
+    },
+    {
+      "@id": "zon:stadium.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:stadium"
+      }
+    }
+  ]
+}

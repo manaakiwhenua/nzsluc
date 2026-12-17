@@ -1,0 +1,130 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:city_centre",
+      "skos:notation": "city centre"
+    },
+    {
+      "@id": "zon:commercial",
+      "skos:notation": "commercial"
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones",
+      "@type": "skos:Collection",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:commercial_mixed_use_zones.html"
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:member": [
+        {
+          "@id": "zon:city_centre"
+        },
+        {
+          "@id": "zon:commercial"
+        },
+        {
+          "@id": "zon:large_format_retail"
+        },
+        {
+          "@id": "zon:local_centre"
+        },
+        {
+          "@id": "zon:metropolitan_centre"
+        },
+        {
+          "@id": "zon:mixed_use"
+        },
+        {
+          "@id": "zon:neighbourhood_centre"
+        },
+        {
+          "@id": "zon:town_centre"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commercial and mixed use zones"
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:commercial_mixed_use_zones.jsonld"
+        },
+        {
+          "@id": "zon:commercial_mixed_use_zones.rdf"
+        },
+        {
+          "@id": "zon:commercial_mixed_use_zones.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:commercial_mixed_use_zones"
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:commercial_mixed_use_zones"
+      }
+    },
+    {
+      "@id": "zon:commercial_mixed_use_zones.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:commercial_mixed_use_zones"
+      }
+    },
+    {
+      "@id": "zon:large_format_retail",
+      "skos:notation": "large format retail"
+    },
+    {
+      "@id": "zon:local_centre",
+      "skos:notation": "local centre"
+    },
+    {
+      "@id": "zon:metropolitan_centre",
+      "skos:notation": "metropolitan centre"
+    },
+    {
+      "@id": "zon:mixed_use",
+      "skos:notation": "mixed use"
+    },
+    {
+      "@id": "zon:neighbourhood_centre",
+      "skos:notation": "neighbourhood centre"
+    },
+    {
+      "@id": "zon:town_centre",
+      "skos:notation": "town centre"
+    }
+  ]
+}

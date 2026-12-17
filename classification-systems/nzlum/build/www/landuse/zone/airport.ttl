@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:special_purpose_zones skos:member zon:airport ;
+    skos:prefLabel "Special purpose zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:airport.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:airport.jsonld,
+        zon:airport.rdf,
+        zon:airport.ttl .
+
+zon:airport.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:airport .
+
+zon:airport.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:airport .
+
+zon:airport.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:airport .
+
+zon:airport a skos:Concept ;
+    skos:definition "Areas used predominantly for the operation and development of airports and other aerodromes as well as operational areas and facilities, administrative, commercial and industrial activities associated with airports and other aerodromes."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "airport" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+    foaf:isPrimaryTopicOf zon:airport.html ;
+    lu:colour "#CCCCCC" .
+

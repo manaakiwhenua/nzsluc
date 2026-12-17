@@ -1,0 +1,328 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix lu:   <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus:  <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix zon:  <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Zones: district plan zones, as named and described in the Zone Framework Standard of
+# the National Planning Standards (2019, updated February 2022), table 13. Groups follow the zone chapters of
+# the District Plan Structure Standard; colours follow the Mapping Standard, table 19.
+#
+# Notations are the zone names in lower case without the word "zone". Each definition is
+# the standard's description of the zone, verbatim.
+#
+# PROPOSED (draft, to be confirmed; see README, Zones):
+# - zone is a sorted set: every district plan zone that applies to the unit.
+# - Zones are taken from the operative district plan; proposed plan zones are not recorded.
+# - A plan zone not named as in table 13 is recorded as the table 13 zone whose description
+#   it is consistent with (as the standard's direction 2 requires of plans); where there is
+#   none, zone is left absent and the plan's zone name is given in comment.
+# - An additional special purpose zone (direction 3) is recorded as 'special purpose',
+#   with the plan's zone name in comment.
+# - Overlays, precincts, specific controls, areas and designations are not zones and are
+#   not recorded in zone.
+
+lus:zones a skos:ConceptScheme ;
+  dct:title "NZLUM zones"@en ;
+  dct:created "2026-12-18"^^xsd:date ;
+  dct:source <https://environment.govt.nz/publications/national-planning-standards/> .
+
+zon:residential_zones a skos:Collection ;
+  skos:inScheme lus:zones ;
+  skos:prefLabel "Residential zones"@en ;
+  skos:member
+    zon:large_lot_residential,
+    zon:low_density_residential,
+    zon:general_residential,
+    zon:medium_density_residential,
+    zon:high_density_residential .
+
+zon:rural_zones a skos:Collection ;
+  skos:inScheme lus:zones ;
+  skos:prefLabel "Rural zones"@en ;
+  skos:member
+    zon:general_rural,
+    zon:rural_production,
+    zon:rural_lifestyle,
+    zon:settlement .
+
+zon:commercial_mixed_use_zones a skos:Collection ;
+  skos:inScheme lus:zones ;
+  skos:prefLabel "Commercial and mixed use zones"@en ;
+  skos:member
+    zon:neighbourhood_centre,
+    zon:local_centre,
+    zon:commercial,
+    zon:large_format_retail,
+    zon:mixed_use,
+    zon:town_centre,
+    zon:metropolitan_centre,
+    zon:city_centre .
+
+zon:industrial_zones a skos:Collection ;
+  skos:inScheme lus:zones ;
+  skos:prefLabel "Industrial zones"@en ;
+  skos:member
+    zon:light_industrial,
+    zon:general_industrial,
+    zon:heavy_industrial .
+
+zon:open_space_recreation_zones a skos:Collection ;
+  skos:inScheme lus:zones ;
+  skos:prefLabel "Open space and recreation zones"@en ;
+  skos:member
+    zon:natural_open_space,
+    zon:open_space,
+    zon:sport_active_recreation .
+
+zon:special_purpose_zones a skos:Collection ;
+  skos:inScheme lus:zones ;
+  skos:prefLabel "Special purpose zones"@en ;
+  skos:member
+    zon:airport,
+    zon:corrections,
+    zon:future_urban,
+    zon:hospital,
+    zon:maori_purpose,
+    zon:port,
+    zon:stadium,
+    zon:tertiary_education,
+    zon:special_purpose .
+
+# ---- Residential zones
+
+zon:large_lot_residential a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "large lot residential" ;
+  skos:definition "Areas used predominantly for residential activities and buildings such as detached houses on lots larger than those of the Low density residential and General residential zones, and where there are particular landscape characteristics, physical limitations or other constraints to more intensive development."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#F2EBCC" .
+
+zon:low_density_residential a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "low density residential" ;
+  skos:definition "Areas used predominantly for residential activities and buildings consistent with a suburban scale and subdivision pattern, such as one to two storey houses with yards and landscaping, and other compatible activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#FFFFBE" .
+
+zon:general_residential a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "general residential" ;
+  skos:definition "Areas used predominantly for residential activities with a mix of building types, and other compatible activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#F5F57A" .
+
+zon:medium_density_residential a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "medium density residential" ;
+  skos:definition "Areas used predominantly for residential activities with moderate concentration and bulk of buildings, such as detached, semi-detached and terraced housing, low-rise apartments, and other compatible activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#FEDB7D" .
+
+zon:high_density_residential a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "high density residential" ;
+  skos:definition "Areas used predominantly for residential activities with high concentration and bulk of buildings, such as apartments, and other compatible activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#FFB561" .
+
+# ---- Rural zones
+
+zon:general_rural a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "general rural" ;
+  skos:definition "Areas used predominantly for primary production activities, including intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#C8CAA0" .
+
+zon:rural_production a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "rural production" ;
+  skos:definition "Areas used predominantly for primary production activities that rely on the productive nature of the land and intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#A8B57A" .
+
+zon:rural_lifestyle a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "rural lifestyle" ;
+  skos:definition "Areas used predominantly for a residential lifestyle within a rural environment on lots smaller than those of the General rural and Rural production zones, while still enabling primary production to occur."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#E3CB9A" .
+
+zon:settlement a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "settlement" ;
+  skos:definition "Areas used predominantly for a cluster of residential, commercial, light industrial and/or community activities that are located in rural areas or coastal environments."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#D9DE12" .
+
+# ---- Commercial and mixed use zones
+
+zon:neighbourhood_centre a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "neighbourhood centre" ;
+  skos:definition "Areas used predominantly for small-scale commercial and community activities that service the needs of the immediate residential neighbourhood."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#FFB5C7" .
+
+zon:local_centre a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "local centre" ;
+  skos:definition "Areas used predominantly for a range of commercial and community activities that service the needs of the residential catchment."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#F58F94" .
+
+zon:commercial a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "commercial" ;
+  skos:definition "Areas used predominantly for a range of commercial and community activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#E36175" .
+
+zon:large_format_retail a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "large format retail" ;
+  skos:definition "Areas used predominantly for commercial activities which require large floor or yard areas."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#FF73DF" .
+
+zon:mixed_use a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "mixed use" ;
+  skos:definition "Areas used predominantly for a compatible mixture of residential, commercial, light industrial, recreational and/or community activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#E600A9" .
+
+zon:town_centre a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "town centre" ;
+  skos:definition "Areas used predominantly for: in smaller urban areas, a range of commercial, community, recreational and residential activities; in larger urban areas, a range of commercial, community, recreational and residential activities that service the needs of the immediate and neighbouring suburbs."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#C7046F" .
+
+zon:metropolitan_centre a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "metropolitan centre" ;
+  skos:definition "Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is a focal point for sub-regional urban catchments."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. Mapped in the Mapping Standard with a hatch, not a flat colour: RGB 255, 181, 255 with RGB 168, 0, 132 at 45 degrees, separation 10. lu:colour gives the background colour only."@en ;
+  lu:colour "#FFB5FF" .
+
+zon:city_centre a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "city centre" ;
+  skos:definition "Areas used predominantly for a broad range of commercial, community, recreational and residential activities. The zone is the main centre for the district or region."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#894465" .
+
+# ---- Industrial zones
+
+zon:light_industrial a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "light industrial" ;
+  skos:definition "Areas used predominantly for a range of industrial activities, and associated activities, with adverse effects (such as noise, odour, dust, fumes and smoke) that are reasonable to residential activities sensitive to these effects."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#CFABF5" .
+
+zon:general_industrial a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "general industrial" ;
+  skos:definition "Areas used predominantly for a range of industrial activities. The zone may also be used for activities that are compatible with the adverse effects generated from industrial activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#B073FF" .
+
+zon:heavy_industrial a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "heavy industrial" ;
+  skos:definition "Areas used predominantly for industrial activities that generate potentially significant adverse effects. The zone may also be used for associated activities that are compatible with the potentially significant adverse effects generated from industrial activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#8550CC" .
+
+# ---- Open space and recreation zones
+
+zon:natural_open_space a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "natural open space" ;
+  skos:definition "Areas where the natural environment is retained and activities, buildings and other structures are compatible with the characteristics of the zone."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#38AD00" .
+
+zon:open_space a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "open space" ;
+  skos:definition "Areas used predominantly for a range of passive and active recreational activities, along with limited associated facilities and structures."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#B8F09C" .
+
+zon:sport_active_recreation a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "sport and active recreation" ;
+  skos:definition "Areas used predominantly for a range of indoor and outdoor sport and active recreational activities and associated facilities and structures."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+  lu:colour "#89CD66" .
+
+# ---- Special purpose zones
+
+zon:airport a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "airport" ;
+  skos:definition "Areas used predominantly for the operation and development of airports and other aerodromes as well as operational areas and facilities, administrative, commercial and industrial activities associated with airports and other aerodromes."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:corrections a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "corrections" ;
+  skos:definition "Areas used predominantly for the efficient operation and development of prisons and associated facilities and activities and the security requirements of prisons. The zone may also be used for new and changing approaches to prisoner reintegration and rehabilitation."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:future_urban a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "future urban" ;
+  skos:definition "Areas suitable for urbanisation in the future and for activities that are compatible with and do not compromise potential future urban use."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:hospital a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "hospital" ;
+  skos:definition "Areas used predominantly for the operation and development of locally or regionally important medical, surgical or psychiatric care facilities, as well as health care services and facilities, administrative and commercial activities associated with these facilities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:maori_purpose a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "māori purpose" ;
+  skos:definition "Areas used predominantly for a range of activities that specifically meet Māori cultural needs including but not limited to residential and commercial activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:port a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "port" ;
+  skos:definition "Areas used predominantly for the operation and development of ports as well as operational areas and facilities, administrative, commercial and industrial activities associated with ports."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:stadium a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "stadium" ;
+  skos:definition "Areas used predominantly for the operation and development of large-scale sports and recreation facilities, buildings and structures. It may accommodate a range of large-scale sports, leisure, entertainment, art, recreation, and/or event and cultural activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:tertiary_education a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "tertiary education" ;
+  skos:definition "Areas used predominantly for the operation and development of tertiary education facilities and associated activities."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+  lu:colour "#CCCCCC" .
+
+zon:special_purpose a skos:Concept ;
+  skos:inScheme lus:zones ;
+  skos:notation "special purpose" ;
+  skos:definition "An additional special purpose zone created by a local authority under direction 3 of the Zone Framework Standard, which is not one of the special purpose zones in table 13."@en ;
+  skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, direction 3; colour from 13. Mapping Standard, table 19."@en ;
+  skos:usageNote "Proposed: give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply."@en ;
+  lu:colour "#CCCCCC" .

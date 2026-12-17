@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones">
+    <dct:title xml:lang="en">NZLUM zones</dct:title>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/airport">
+    <skos:notation>airport</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/corrections">
+    <skos:notation>corrections</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/future_urban">
+    <skos:notation>future urban</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/hospital">
+    <skos:notation>hospital</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/maori_purpose">
+    <skos:notation>māori purpose</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/port">
+    <skos:notation>port</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose">
+    <skos:notation>special purpose</skos:notation>
+  </rdf:Description>
+  <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones">
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/zones"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/airport"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/corrections"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/future_urban"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/hospital"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/maori_purpose"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/port"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose"/>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/stadium">
+        <skos:notation>stadium</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:member>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/tertiary_education">
+        <skos:notation>tertiary education</skos:notation>
+      </rdf:Description>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">Special purpose zones</skos:prefLabel>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.ttl"/>
+      </foaf:Document>
+    </foaf:isPrimaryTopicOf>
+  </skos:Collection>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/zone/special_purpose_zones"/>
+  </foaf:Document>
+</rdf:RDF>

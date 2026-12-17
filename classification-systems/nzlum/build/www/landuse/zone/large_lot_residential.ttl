@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:residential_zones skos:member zon:large_lot_residential ;
+    skos:prefLabel "Residential zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:large_lot_residential.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:large_lot_residential.jsonld,
+        zon:large_lot_residential.rdf,
+        zon:large_lot_residential.ttl .
+
+zon:large_lot_residential.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:large_lot_residential .
+
+zon:large_lot_residential.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:large_lot_residential .
+
+zon:large_lot_residential.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:large_lot_residential .
+
+zon:large_lot_residential a skos:Concept ;
+    skos:definition "Areas used predominantly for residential activities and buildings such as detached houses on lots larger than those of the Low density residential and General residential zones, and where there are particular landscape characteristics, physical limitations or other constraints to more intensive development."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "large lot residential" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+    foaf:isPrimaryTopicOf zon:large_lot_residential.html ;
+    lu:colour "#F2EBCC" .
+

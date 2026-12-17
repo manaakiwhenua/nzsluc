@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:commercial_mixed_use_zones skos:member zon:commercial ;
+    skos:prefLabel "Commercial and mixed use zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:commercial.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:commercial.jsonld,
+        zon:commercial.rdf,
+        zon:commercial.ttl .
+
+zon:commercial.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:commercial .
+
+zon:commercial.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:commercial .
+
+zon:commercial.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:commercial .
+
+zon:commercial a skos:Concept ;
+    skos:definition "Areas used predominantly for a range of commercial and community activities."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "commercial" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+    foaf:isPrimaryTopicOf zon:commercial.html ;
+    lu:colour "#E36175" .
+

@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "lu": "https://nzlum.landcareresearch.co.nz/landuse/",
+    "lus": "https://nzlum.landcareresearch.co.nz/landuse/scheme/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "zon": "https://nzlum.landcareresearch.co.nz/landuse/zone/"
+  },
+  "@graph": [
+    {
+      "@id": "lus:zones",
+      "dct:title": {
+        "@language": "en",
+        "@value": "NZLUM zones"
+      }
+    },
+    {
+      "@id": "zon:general_industrial",
+      "@type": "skos:Concept",
+      "foaf:isPrimaryTopicOf": {
+        "@id": "zon:general_industrial.html"
+      },
+      "lu:colour": "#B073FF",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Areas used predominantly for a range of industrial activities. The zone may also be used for activities that are compatible with the adverse effects generated from industrial activities."
+      },
+      "skos:inScheme": {
+        "@id": "lus:zones"
+      },
+      "skos:notation": "general industrial",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."
+      }
+    },
+    {
+      "@id": "zon:general_industrial.html",
+      "@type": "foaf:Document",
+      "dct:format": "text/html",
+      "dct:hasFormat": [
+        {
+          "@id": "zon:general_industrial.jsonld"
+        },
+        {
+          "@id": "zon:general_industrial.rdf"
+        },
+        {
+          "@id": "zon:general_industrial.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "zon:general_industrial.jsonld",
+      "@type": "foaf:Document",
+      "dct:format": "application/ld+json",
+      "foaf:primaryTopic": {
+        "@id": "zon:general_industrial"
+      }
+    },
+    {
+      "@id": "zon:general_industrial.rdf",
+      "@type": "foaf:Document",
+      "dct:format": "application/rdf+xml",
+      "foaf:primaryTopic": {
+        "@id": "zon:general_industrial"
+      }
+    },
+    {
+      "@id": "zon:general_industrial.ttl",
+      "@type": "foaf:Document",
+      "dct:format": "text/turtle",
+      "foaf:primaryTopic": {
+        "@id": "zon:general_industrial"
+      }
+    },
+    {
+      "@id": "zon:industrial_zones",
+      "skos:member": {
+        "@id": "zon:general_industrial"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Industrial zones"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:special_purpose_zones skos:member zon:corrections ;
+    skos:prefLabel "Special purpose zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:corrections.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:corrections.jsonld,
+        zon:corrections.rdf,
+        zon:corrections.ttl .
+
+zon:corrections.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:corrections .
+
+zon:corrections.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:corrections .
+
+zon:corrections.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:corrections .
+
+zon:corrections a skos:Concept ;
+    skos:definition "Areas used predominantly for the efficient operation and development of prisons and associated facilities and activities and the security requirements of prisons. The zone may also be used for new and changing approaches to prisoner reintegration and rehabilitation."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "corrections" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19. All special purpose zones share one map colour."@en ;
+    foaf:isPrimaryTopicOf zon:corrections.html ;
+    lu:colour "#CCCCCC" .
+

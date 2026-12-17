@@ -1,0 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix lu: <https://nzlum.landcareresearch.co.nz/landuse/> .
+@prefix lus: <https://nzlum.landcareresearch.co.nz/landuse/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix zon: <https://nzlum.landcareresearch.co.nz/landuse/zone/> .
+
+zon:rural_zones skos:member zon:general_rural ;
+    skos:prefLabel "Rural zones"@en .
+
+lus:zones dct:title "NZLUM zones"@en .
+
+zon:general_rural.html a foaf:Document ;
+    dct:format "text/html" ;
+    dct:hasFormat zon:general_rural.jsonld,
+        zon:general_rural.rdf,
+        zon:general_rural.ttl .
+
+zon:general_rural.jsonld a foaf:Document ;
+    dct:format "application/ld+json" ;
+    foaf:primaryTopic zon:general_rural .
+
+zon:general_rural.rdf a foaf:Document ;
+    dct:format "application/rdf+xml" ;
+    foaf:primaryTopic zon:general_rural .
+
+zon:general_rural.ttl a foaf:Document ;
+    dct:format "text/turtle" ;
+    foaf:primaryTopic zon:general_rural .
+
+zon:general_rural a skos:Concept ;
+    skos:definition "Areas used predominantly for primary production activities, including intensive indoor primary production. The zone may also be used for a range of activities that support primary production activities, including associated rural industry, and other activities that require a rural location."@en ;
+    skos:inScheme lus:zones ;
+    skos:notation "general rural" ;
+    skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, table 13; colour from 13. Mapping Standard, table 19."@en ;
+    foaf:isPrimaryTopicOf zon:general_rural.html ;
+    lu:colour "#C8CAA0" .
+
