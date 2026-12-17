@@ -8,6 +8,7 @@
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests">
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
         <skos:definition xml:lang="en">A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>forestry licence crown</skos:notation>
@@ -16,6 +17,9 @@
       </skos:Concept>
     </skos:member>
     <skos:prefLabel xml:lang="en">Registered interests</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry">
+    <skos:notation>forestry</skos:notation>
   </rdf:Description>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown.html">
     <dct:format>text/html</dct:format>

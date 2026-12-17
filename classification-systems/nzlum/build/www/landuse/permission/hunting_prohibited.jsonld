@@ -15,6 +15,10 @@
       }
     },
     {
+      "@id": "perm:hunting",
+      "skos:notation": "hunting"
+    },
+    {
       "@id": "perm:hunting_areas",
       "skos:member": {
         "@id": "perm:hunting_prohibited"
@@ -30,6 +34,9 @@
       "foaf:isPrimaryTopicOf": {
         "@id": "perm:hunting_prohibited.html"
       },
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Hunting is prohibited, for example in some national park, reserve or ecological areas."
@@ -40,7 +47,7 @@
       "skos:notation": "hunting prohibited",
       "skos:scopeNote": {
         "@language": "en",
-        "@value": "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."
+        "@value": "Source: Department of Conservation hunting areas."
       }
     },
     {

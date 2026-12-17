@@ -9524,12 +9524,35 @@
       }
     },
     {
+      "@id": "perm:fishing",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A mapped fishing management area, such as a no-take area or a customary fisheries management area; the type of area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation marine reserves; Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type of area is known. Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
       "@id": "perm:fishing_areas",
       "@type": "skos:Collection",
       "skos:inScheme": {
         "@id": "lus:permissions"
       },
       "skos:member": [
+        {
+          "@id": "perm:fishing"
+        },
         {
           "@id": "perm:fishing_customary"
         },
@@ -9551,6 +9574,9 @@
     {
       "@id": "perm:fishing_customary",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."
@@ -9609,6 +9635,9 @@
     {
       "@id": "perm:fishing_no_take",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."
@@ -9627,8 +9656,31 @@
       }
     },
     {
+      "@id": "perm:forestry",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A registered interest under which land owned by another is used for forestry, such as a forestry right or a Crown forestry licence; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type of interest is known. Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
       "@id": "perm:forestry_licence_crown",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:forestry"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."
@@ -9645,6 +9697,9 @@
     {
       "@id": "perm:forestry_right",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:forestry"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."
@@ -9667,7 +9722,7 @@
       "@type": "skos:Concept",
       "skos:definition": {
         "@language": "en",
-        "@value": "Hunting is permitted; the type of hunting area is not specified."
+        "@value": "A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified."
       },
       "skos:inScheme": {
         "@id": "lus:permissions"
@@ -9729,6 +9784,9 @@
     {
       "@id": "perm:hunting_prohibited",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Hunting is prohibited, for example in some national park, reserve or ecological areas."
@@ -9739,7 +9797,7 @@
       "skos:notation": "hunting prohibited",
       "skos:scopeNote": {
         "@language": "en",
-        "@value": "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."
+        "@value": "Source: Department of Conservation hunting areas."
       }
     },
     {
@@ -9951,6 +10009,9 @@
         },
         {
           "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry"
         },
         {
           "@id": "perm:forestry_licence_crown"

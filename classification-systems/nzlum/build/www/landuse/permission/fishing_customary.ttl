@@ -7,6 +7,8 @@
 perm:fishing_areas skos:member perm:fishing_customary ;
     skos:prefLabel "Fishing areas"@en .
 
+perm:fishing skos:notation "fishing" .
+
 perm:fishing_customary.html a foaf:Document ;
     dct:format "text/html" ;
     dct:hasFormat perm:fishing_customary.jsonld,
@@ -28,6 +30,7 @@ perm:fishing_customary.ttl a foaf:Document ;
 lus:permissions dct:title "NZLUM permissions"@en .
 
 perm:fishing_customary a skos:Concept ;
+    skos:broader perm:fishing ;
     skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "fishing customary" ;

@@ -8,7 +8,7 @@
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_areas">
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting">
-        <skos:definition xml:lang="en">Hunting is permitted; the type of hunting area is not specified.</skos:definition>
+        <skos:definition xml:lang="en">A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>hunting</skos:notation>
         <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html).</skos:scopeNote>

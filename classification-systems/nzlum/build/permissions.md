@@ -9,7 +9,8 @@
 |  | petroleum permit |  |
 |  | petroleum permit exploration |  |
 |  | petroleum permit mining |  |
-| Fishing areas | fishing customary |  |
+| Fishing areas | fishing |  |
+|  | fishing customary |  |
 |  | fishing customary mātaitai |  |
 |  | fishing customary taiāpure |  |
 |  | fishing no-take |  |
@@ -28,6 +29,7 @@
 |  | easement public access |  |
 |  | emissions trading forest |  |
 |  | esplanade strip |  |
+|  | forestry |  |
 |  | forestry licence crown |  |
 |  | forestry right |  |
 |  | profit a prendre |  |

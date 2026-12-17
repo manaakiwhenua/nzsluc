@@ -15,10 +15,17 @@
       }
     },
     {
+      "@id": "perm:forestry",
+      "skos:notation": "forestry"
+    },
+    {
       "@id": "perm:forestry_licence_crown",
       "@type": "skos:Concept",
       "foaf:isPrimaryTopicOf": {
         "@id": "perm:forestry_licence_crown.html"
+      },
+      "skos:broader": {
+        "@id": "perm:forestry"
       },
       "skos:definition": {
         "@language": "en",

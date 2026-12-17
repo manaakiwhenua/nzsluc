@@ -8,6 +8,7 @@
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/registered_interests">
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
         <skos:definition xml:lang="en">A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>forestry right</skos:notation>
@@ -17,6 +18,9 @@
       </skos:Concept>
     </skos:member>
     <skos:prefLabel xml:lang="en">Registered interests</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry">
+    <skos:notation>forestry</skos:notation>
   </rdf:Description>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right.html">
     <dct:format>text/html</dct:format>

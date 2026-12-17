@@ -7,6 +7,8 @@
 perm:registered_interests skos:member perm:forestry_licence_crown ;
     skos:prefLabel "Registered interests"@en .
 
+perm:forestry skos:notation "forestry" .
+
 perm:forestry_licence_crown.html a foaf:Document ;
     dct:format "text/html" ;
     dct:hasFormat perm:forestry_licence_crown.jsonld,
@@ -28,6 +30,7 @@ perm:forestry_licence_crown.ttl a foaf:Document ;
 lus:permissions dct:title "NZLUM permissions"@en .
 
 perm:forestry_licence_crown a skos:Concept ;
+    skos:broader perm:forestry ;
     skos:definition "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "forestry licence crown" ;

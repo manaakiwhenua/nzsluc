@@ -778,7 +778,8 @@ perm:crown_minerals a skos:Collection ;
 
 perm:fishing_areas a skos:Collection ;
     skos:inScheme lus:permissions ;
-    skos:member perm:fishing_customary,
+    skos:member perm:fishing,
+        perm:fishing_customary,
         perm:fishing_customary_mataitai,
         perm:fishing_customary_taiapure,
         perm:fishing_no_take ;
@@ -805,6 +806,7 @@ perm:registered_interests a skos:Collection ;
         perm:easement_public_access,
         perm:emissions_trading_forest,
         perm:esplanade_strip,
+        perm:forestry,
         perm:forestry_licence_crown,
         perm:forestry_right,
         perm:profit_a_prendre ;
@@ -3135,6 +3137,7 @@ perm:fishing_customary_taiapure a skos:Concept ;
     skos:scopeNote "Source: Fisheries New Zealand customary fisheries management areas."@en .
 
 perm:fishing_no_take a skos:Concept ;
+    skos:broader perm:fishing ;
     skos:definition "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "fishing no-take" ;
@@ -3142,12 +3145,14 @@ perm:fishing_no_take a skos:Concept ;
     skos:usageNote "Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."@en .
 
 perm:forestry_licence_crown a skos:Concept ;
+    skos:broader perm:forestry ;
     skos:definition "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "forestry licence crown" ;
     skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en .
 
 perm:forestry_right a skos:Concept ;
+    skos:broader perm:forestry ;
     skos:definition "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "forestry right" ;
@@ -3162,10 +3167,11 @@ perm:hunting_open a skos:Concept ;
     skos:scopeNote "Source: Department of Conservation hunting areas."@en .
 
 perm:hunting_prohibited a skos:Concept ;
+    skos:broader perm:hunting ;
     skos:definition "Hunting is prohibited, for example in some national park, reserve or ecological areas."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "hunting prohibited" ;
-    skos:scopeNote "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."@en .
+    skos:scopeNote "Source: Department of Conservation hunting areas."@en .
 
 perm:hunting_restricted a skos:Concept ;
     skos:broader perm:hunting ;
@@ -3596,19 +3602,27 @@ perm:covenant a skos:Concept ;
     skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
     skos:usageNote "Prefer a more specific term where the type is known. Where the covenant has no mapped area, it applies to the whole title; record the coarser precision in source_scale."@en .
 
+perm:fishing a skos:Concept ;
+    skos:definition "A mapped fishing management area, such as a no-take area or a customary fisheries management area; the type of area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "fishing" ;
+    skos:scopeNote "Source: Department of Conservation marine reserves; Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
+    skos:usageNote "Prefer a more specific term where the type of area is known. Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."@en .
+
 perm:fishing_customary a skos:Concept ;
+    skos:broader perm:fishing ;
     skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "fishing customary" ;
     skos:scopeNote "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
     skos:usageNote "Prefer 'fishing customary mātaitai' or 'fishing customary taiāpure' where known."@en .
 
-perm:hunting a skos:Concept ;
-    skos:definition "Hunting is permitted; the type of hunting area is not specified."@en ;
+perm:forestry a skos:Concept ;
+    skos:definition "A registered interest under which land owned by another is used for forestry, such as a forestry right or a Crown forestry licence; the type is not specified."@en ;
     skos:inScheme lus:permissions ;
-    skos:notation "hunting" ;
-    skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;
-    skos:usageNote "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."@en .
+    skos:notation "forestry" ;
+    skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+    skos:usageNote "Prefer a more specific term where the type of interest is known. Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."@en .
 
 perm:petroleum_permit a skos:Concept ;
     skos:definition "A permit for petroleum (oil and gas) under the Crown Minerals Act 1991; the permit type is not specified."@en ;
@@ -3699,6 +3713,13 @@ est:leasehold_crown a skos:Concept ;
     skos:definition "A lease of Crown land; the type of Crown lease is not specified."@en ;
     skos:inScheme lus:land_estates ;
     skos:notation "leasehold crown" .
+
+perm:hunting a skos:Concept ;
+    skos:definition "A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified."@en ;
+    skos:inScheme lus:permissions ;
+    skos:notation "hunting" ;
+    skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;
+    skos:usageNote "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."@en .
 
 perm:minerals_permit a skos:Concept ;
     skos:definition "A permit for Crown-owned minerals (including coal, gold and other metallic and non-metallic minerals) under the Crown Minerals Act 1991; the permit type is not specified."@en ;

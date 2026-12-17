@@ -7,6 +7,8 @@
 perm:hunting_areas skos:member perm:hunting_prohibited ;
     skos:prefLabel "Hunting areas"@en .
 
+perm:hunting skos:notation "hunting" .
+
 perm:hunting_prohibited.html a foaf:Document ;
     dct:format "text/html" ;
     dct:hasFormat perm:hunting_prohibited.jsonld,
@@ -28,9 +30,10 @@ perm:hunting_prohibited.ttl a foaf:Document ;
 lus:permissions dct:title "NZLUM permissions"@en .
 
 perm:hunting_prohibited a skos:Concept ;
+    skos:broader perm:hunting ;
     skos:definition "Hunting is prohibited, for example in some national park, reserve or ecological areas."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "hunting prohibited" ;
-    skos:scopeNote "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."@en ;
+    skos:scopeNote "Source: Department of Conservation hunting areas."@en ;
     foaf:isPrimaryTopicOf perm:hunting_prohibited.html .
 

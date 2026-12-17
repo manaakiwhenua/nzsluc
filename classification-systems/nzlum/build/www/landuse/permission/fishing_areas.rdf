@@ -5,12 +5,16 @@
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing">
+    <skos:notation>fishing</skos:notation>
+  </rdf:Description>
   <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas">
     <skos:inScheme>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions">
         <dct:title xml:lang="en">NZLUM permissions</dct:title>
       </rdf:Description>
     </skos:inScheme>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing"/>
     <skos:member>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary">
         <skos:notation>fishing customary</skos:notation>

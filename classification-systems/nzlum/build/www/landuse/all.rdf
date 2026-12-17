@@ -2946,7 +2946,17 @@
   <skos:Collection rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_areas">
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
     <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing">
+        <skos:definition xml:lang="en">A mapped fishing management area, such as a no-take area or a customary fisheries management area; the type of area is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>fishing</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation marine reserves; Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type of area is known. Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_customary">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing"/>
         <skos:definition xml:lang="en">A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>fishing customary</skos:notation>
@@ -2974,6 +2984,7 @@
     </skos:member>
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing_no_take">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/fishing"/>
         <skos:definition xml:lang="en">A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>fishing no-take</skos:notation>
@@ -2987,7 +2998,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting">
-        <skos:definition xml:lang="en">Hunting is permitted; the type of hunting area is not specified.</skos:definition>
+        <skos:definition xml:lang="en">A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>hunting</skos:notation>
         <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html).</skos:scopeNote>
@@ -3005,10 +3016,11 @@
     </skos:member>
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_prohibited">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting"/>
         <skos:definition xml:lang="en">Hunting is prohibited, for example in some national park, reserve or ecological areas.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>hunting prohibited</skos:notation>
-        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity.</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas.</skos:scopeNote>
       </skos:Concept>
     </skos:member>
     <skos:member>
@@ -3124,7 +3136,17 @@
       </skos:Concept>
     </skos:member>
     <skos:member>
+      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry">
+        <skos:definition xml:lang="en">A registered interest under which land owned by another is used for forestry, such as a forestry right or a Crown forestry licence; the type is not specified.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
+        <skos:notation>forestry</skos:notation>
+        <skos:scopeNote xml:lang="en">Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped.</skos:scopeNote>
+        <skos:usageNote xml:lang="en">Prefer a more specific term where the type of interest is known. Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right.</skos:usageNote>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
         <skos:definition xml:lang="en">A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>forestry licence crown</skos:notation>
@@ -3133,6 +3155,7 @@
     </skos:member>
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
         <skos:definition xml:lang="en">A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>forestry right</skos:notation>

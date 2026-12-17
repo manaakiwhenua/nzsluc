@@ -8,14 +8,18 @@
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_areas">
     <skos:member>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_prohibited">
+        <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting"/>
         <skos:definition xml:lang="en">Hunting is prohibited, for example in some national park, reserve or ecological areas.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/permissions"/>
         <skos:notation>hunting prohibited</skos:notation>
-        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity.</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">Source: Department of Conservation hunting areas.</skos:scopeNote>
         <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_prohibited.html"/>
       </skos:Concept>
     </skos:member>
     <skos:prefLabel xml:lang="en">Hunting areas</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting">
+    <skos:notation>hunting</skos:notation>
   </rdf:Description>
   <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/hunting_prohibited.html">
     <dct:format>text/html</dct:format>

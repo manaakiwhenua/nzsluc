@@ -22,7 +22,7 @@
       },
       "skos:definition": {
         "@language": "en",
-        "@value": "Hunting is permitted; the type of hunting area is not specified."
+        "@value": "A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified."
       },
       "skos:inScheme": {
         "@id": "lus:permissions"

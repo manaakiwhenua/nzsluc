@@ -15,6 +15,10 @@
       }
     },
     {
+      "@id": "perm:fishing",
+      "skos:notation": "fishing"
+    },
+    {
       "@id": "perm:fishing_areas",
       "@type": "skos:Collection",
       "foaf:isPrimaryTopicOf": {
@@ -24,6 +28,9 @@
         "@id": "lus:permissions"
       },
       "skos:member": [
+        {
+          "@id": "perm:fishing"
+        },
         {
           "@id": "perm:fishing_customary"
         },
