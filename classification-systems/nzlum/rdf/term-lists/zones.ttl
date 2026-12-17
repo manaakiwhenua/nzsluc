@@ -12,7 +12,7 @@
 # Notations are the zone names in lower case without the word "zone". Each definition is
 # the standard's description of the zone, verbatim.
 #
-# PROPOSED (draft, to be confirmed; see README, Zones):
+# How zones are recorded (decided in issue #104; see README, Zones):
 # - zone is a sorted set: every district plan zone that applies to the unit.
 # - Zones are taken from the operative district plan; proposed plan zones are not recorded.
 # - A plan zone not named as in table 13 is recorded as the table 13 zone whose description
@@ -324,5 +324,5 @@ zon:special_purpose a skos:Concept ;
   skos:notation "special purpose" ;
   skos:definition "An additional special purpose zone created by a local authority under direction 3 of the Zone Framework Standard, which is not one of the special purpose zones in table 13."@en ;
   skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, direction 3; colour from 13. Mapping Standard, table 19."@en ;
-  skos:usageNote "Proposed: give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply."@en ;
+  skos:usageNote "Give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply."@en ;
   lu:colour "#CCCCCC" .

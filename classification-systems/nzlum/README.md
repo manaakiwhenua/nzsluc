@@ -153,7 +153,7 @@ This section specifies the proposed data structure for the attribution of land-u
 | title_issued | string (date range) | `[1997-07-04,2018-09-10]` | Earliest to latest issue date of the freehold titles holding the land, in interval notation |
 | parcel_plan_date | date | `1997-03-12` | Date of the survey plan that created the unit's parcel |
 | water | string | `lake` | Water type (`null` for non-water) |
-| zone | (sorted set of) string | `general residential` | District plan zone(s), from the [zones](#zones) term list (Zone Framework Standard, National Planning Standards 2019, updated February 2022). *Draft:* see the proposals under [Zones](#zones) |
+| zone | (sorted set of) string | `general residential` | District plan zone(s), from the [zones](#zones) term list (Zone Framework Standard, National Planning Standards 2019, updated February 2022). See [Zones](#zones) for how zones are recorded |
 | permeability | string | `sealed` | Permeability type (`sealed` or `unsealed`) |
 | confidence | integer | `3` | Confidence 1-4, a qualitative assessment relating to the overall operator confidence in the assigned classification |
 | luc_date | date | `2024-05-26` | Date of land use classification, "last modified" |
@@ -269,14 +269,13 @@ Size classes (for example the land-fragmentation classes of 2–4, 4–8, 8–20
 
 The `zone` attribute records the district plan zone. Its terms are the 31 zones of the Zone Framework Standard in the [National Planning Standards](https://environment.govt.nz/publications/national-planning-standards/) (2019, updated February 2022), table 13, which district plans must use wherever a plan zone is consistent with a zone's description. Notations are the zone names in lower case without the word "zone" (`large format retail`); each definition is the standard's description of the zone. The terms are grouped in the six zone chapters of the District Plan Structure Standard (residential; rural; commercial and mixed use; industrial; open space and recreation; special purpose), and each carries the zone's colour from the Mapping Standard, table 19, as `lu:colour`. All special purpose zones share one colour, and the metropolitan centre zone is mapped with a hatch, of which `lu:colour` gives the background.
 
-> [!NOTE]
-> The following are **proposals**, still to be confirmed:
->
-> - `zone` is a sorted set: every district plan zone that applies to the geographical unit, since a parcel can be split-zoned.
-> - Zones are taken from the **operative** district plan. Zones in a proposed plan or plan change are not recorded. Record the plan and its date in `source_data` and `source_date`.
-> - A plan zone that is not named as in table 13 (for example in a plan that has not yet adopted the standards) is recorded as the table 13 zone whose description it is consistent with, as the standard's direction 2 requires of plans themselves. Where no zone is consistent with it, `zone` is left absent and the plan's zone name is given in `comment`.
-> - An additional special purpose zone created by a council under direction 3 is recorded as `special purpose`, with the plan's zone name in `comment`. `special purpose` is not a broader term of the table 13 special purpose zones.
-> - Overlays, precincts, specific controls, areas and designations are separate spatial layers in the standards, not zones, and are not recorded in `zone`.
+How zones are recorded (decided in [#104](https://github.com/manaakiwhenua/nzsluc/issues/104)):
+
+- `zone` is a sorted set: every district plan zone that applies to the geographical unit, since a parcel can be split-zoned.
+- Zones are taken from the **operative** district plan. Zones in a proposed plan or plan change are not recorded. Record the plan and its date in `source_data` and `source_date`.
+- A plan zone that is not named as in table 13 (for example in a plan that has not yet adopted the standards) is recorded as the table 13 zone whose description it is consistent with, as the standard's direction 2 requires of plans themselves. Where no zone is consistent with it, `zone` is left absent and the plan's zone name is given in `comment`.
+- An additional special purpose zone created by a council under direction 3 is recorded as `special purpose`, with the plan's zone name in `comment`. `special purpose` is not a broader term of the table 13 special purpose zones.
+- Overlays, precincts, specific controls, areas and designations are separate spatial layers in the standards, not zones, and are not recorded.
 
 The term list is available as:
 

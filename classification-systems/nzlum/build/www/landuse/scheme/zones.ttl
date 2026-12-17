@@ -274,7 +274,7 @@ zon:special_purpose a skos:Concept ;
     skos:inScheme lus:zones ;
     skos:notation "special purpose" ;
     skos:scopeNote "National Planning Standards (2019, updated February 2022), 8. Zone Framework Standard, direction 3; colour from 13. Mapping Standard, table 19."@en ;
-    skos:usageNote "Proposed: give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply."@en ;
+    skos:usageNote "Give the plan's name for the zone in comment. Not a broader term of the table 13 special purpose zones: use those where they apply."@en ;
     lu:colour "#CCCCCC" .
 
 zon:sport_active_recreation a skos:Concept ;
