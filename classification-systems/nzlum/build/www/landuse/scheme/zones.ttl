@@ -309,5 +309,6 @@ lus:zones a skos:ConceptScheme ;
     dct:created "2026-12-18"^^xsd:date ;
     dct:source <https://environment.govt.nz/publications/national-planning-standards/> ;
     dct:title "NZLUM zones"@en ;
+    skos:scopeNote "These are the zones of the National Planning Standards (2019, updated February 2022), made under the Resource Management Act 1991, and apply to district plans made under it. The Planning Act 2026 replaces that Act and will introduce new national standard zones; until those are published, this list applies to operative plans. See https://github.com/manaakiwhenua/nzsluc/issues/106."@en ;
     foaf:isPrimaryTopicOf lus:zones.html .
 

@@ -277,6 +277,8 @@ How zones are recorded (decided in [#104](https://github.com/manaakiwhenua/nzslu
 - An additional special purpose zone created by a council under direction 3 is recorded as `special purpose`, with the plan's zone name in `comment`. `special purpose` is not a broader term of the table 13 special purpose zones.
 - Overlays, precincts, specific controls, areas and designations are separate spatial layers in the standards, not zones, and are not recorded.
 
+The list reflects the planning standards made under the Resource Management Act 1991. That Act has been replaced by the Planning Act 2026 and the Natural Environment Act 2026, with a transition period expected to run to about 2030. National standards under the Planning Act will set new standardised zones, expected in 2027, and NZLUM will need to add them and say which zone system a record's `zone` comes from ([#106](https://github.com/manaakiwhenua/nzsluc/issues/106)). Until then this list applies to operative plans. Councils' deadline to adopt the 2019 standards has been paused, so many plans will keep older zone names for some time (see the third rule above).
+
 The term list is available as:
 
 - [Markdown table](build/zones.md)
