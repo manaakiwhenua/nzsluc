@@ -609,7 +609,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.5</skos:notation>
     <skos:prefLabel xml:lang="en">Electricity substations and transmission</skos:prefLabel>
-    <lu:colour>#955085</lu:colour>
+    <lu:colour>#BC74AA</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/emergency_services_justice">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
@@ -719,7 +719,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.1</skos:notation>
     <skos:prefLabel xml:lang="en">Fuel powered electricity generation</skos:prefLabel>
-    <lu:colour>#7652A3</lu:colour>
+    <lu:colour>#652458</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/gas_treatment_storage_transmission">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
@@ -728,7 +728,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.6</skos:notation>
     <skos:prefLabel xml:lang="en">Gas treatment, storage, and transmission</skos:prefLabel>
-    <lu:colour>#B36CA2</lu:colour>
+    <lu:colour>#D289BF</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/general_purpose_factory">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
@@ -835,7 +835,7 @@
     <skos:prefLabel xml:lang="en">Hydroelectricity generation</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2.</skos:scopeNote>
     <skos:scopeNote xml:lang="en">Includes canals and other water conveyance infrastructure associated with hydroelectricity generation.</skos:scopeNote>
-    <lu:colour>#9670C4</lu:colour>
+    <lu:colour>#7A376B</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_cultural_heritage">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
@@ -984,7 +984,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.8</skos:notation>
     <skos:prefLabel xml:lang="en">Navigation and communication</skos:prefLabel>
-    <lu:colour>#F2A6DE</lu:colour>
+    <lu:colour>#FFB5EB</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_and_transitioning_land"/>
@@ -1324,7 +1324,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.4</skos:notation>
     <skos:prefLabel xml:lang="en">Solar electricity generation</skos:prefLabel>
-    <lu:colour>#B78FE5</lu:colour>
+    <lu:colour>#A55F94</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stock_water">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture"/>
@@ -1450,7 +1450,7 @@
     <skos:scopeNote xml:lang="en">Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply.</skos:scopeNote>
     <skos:scopeNote xml:lang="en">Includes a water supply reservoir that exists only because of a dam (water attribute 'lake dam'), as a hydro lake is 3.5.2. A natural lake from which water is drawn keeps its own classification; only the intake works are 3.5.7.</skos:scopeNote>
     <skos:scopeNote xml:lang="en">Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs.</skos:scopeNote>
-    <lu:colour>#D289BF</lu:colour>
+    <lu:colour>#E99ED6</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_treatment_land_application">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture"/>
@@ -1484,7 +1484,7 @@
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.3</skos:notation>
     <skos:prefLabel xml:lang="en">Wind electricity generation</skos:prefLabel>
-    <lu:colour>#D6B2FD</lu:colour>
+    <lu:colour>#904B80</lu:colour>
   </skos:Concept>
   <foaf:Person rdf:about="https://nzlum.landcareresearch.co.nz/landuse/doc/person/kingi_tawhiao">
     <foaf:name xml:lang="mi">Kīngi Tāwhiao</foaf:name>

@@ -580,10 +580,10 @@
     > [!NOTE]
     > Limited to the land that the infrastructure occupies. A catchment managed for water supply is 1.3.1 Surface water supply and an aquifer recharge zone is 1.3.2 Ground water, even where the works that serve them are 3.5.7.
 
-    - **3.5.1 Fuel powered electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGMoC1oMAAKtAWwztZ0AAAAAAElFTkSuQmCC" width="16" height="16" alt="#7652A3"> `#7652A3`
+    - **3.5.1 Fuel powered electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNIVYkAAAHTAOKdUlEhAAAAAElFTkSuQmCC" width="16" height="16" alt="#652458"> `#652458`
       Facilities that produce electricity by burning fossil fuels such as coal, oil, and natural gas.
 
-    - **3.5.2 Hydroelectricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOYVnAEAANqActWgo7eAAAAAElFTkSuQmCC" width="16" height="16" alt="#9670C4"> `#9670C4`
+    - **3.5.2 Hydroelectricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOoMs8GAAJLAR1ZZEJcAAAAAElFTkSuQmCC" width="16" height="16" alt="#7A376B"> `#7A376B`
       Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity.
       > [!NOTE]
       > Includes canals and other water conveyance infrastructure associated with hydroelectricity generation.
@@ -591,25 +591,25 @@
       > [!NOTE]
       > Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2.
 
-    - **3.5.3 Wind electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO4tukvAATnAoYX4jGCAAAAAElFTkSuQmCC" width="16" height="16" alt="#D6B2FD"> `#D6B2FD`
+    - **3.5.3 Wind electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOY4N0AAALKAVz0WZ2kAAAAAElFTkSuQmCC" width="16" height="16" alt="#904B80"> `#904B80`
       Power generation from wind, including wind farms.
 
-    - **3.5.4 Solar electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPY3v8UAAQsAiyJxWblAAAAAElFTkSuQmCC" width="16" height="16" alt="#B78FE5"> `#B78FE5`
+    - **3.5.4 Solar electricity generation** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNYGj8FAANFAZlfHL0EAAAAAElFTkSuQmCC" width="16" height="16" alt="#A55F94"> `#A55F94`
       Facilities that harness sunlight using photovoltaic cells or solar thermal systems to generate electricity.
 
-    - **3.5.5 Electricity substations and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOYGtAKAALoAWvZyuABAAAAAElFTkSuQmCC" width="16" height="16" alt="#955085"> `#955085`
+    - **3.5.5 Electricity substations and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYU7IKAAPKAdtltyFrAAAAAElFTkSuQmCC" width="16" height="16" alt="#BC74AA"> `#BC74AA`
       Facilities and infrastructure associated with distribution and transmission of electrical power.
       > [!TIP]
       > **Example**
       > Substations, transformers, high-voltage transmission towers.
 
-    - **3.5.6 Gas treatment, storage, and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPYnLMIAAOXAcItgctsAAAAAElFTkSuQmCC" width="16" height="16" alt="#B36CA2"> `#B36CA2`
+    - **3.5.6 Gas treatment, storage, and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO41LkfAARLAhv8XzOjAAAAAElFTkSuQmCC" width="16" height="16" alt="#D289BF"> `#D289BF`
       Facilities and infrastructure for processing, storage, and transport of natural gas.
       > [!TIP]
       > **Example**
       > Treatment plants, storage facilities, pipelines.
 
-    - **3.5.7 Water extraction and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGO41LkfAARLAhv8XzOjAAAAAElFTkSuQmCC" width="16" height="16" alt="#D289BF"> `#D289BF`
+    - **3.5.7 Water extraction and transmission** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4Oe8aAATRAl66t8VcAAAAAElFTkSuQmCC" width="16" height="16" alt="#E99ED6"> `#E99ED6`
       Facilities and infrastructure for extracting, purifying, treating, storing, and transporting water from natural sources to meet human needs.
       > [!NOTE]
       > Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs.
@@ -620,7 +620,7 @@
       > [!NOTE]
       > Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply.
 
-    - **3.5.8 Navigation and communication** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4tOweAAUEAnfP6QVBAAAAAElFTkSuQmCC" width="16" height="16" alt="#F2A6DE"> `#F2A6DE`
+    - **3.5.8 Navigation and communication** <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4v/U1AAVWAqB6IYhWAAAAAElFTkSuQmCC" width="16" height="16" alt="#FFB5EB"> `#FFB5EB`
       Navigation and communication infrastructure.
       > [!TIP]
       > **Example**

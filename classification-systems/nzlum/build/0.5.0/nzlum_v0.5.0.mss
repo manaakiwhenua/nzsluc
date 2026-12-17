@@ -478,42 +478,42 @@
 
     // 3.5.1 Fuel powered electricity generation
     [lu_code = '3.5.1'] {
-      polygon-fill: #7652A3;
+      polygon-fill: #652458;
     }
 
     // 3.5.2 Hydroelectricity generation
     [lu_code = '3.5.2'] {
-      polygon-fill: #9670C4;
+      polygon-fill: #7A376B;
     }
 
     // 3.5.3 Wind electricity generation
     [lu_code = '3.5.3'] {
-      polygon-fill: #D6B2FD;
+      polygon-fill: #904B80;
     }
 
     // 3.5.4 Solar electricity generation
     [lu_code = '3.5.4'] {
-      polygon-fill: #B78FE5;
+      polygon-fill: #A55F94;
     }
 
     // 3.5.5 Electricity substations and transmission
     [lu_code = '3.5.5'] {
-      polygon-fill: #955085;
+      polygon-fill: #BC74AA;
     }
 
     // 3.5.6 Gas treatment, storage, and transmission
     [lu_code = '3.5.6'] {
-      polygon-fill: #B36CA2;
+      polygon-fill: #D289BF;
     }
 
     // 3.5.7 Water extraction and transmission
     [lu_code = '3.5.7'] {
-      polygon-fill: #D289BF;
+      polygon-fill: #E99ED6;
     }
 
     // 3.5.8 Navigation and communication
     [lu_code = '3.5.8'] {
-      polygon-fill: #F2A6DE;
+      polygon-fill: #FFB5EB;
     }
 
     // 3.6.0 Transportation

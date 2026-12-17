@@ -72,14 +72,14 @@
 |  |  |  |  |  |  | 3.4.4 | Sawmill | #A8AABB |
 |  |  |  |  |  |  | 3.4.5 | Farm buildings/infrastructure | #E2E4F6 |
 |  |  |  |  |  |  | 3.4.6 | Abattoirs | #BBBDCE |
-|  |  |  | 3.5.0 | Utilities | #955085 | 3.5.1 | Fuel powered electricity generation | #7652A3 |
-|  |  |  |  |  |  | 3.5.2 | Hydroelectricity generation | #9670C4 |
-|  |  |  |  |  |  | 3.5.3 | Wind electricity generation | #D6B2FD |
-|  |  |  |  |  |  | 3.5.4 | Solar electricity generation | #B78FE5 |
-|  |  |  |  |  |  | 3.5.5 | Electricity substations and transmission | #955085 |
-|  |  |  |  |  |  | 3.5.6 | Gas treatment, storage, and transmission | #B36CA2 |
-|  |  |  |  |  |  | 3.5.7 | Water extraction and transmission | #D289BF |
-|  |  |  |  |  |  | 3.5.8 | Navigation and communication | #F2A6DE |
+|  |  |  | 3.5.0 | Utilities | #955085 | 3.5.1 | Fuel powered electricity generation | #652458 |
+|  |  |  |  |  |  | 3.5.2 | Hydroelectricity generation | #7A376B |
+|  |  |  |  |  |  | 3.5.3 | Wind electricity generation | #904B80 |
+|  |  |  |  |  |  | 3.5.4 | Solar electricity generation | #A55F94 |
+|  |  |  |  |  |  | 3.5.5 | Electricity substations and transmission | #BC74AA |
+|  |  |  |  |  |  | 3.5.6 | Gas treatment, storage, and transmission | #D289BF |
+|  |  |  |  |  |  | 3.5.7 | Water extraction and transmission | #E99ED6 |
+|  |  |  |  |  |  | 3.5.8 | Navigation and communication | #FFB5EB |
 |  |  |  | 3.6.0 | Transportation | #72737E | 3.6.1 | Airports/aerodromes | #75777E |
 |  |  |  |  |  |  | 3.6.2 | Roads | #494B51 |
 |  |  |  |  |  |  | 3.6.3 | Railways | #33353A |
