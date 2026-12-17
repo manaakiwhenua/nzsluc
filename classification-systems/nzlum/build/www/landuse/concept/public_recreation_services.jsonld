@@ -54,9 +54,14 @@
         "@language": "en",
         "@value": "Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:community_services"

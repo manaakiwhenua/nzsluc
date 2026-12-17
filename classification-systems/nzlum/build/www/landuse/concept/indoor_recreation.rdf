@@ -15,7 +15,9 @@
     </skos:broader>
     <skos:definition xml:lang="en">Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures.</skos:definition>
     <skos:example xml:lang="en">Sports centres, gyms, swimming pools, indoor arenas.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.2.2</skos:notation>
     <skos:prefLabel xml:lang="en">Indoor recreation</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

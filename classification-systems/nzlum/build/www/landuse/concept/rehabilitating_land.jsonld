@@ -23,9 +23,14 @@
         "@language": "en",
         "@value": "Degraded land (e.g. due to erosion or flood damage) that is being actively rehabilitated through planting with indigenous or exotic species to return land to a natural state."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.4.1",
       "skos:prefLabel": {
         "@language": "en",

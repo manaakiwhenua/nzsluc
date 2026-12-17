@@ -26,7 +26,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Land on which plantations of trees or shrubs (native or exotic species) have been established (i.e. planted) for production, or environmental and resource protection purposes, including carbon forestry.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/exotic_plantation_forestry"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_plantation_forestry"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/other_production_plantations"/>

@@ -24,9 +24,17 @@
         "@language": "en",
         "@value": "Detention basins, drainage systems, retention ponds, rain gardens, wetlands."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.8.5",
       "skos:prefLabel": {
         "@language": "en",

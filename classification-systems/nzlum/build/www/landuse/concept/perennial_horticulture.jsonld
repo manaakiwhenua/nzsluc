@@ -30,9 +30,17 @@
         "@language": "en",
         "@value": "Crop plants living for more than 2 years that are intensively cultivated, usually involving a relatively high degree of nutrient, weed, and moisture control."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:other_perennial_horticulture"

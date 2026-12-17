@@ -18,7 +18,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Intensive forms of plant production, often with special-purpose improvements used for horticultural production.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/glasshouses_shadehouses"/>
     <skos:narrower>
       <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/production_nurseries">

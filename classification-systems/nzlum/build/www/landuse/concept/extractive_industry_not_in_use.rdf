@@ -13,7 +13,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Land undergoing rehabilitation after mining activities, and unmined land within a mining permit.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.5</skos:notation>
     <skos:prefLabel xml:lang="en">Extractive industry not in use</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

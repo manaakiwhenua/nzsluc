@@ -13,7 +13,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Facilities or systems designed to confine and manage animals, including feed lots, pens, dairy sheds and yards, and herd homes, where animals are raised intensively for meat production or other purposes.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.6.1</skos:notation>
     <skos:prefLabel xml:lang="en">Intensive animal containment</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

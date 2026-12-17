@@ -13,7 +13,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Previously undeveloped or agricultural land zoned for or undergoing new construction projects or urban expansion, involving conversion of rural or natural areas into built uses.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.2</skos:notation>
     <skos:prefLabel xml:lang="en">Greenfield development</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

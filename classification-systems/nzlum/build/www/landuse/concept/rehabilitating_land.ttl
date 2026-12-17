@@ -29,7 +29,8 @@ luc:rehabilitating_land a skos:Concept ;
     skos:broader luc:unused_and_transitioning ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/36> ;
     skos:definition "Degraded land (e.g. due to erosion or flood damage) that is being actively rehabilitated through planting with indigenous or exotic species to return land to a natural state."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.4.1" ;
     skos:prefLabel "Rehabilitating land"@en ;
     skos:scopeNote "This may include riparian plantings."@en ;

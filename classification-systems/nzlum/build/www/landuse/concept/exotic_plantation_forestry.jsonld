@@ -24,9 +24,17 @@
         "@language": "en",
         "@value": "An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (exotic species)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.1.1",
       "skos:prefLabel": {
         "@language": "en",

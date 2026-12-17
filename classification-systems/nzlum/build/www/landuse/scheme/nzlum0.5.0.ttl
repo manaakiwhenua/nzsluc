@@ -98,7 +98,7 @@ luc:attached_residential a skos:Concept ;
 
 luc:brownfield_development a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
-    skos:changeNote "Notation changed from 3.9.3 to 3.9.1 at v0.4.0" ;
+    skos:changeNote "Notation changed from 3.9.3 to 3.9.1 at v0.4.0"@en ;
     skos:definition "Areas of active redevelopment of previously developed (often industrial) land that may be abandoned, contaminated, or under-utilised, to rehabilitate and repurpose sites for new urban activities."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.9.1" ;
@@ -757,7 +757,7 @@ luc:rehabilitating_land a skos:Concept ;
 
 luc:rehabilitating_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
-    skos:changeNote "Changed notation at v0.4.0" ;
+    skos:changeNote "Changed notation at v0.4.0"@en ;
     skos:definition "Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.8.1" ;
@@ -842,11 +842,10 @@ luc:smallholder_farm_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 8 ha and up to 20 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.3" ;
     skos:prefLabel "Smallholder farm – large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#CFC23A" .
 
 luc:smallholder_farm_medium a skos:Concept ;
@@ -854,11 +853,10 @@ luc:smallholder_farm_medium a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.2" ;
     skos:prefLabel "Smallholder farm – medium"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#BBAF24" .
 
 luc:smallholder_farm_small a skos:Concept ;
@@ -866,11 +864,10 @@ luc:smallholder_farm_small a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.1" ;
     skos:prefLabel "Smallholder farm – small"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#A59B01" .
 
 luc:smallholder_farm_very_large a skos:Concept ;
@@ -878,11 +875,10 @@ luc:smallholder_farm_very_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.4" ;
     skos:prefLabel "Smallholder farm – very large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#E5D64F" .
 
 luc:solar_electricity_generation a skos:Concept ;
@@ -981,7 +977,7 @@ luc:unused_land a skos:Concept ;
 
 luc:vacant_land a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
-    skos:changeNote "Notation changed from 3.9.1 to 3.9.3 at v0.4.0" ;
+    skos:changeNote "Notation changed from 3.9.1 to 3.9.3 at v0.4.0"@en ;
     skos:definition "Derelict land and developed land that is idle."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.9.3" ;
@@ -1255,7 +1251,7 @@ luc:smallholder_farm a skos:Concept ;
     skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
         "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."@en ;
     skos:usageNote "As a subclass of 2.0.0, commodities and management practices may still be recorded."@en,
-        "Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles. Use a tertiary class where the land area is known; use 2.9.0 where it is not."@en,
+        "Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles; it is not the area of a title or parcel, so fragmentation statistics based on titles or parcels will count differently. The size classes are relative to other smallholder farms. Use a tertiary class where the land area is known; use 2.9.0 where it is not."@en,
         "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area greater than 2 ha and up to 40 ha. Properties exceeding 40 ha are not smallholder farms, even with lifestyle NDVR codes; classify them under 2.2.2, 2.2.3 or another class 2 use."@en ;
     lu:colour "#E5D64F" .
 

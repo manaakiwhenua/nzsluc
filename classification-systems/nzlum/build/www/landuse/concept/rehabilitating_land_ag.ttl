@@ -29,7 +29,8 @@ luc:rehabilitating_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
     skos:changeNote "Changed notation at v0.4.0" ;
     skos:definition "Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.8.1" ;
     skos:prefLabel "Rehabilitating land"@en ;
     foaf:isPrimaryTopicOf luc:rehabilitating_land_ag.html .

@@ -14,6 +14,7 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>3.1.1</skos:notation>
     <skos:prefLabel xml:lang="en">High-density residential</skos:prefLabel>

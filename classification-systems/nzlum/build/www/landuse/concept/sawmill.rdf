@@ -12,7 +12,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/sawmill">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
     <skos:definition xml:lang="en">An area with special improvements for the processing (milling and curing) of raw timber, wood products, and by-products.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.4</skos:notation>
     <skos:prefLabel xml:lang="en">Sawmill</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

@@ -15,7 +15,9 @@
     <skos:changeNote xml:lang="en">A prior definition of this classes treated deer, goats, and horses as extensive by definition; it is now recogised that such systems can also be intensive.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/66"/>
     <skos:definition xml:lang="en">Non-milking platform grazing land with higher inputs (e.g. fertiliser), higher likelihood of irrigation, and higher stocking rates; typically on flat or rolling terrain.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.2.2</skos:notation>
     <skos:prefLabel xml:lang="en">Intensive dry stock</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Land used for high-intensity dry-stock grazing may include rotations for arable or winter forage crops, as well as grazing of non-lactating (dry) dairy cattle, beef cattle, sheep, and cattle breeding.</skos:scopeNote>

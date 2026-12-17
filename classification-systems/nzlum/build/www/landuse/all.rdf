@@ -1812,7 +1812,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
         <skos:definition xml:lang="en">Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/medium_density_residential"/>
@@ -1865,7 +1867,9 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
         <skos:definition xml:lang="en">Land used for providing essential services and facilities to support the local community.</skos:definition>
         <skos:example xml:lang="en">Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.2.3</skos:notation>
         <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
         <lu:colour>#E09962</lu:colour>
@@ -1995,7 +1999,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/plantation_forests">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
         <skos:definition xml:lang="en">Land on which plantations of trees or shrubs (native or exotic species) have been established (i.e. planted) for production, or environmental and resource protection purposes, including carbon forestry.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/exotic_plantation_forestry"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_plantation_forestry"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/other_production_plantations"/>
@@ -2028,7 +2034,9 @@
     <skos:broader>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment">
         <skos:definition xml:lang="en">Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
@@ -2054,7 +2062,9 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
         <skos:definition xml:lang="en">Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures.</skos:definition>
         <skos:example xml:lang="en">Sports centres, gyms, swimming pools, indoor arenas.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.2.2</skos:notation>
         <skos:prefLabel xml:lang="en">Indoor recreation</skos:prefLabel>
         <lu:colour>#958273</lu:colour>
@@ -2065,7 +2075,9 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
         <skos:definition xml:lang="en">Land areas dedicated to leisure activities conducted in natural or semi-natural settings, typically with considerable unsealed vegetated areas.</skos:definition>
         <skos:example xml:lang="en">Parks, trails, sportsgrounds, camping grounds, zoos, botanic gardens, recreational reserves.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.2.1</skos:notation>
         <skos:prefLabel xml:lang="en">Outdoor recreation</skos:prefLabel>
         <skos:scopeNote xml:lang="en">Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1.</skos:scopeNote>
@@ -2098,6 +2110,7 @@
         <skos:changeNote xml:lang="en">Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0).</skos:changeNote>
         <skos:definition xml:lang="en">A rural property larger than a rural residential property (&gt; 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>2.9.0</skos:notation>
         <skos:prefLabel xml:lang="en">Smallholder farm</skos:prefLabel>
         <skos:scopeNote xml:lang="en">Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management.</skos:scopeNote>
@@ -2109,12 +2122,11 @@
     </skos:broader>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 8 ha and up to 20 ha.</skos:definition>
     <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.3</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – large</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#CFC23A</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_medium">
@@ -2122,12 +2134,11 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha.</skos:definition>
     <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.2</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – medium</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#BBAF24</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_small">
@@ -2135,12 +2146,11 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha.</skos:definition>
     <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.1</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – small</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#A59B01</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_very_large">
@@ -2148,12 +2158,11 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha.</skos:definition>
     <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.4</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – very large</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#E5D64F</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/transport_communication">
@@ -2166,7 +2175,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/airports_aerodromes">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/transport"/>
         <skos:definition xml:lang="en">Locations from which aircraft flight operations take place, including areas used for the accommodation of aircraft and coordination of air cargo or passengers (including heliports).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.6.1</skos:notation>
         <skos:prefLabel xml:lang="en">Airports/aerodromes</skos:prefLabel>
       </skos:Concept>
@@ -2178,7 +2189,9 @@
         <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/69"/>
         <skos:definition xml:lang="en">Navigation and communication infrastructure.</skos:definition>
         <skos:example xml:lang="en">Radar stations, beacons, lighthouses, TV and radio transmission towers.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.5.8</skos:notation>
         <skos:prefLabel xml:lang="en">Navigation and communication</skos:prefLabel>
       </skos:Concept>
@@ -2189,7 +2202,9 @@
         <skos:definition xml:lang="en">Harbour locations where ships dock to transfer people or cargo, including terrestrial parts and designated marine areas that are specifically designated and controlled for activities associated with the port.</skos:definition>
         <skos:example xml:lang="en">Harbours, navigational channels.</skos:example>
         <skos:example xml:lang="en">Ports, docks, and wharves.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.6.4</skos:notation>
         <skos:prefLabel xml:lang="en">Ports and water transport</skos:prefLabel>
         <skos:usageNote xml:lang="en">The water attribute can be used to differentiate the terrestrial and marine parts of the same facility.</skos:usageNote>
@@ -2199,7 +2214,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/railways">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/transport"/>
         <skos:definition xml:lang="en">Permanent rail transport tracks and associated infrastructure, including stations and terminals; includes the full rail corridor required for safety clearance.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.6.3</skos:notation>
         <skos:prefLabel xml:lang="en">Railways</skos:prefLabel>
       </skos:Concept>
@@ -2208,7 +2225,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/roads">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/transport"/>
         <skos:definition xml:lang="en">The full roading corridor, including sealed road areas and unsealed roadside strips.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.6.2</skos:notation>
         <skos:prefLabel xml:lang="en">Roads</skos:prefLabel>
       </skos:Concept>
@@ -3432,6 +3451,7 @@
         <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/36"/>
         <skos:definition xml:lang="en">As a subclass of Production agriculture and plantations, land must recently have been used for agriculture or plantations.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/abandoned_land_ag"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/degraded_land_ag"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>
@@ -3444,6 +3464,7 @@
     </skos:broader>
     <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Land where a previous pattern of agriculture may be observed but that is not currently under production, but not due to physical land degradation.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0">
         <dct:isVersionOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum"/>
@@ -3456,6 +3477,7 @@
         <adms:status rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/status/published"/>
       </skos:ConceptScheme>
     </skos:inScheme>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.8.2</skos:notation>
     <skos:prefLabel xml:lang="en">Abandoned land</skos:prefLabel>
   </skos:Concept>
@@ -3464,7 +3486,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
         <skos:definition xml:lang="en">Land uses dedicated to production, processing, and industrial activities, contributing to the production of goods and materials for commercial purposes.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/abattoirs"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/farm_buildings_infrastructure"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/food_processing_factory"/>
@@ -3477,7 +3501,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Areas with specialised improvements for the slaughter of stock and the preparation of meat for the wholesale market.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.6</skos:notation>
     <skos:prefLabel xml:lang="en">Abattoirs</skos:prefLabel>
   </skos:Concept>
@@ -3486,7 +3512,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
         <skos:definition xml:lang="en">Intensive forms of non-pastoral animal production, livestock production facilities, or animal-holding yards.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/aquaculture"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/horse_studs"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_containment"/>
@@ -3500,7 +3528,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Controlled cultivation of aquatic organisms (e.g. fish, molluscs, algae) in natural or artificial environments, typically for food production, but also for stock feeds, pharmaceutical uses, biofuels, etc.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.6.5</skos:notation>
     <skos:prefLabel xml:lang="en">Aquaculture</skos:prefLabel>
   </skos:Concept>
@@ -3511,7 +3541,9 @@
         <skos:changeNote xml:lang="en">The explicit five year periodicity was added in v0.4.0.</skos:changeNote>
         <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/65"/>
         <skos:definition xml:lang="en">This class includes agricultural practices characterised by the cultivation of crops with rapid turnover cycles and seasonal planting patterns, typically optimised for efficient land use and high-yield production.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_cropping"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_mixed_livestock_cropping"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/seasonal_flowers_bulbs_turf"/>
@@ -3526,7 +3558,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Predominantly grain, seed, or fodder crops (and over time may include vegetable rotations). May be used for dairy support.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.3.1</skos:notation>
     <skos:prefLabel xml:lang="en">Arable cropping</skos:prefLabel>
     <skos:usageNote xml:lang="en">The specific commodity or commodities should be noted if known.</skos:usageNote>
@@ -3534,7 +3568,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/arable_mixed_livestock_cropping">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
     <skos:definition xml:lang="en">Predominantly grain, seed, or fodder crops; over time it may include short-term (c. 1–3 years) pasture and livestock rotations, and/or vegetable rotations. Pasture and livestock rotations may occur less than 50% of the time..</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.3.2</skos:notation>
     <skos:prefLabel xml:lang="en">Arable and mixed livestock cropping</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes maize, barley, wheat, peas, other grain and seed crops, and fodder crops. May be used for dairy support (which should be recorded as a management practice, if this is known).</skos:scopeNote>
@@ -3545,7 +3581,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
         <skos:definition xml:lang="en">This land-use type includes areas that are currently unused or undergoing a transition from one land use to another, but in this case with a clear transition towards or within other concepts under the built environment.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/brownfield_development"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/greenfield_development"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_land"/>
@@ -3556,7 +3594,9 @@
     </skos:broader>
     <skos:changeNote>Notation changed from 3.9.3 to 3.9.1 at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Areas of active redevelopment of previously developed (often industrial) land that may be abandoned, contaminated, or under-utilised, to rehabilitate and repurpose sites for new urban activities.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.1</skos:notation>
     <skos:prefLabel xml:lang="en">Brownfield development</skos:prefLabel>
     <skos:scopeNote xml:lang="en">May include residential areas undergoing infill development that increase housing density.</skos:scopeNote>
@@ -3566,7 +3606,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
         <skos:definition xml:lang="en">This class includes land that is subject to relatively low levels of intervention or that is largely unused in the context of prime use or use for resource protection. This land may be covered with indigenous or exotic plant species. It includes land where the structure of the native vegetation generally remains intact despite deliberate use, although the floristics of the vegetation may have changed markedly (e.g. grazing on native tussock land).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/carbon_forest_retained"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/customary_use"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/defence_land_natural_areas"/>
@@ -3582,20 +3624,26 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Retained (non-planted) indigenous vegetation set aside for carbon credits.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.8</skos:notation>
     <skos:prefLabel xml:lang="en">Carbon forest</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
     <skos:definition xml:lang="en">Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/entertainment">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:definition xml:lang="en">Land areas and facilities offering leisure and recreational activities for public enjoyment.</skos:definition>
         <skos:example xml:lang="en">Cinemas, theatres, amusement parks, casinos, concert venues.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.3.4</skos:notation>
         <skos:prefLabel xml:lang="en">Entertainment</skos:prefLabel>
       </skos:Concept>
@@ -3605,6 +3653,7 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:definition xml:lang="en">Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury.</skos:definition>
         <skos:example xml:lang="en">Hospitals, specialist clinics, physiotherapists, medical offices, laboratories</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
         <skos:notation>3.3.5</skos:notation>
         <skos:prefLabel xml:lang="en">Healthcare</skos:prefLabel>
@@ -3615,7 +3664,9 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:definition xml:lang="en">Land and buildings providing accommodation, food, and beverage services to the public.</skos:definition>
         <skos:example xml:lang="en">Hotels, motels, resorts, bed and breakfast establishments, restaurants, bars, nightclubs.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.3.3</skos:notation>
         <skos:prefLabel xml:lang="en">Hospitality</skos:prefLabel>
       </skos:Concept>
@@ -3625,7 +3676,9 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:definition xml:lang="en">Land and buildings primarily used for administrative, professional, or managerial activities.</skos:definition>
         <skos:example xml:lang="en">Corporate offices, professional services, banks, government buildings, business parks, coworking spaces.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.3.2</skos:notation>
         <skos:prefLabel xml:lang="en">Office</skos:prefLabel>
       </skos:Concept>
@@ -3635,7 +3688,9 @@
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:definition xml:lang="en">Areas used for the sale of goods and services directly to consumers.</skos:definition>
         <skos:example xml:lang="en">Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.3.1</skos:notation>
         <skos:prefLabel xml:lang="en">Retail</skos:prefLabel>
       </skos:Concept>
@@ -3644,7 +3699,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/transportation_warehousing_commercial">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
         <skos:definition xml:lang="en">Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>3.3.6</skos:notation>
         <skos:prefLabel xml:lang="en">Transportation &amp; warehousing</skos:prefLabel>
         <skos:scopeNote xml:lang="en">Excludes airports, ports, roads, and train stations (captured under 3.6.0)</skos:scopeNote>
@@ -3657,12 +3714,16 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation">
     <skos:definition xml:lang="en">Land that has a relatively low level of human intervention. The land may be formally reserved by government for conservation purposes, or conserved through other legal or administrative arrangements. Areas may have multiple uses but nature conservation is a central consideration. (Some land may be unused because of a deliberate decision of the government or landowner, or due to circumstances).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
         <skos:definition xml:lang="en">Conservation classes are for purposes other than biodiversity protecton.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_heritage"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_cultural_heritage"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_heritage"/>
@@ -3676,7 +3737,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/conservation"/>
         <skos:definition xml:lang="en">Nature conservation classes are determined by the classification scheme adopted for the Protected Areas Network of New Zealand (PAN-NZ).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/habitat_or_species_management"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/national_park"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_feature_protection"/>
@@ -3694,6 +3757,7 @@
         <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/36"/>
         <skos:definition xml:lang="en">Land unused for rural production and urban development, without particular conservation instruments, and without any apparent built structure; or land that is transitioning towards a vacant and considerably natural state.</skos:definition>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/rehabilitating_land"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/unused_land"/>
         <skos:notation>1.4.0</skos:notation>
@@ -3713,14 +3777,18 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_heritage">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
     <skos:definition xml:lang="en">Cultural heritage areas (e.g. historical mining sites, selected DOC 'iconic sites', Toru Whenua and other cultural landmarks).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.2.2</skos:notation>
     <skos:prefLabel xml:lang="en">Cultural heritage</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/customary_use">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
     <skos:definition xml:lang="en">Natural environments associated with traditional and sustainable Indigenous food-gathering practices (mahinga kai).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.5</skos:notation>
     <skos:prefLabel xml:lang="en">Customary use</skos:prefLabel>
     <skos:scopeNote xml:lang="en">This may include land zoned for Māori purposes, and should only describe contemporary, not historical, use.</skos:scopeNote>
@@ -3731,7 +3799,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/grazing_modified_pasture_systems">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
         <skos:definition xml:lang="en">Grazing pasture and/or forage systems based on significant active modification or replacement of the natural vegetation.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/dairy"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/extensive_dry_stock"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_dry_stock"/>
@@ -3744,7 +3814,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Land on which milking cows (or other stock, such as goats or sheep) are grazed during the milking season, where dairy is the primary purpose of the land.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.2.1</skos:notation>
     <skos:prefLabel xml:lang="en">Dairy</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Dairy production systems can include rotations of grazed forage crops and maize for silage, and dry-stock grazing, but this class should only be used where dairy is the primary purpose of the land.</skos:scopeNote>
@@ -3756,7 +3828,9 @@
     <skos:definition xml:lang="en">Natural areas allocated to field training, weapons testing, and other field defence uses, predominantly in rural areas.</skos:definition>
     <skos:example xml:lang="en">Kaipara Air Weapons Range</skos:example>
     <skos:example xml:lang="en">Waiouru Military Camp</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.6</skos:notation>
     <skos:prefLabel xml:lang="en">Defence land</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Areas associated with buildings or more built environments on defence land are captured under an urban class.</skos:scopeNote>
@@ -3767,6 +3841,7 @@
     <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Unused land that is degraded through erosion or flood events that is not being rehabilitated.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.8.3</skos:notation>
     <skos:prefLabel xml:lang="en">Degraded land</skos:prefLabel>
     <skos:usageNote xml:lang="en">Can include contaminated land.</skos:usageNote>
@@ -3776,7 +3851,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
         <skos:definition xml:lang="en">Built water features associated with agricultural use.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/effluent_pond"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stock_water"/>
@@ -3788,7 +3865,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Effluent ponds typically associated with dairying.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.7.2</skos:notation>
     <skos:prefLabel xml:lang="en">Effluent pond</skos:prefLabel>
   </skos:Concept>
@@ -3799,7 +3878,9 @@
         <skos:changeNote xml:lang="en">Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0.</skos:changeNote>
         <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/69"/>
         <skos:definition xml:lang="en">Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/electricity_substations_transmission"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/fuel_powered_electricity_generation"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/gas_treatment_storage_transmission"/>
@@ -3815,14 +3896,18 @@
     </skos:broader>
     <skos:definition xml:lang="en">Facilities and infrastructure associated with distribution and transmission of electrical power.</skos:definition>
     <skos:example xml:lang="en">Substations, transformers, high-voltage transmission towers.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.5</skos:notation>
     <skos:prefLabel xml:lang="en">Electricity substations and transmission</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/environmental_infrastructure_protection">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
     <skos:definition xml:lang="en">Land, usually under vegetative cover, used for non-production or environmental purposes (e.g. prevention of land degradation, windbreaks, shade, shelter). Includes land with a primary purpose of flood management (e.g. stop banks, spillways).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.7</skos:notation>
     <skos:prefLabel xml:lang="en">Environmental &amp; infrastructure protection</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Land planted for environmental and infrastructure protection should be captured under 2.1.4.</skos:scopeNote>
@@ -3833,7 +3918,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/mining">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
         <skos:definition xml:lang="en">Mining and extractive industries (including salt extraction from evaporation basins).</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/evaporation_basins"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/extractive_industry_not_in_use"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mines"/>
@@ -3846,7 +3933,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Basins and associated facilities used for evaporation of water from irrigation drainage or (predominantly) salt extraction.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.4</skos:notation>
     <skos:prefLabel xml:lang="en">Evaporation basins</skos:prefLabel>
   </skos:Concept>
@@ -3854,7 +3943,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/plantation_forests"/>
     <skos:changeNote xml:lang="en">Consideration of carbon sequestration and carbon credits were added in NZLUM v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (exotic species).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.1.1</skos:notation>
     <skos:prefLabel xml:lang="en">Exotic plantation forestry</skos:prefLabel>
     <skos:usageNote xml:lang="en">Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species.</skos:usageNote>
@@ -3863,7 +3954,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/extensive_dry_stock">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/grazing_modified_pasture_systems"/>
     <skos:definition xml:lang="en">Grazing on modified pastures with relatively fewer inputs, lower likelihood of irrigation, and lower stocking rates; more likely on hill, hard-hill, or high-country terrain.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.2.3</skos:notation>
     <skos:prefLabel xml:lang="en">Extensive dry stock</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Arable or winter forage crops are unlikely to be common rotations in this land-use category</skos:scopeNote>
@@ -3875,7 +3968,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/extractive_industry_not_in_use">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
     <skos:definition xml:lang="en">Land undergoing rehabilitation after mining activities, and unmined land within a mining permit.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.5</skos:notation>
     <skos:prefLabel xml:lang="en">Extractive industry not in use</skos:prefLabel>
   </skos:Concept>
@@ -3883,7 +3978,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
     <skos:definition xml:lang="en">An area with buildings, sheds, and other infrastructure associated with farm enterprises supporting agricultural operations.</skos:definition>
     <skos:example xml:lang="en">Barns, silos, storage sheds, and irrigation systems.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.5</skos:notation>
     <skos:prefLabel xml:lang="en">Farm buildings/infrastructure</skos:prefLabel>
     <skos:scopeNote xml:lang="en">If it is possible to discriminate a domestic area from a farm, the house and adjoining non-productive land should be classified as 3.1.4 Rural residential.</skos:scopeNote>
@@ -3892,14 +3989,18 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
     <skos:definition xml:lang="en">An area where the principal use is food processing, packaging, and preservation. The building is most likely to be purpose built and may have extensive plant and equipment included.</skos:definition>
     <skos:example>Cannery; milk production plant.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.2</skos:notation>
     <skos:prefLabel xml:lang="en">Food processing factory</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/fuel_powered_electricity_generation">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
     <skos:definition xml:lang="en">Facilities that produce electricity by burning fossil fuels such as coal, oil, and natural gas.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.1</skos:notation>
     <skos:prefLabel xml:lang="en">Fuel powered electricity generation</skos:prefLabel>
   </skos:Concept>
@@ -3907,14 +4008,18 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
     <skos:definition xml:lang="en">Facilities and infrastructure for processing, storage, and transport of natural gas.</skos:definition>
     <skos:example xml:lang="en">Treatment plants, storage facilities, pipelines.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.6</skos:notation>
     <skos:prefLabel xml:lang="en">Gas treatment, storage, and transmission</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/general_purpose_factory">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
     <skos:definition xml:lang="en">An area used for manufacturing, assembly, or repairs of various products.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.1</skos:notation>
     <skos:prefLabel xml:lang="en">General purpose factory</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes some specialised or purpose-built machinery and equipment for mass production across multiple industries.</skos:scopeNote>
@@ -3924,7 +4029,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_horticulture">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
         <skos:definition xml:lang="en">Intensive forms of plant production, often with special-purpose improvements used for horticultural production.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/glasshouses_shadehouses"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_nurseries"/>
         <skos:notation>2.5.0</skos:notation>
@@ -3935,7 +4042,9 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Controlled-environment structures for protected cultivation of plants, including vegetable and floriculture production.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.5.2</skos:notation>
     <skos:prefLabel xml:lang="en">Glasshouses/shadehouses</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Glasshouses provide a transparent enclosure, typically made of glass or plastic, allowing natural sunlight to penetrate while shielding plants from adverse weather conditions. Shadehouses utilise shade cloth or netting to regulate light exposure and temperature levels. These structures enable year-round production of a wide variety of crops, including vegetables, herbs, flowers, and ornamental plants.</skos:scopeNote>
@@ -3943,7 +4052,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/grazing_native_vegetation">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
     <skos:definition xml:lang="en">Land uses based on grazing by domestic stock on native vegetation where there has been limited or no deliberate attempt at pasture modification (e.g. native tussock grazing). Some change in species composition may have occurred.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.3</skos:notation>
     <skos:prefLabel xml:lang="en">Grazing native vegetation</skos:prefLabel>
     <skos:usageNote xml:lang="en">This is probably limited to South Island high-country farms. Verification (e.g. assessment of vegetation on grazed land) to assess the extent of modification is required. ALUM specifies this class when there is greater than 50% dominant native species, although this criterion needs to be confirmed as being appropriate in a New Zealand context.</skos:usageNote>
@@ -3951,14 +4062,18 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/greenfield_development">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban"/>
     <skos:definition xml:lang="en">Previously undeveloped or agricultural land zoned for or undergoing new construction projects or urban expansion, involving conversion of rural or natural areas into built uses.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.2</skos:notation>
     <skos:prefLabel xml:lang="en">Greenfield development</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/ground_water">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
     <skos:definition xml:lang="en">An area managed as an aquifer recharge zone.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.2</skos:notation>
     <skos:prefLabel xml:lang="en">Ground water</skos:prefLabel>
   </skos:Concept>
@@ -3966,7 +4081,9 @@
     <dct:source xml:lang="en">IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area.</dct:source>
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Protected area managed mainly for conservation through management intervention. An area of land or sea subject to active intervention for management purposes to ensure the maintenance of habitats or to meet the requirements of specific species. This may include areas on private land.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.5</skos:notation>
     <skos:prefLabel xml:lang="en">Habitat or species management area</skos:prefLabel>
     <lu:colour>#C9CAE3</lu:colour>
@@ -3974,6 +4091,7 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/high_density_residential">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
     <skos:definition xml:lang="en">Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>3.1.1</skos:notation>
     <skos:prefLabel xml:lang="en">High-density residential</skos:prefLabel>
@@ -3982,7 +4100,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/horse_studs">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production"/>
     <skos:definition xml:lang="en">Establishments focused on the breeding and raising of horses.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.6.4</skos:notation>
     <skos:prefLabel xml:lang="en">Horse studs</skos:prefLabel>
     <skos:usageNote xml:lang="en">Applies to the intensive part of horse studs; relatively more extensive and pastoral aspects are not included.</skos:usageNote>
@@ -3990,7 +4110,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/hydroelectricity_generation">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
     <skos:definition xml:lang="en">Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.2</skos:notation>
     <skos:prefLabel xml:lang="en">Hydroelectricity generation</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes canals and other water conveyance infrastructure associated with hydroelectricity generation.</skos:scopeNote>
@@ -3998,7 +4120,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/indigenous_cultural_heritage">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
     <skos:definition xml:lang="en">Indigenous cultural heritage sites and areas (e.g. historical pā sites, New Zealand land wars sites, and other indigenous heritage sites).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.2.1</skos:notation>
     <skos:prefLabel xml:lang="en">Indigenous cultural heritage</skos:prefLabel>
   </skos:Concept>
@@ -4006,7 +4130,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/plantation_forests"/>
     <skos:changeNote xml:lang="en">Consideration of carbon sequestration and carbon credits were added in NZLUM v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (native species).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.1.2</skos:notation>
     <skos:prefLabel xml:lang="en">Indigenous plantation forestry</skos:prefLabel>
     <skos:usageNote xml:lang="en">Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species.</skos:usageNote>
@@ -4015,7 +4141,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_containment">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production"/>
     <skos:definition xml:lang="en">Facilities or systems designed to confine and manage animals, including feed lots, pens, dairy sheds and yards, and herd homes, where animals are raised intensively for meat production or other purposes.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.6.1</skos:notation>
     <skos:prefLabel xml:lang="en">Intensive animal containment</skos:prefLabel>
   </skos:Concept>
@@ -4024,7 +4152,9 @@
     <skos:changeNote xml:lang="en">A prior definition of this classes treated deer, goats, and horses as extensive by definition; it is now recogised that such systems can also be intensive.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/66"/>
     <skos:definition xml:lang="en">Non-milking platform grazing land with higher inputs (e.g. fertiliser), higher likelihood of irrigation, and higher stocking rates; typically on flat or rolling terrain.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.2.2</skos:notation>
     <skos:prefLabel xml:lang="en">Intensive dry stock</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Land used for high-intensity dry-stock grazing may include rotations for arable or winter forage crops, as well as grazing of non-lactating (dry) dairy cattle, beef cattle, sheep, and cattle breeding.</skos:scopeNote>
@@ -4034,7 +4164,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/irrigation_reservoirs_canals">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture"/>
     <skos:definition xml:lang="en">Land used for water storage, management, or distribution intended for agricultural purposes; areas allocated for irrigation for agricultural purposes.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.7.5</skos:notation>
     <skos:prefLabel xml:lang="en">Irrigation reservoirs and canals</skos:prefLabel>
   </skos:Concept>
@@ -4043,7 +4175,9 @@
     <skos:broader>
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations">
         <skos:definition xml:lang="en">Land used principally for primary production, where native vegetation has largely been replaced by introduced species through clearing, the sowing of new species, the application of fertilisers, or the dominance of volunteer species. Includes plantation forests, pasture production for stock, cropping and fodder production, and horticultural production.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/grazing_modified_pasture_systems"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_horticulture"/>
@@ -4081,7 +4215,9 @@
         <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
         <skos:definition xml:lang="en">Land cleared of vegetation where the current proposed land use is unknown.</skos:definition>
         <skos:example xml:lang="en">Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown.</skos:example>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:notation>2.8.4</skos:notation>
         <skos:prefLabel xml:lang="en">No defined use</skos:prefLabel>
       </skos:Concept>
@@ -4131,7 +4267,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
         <skos:definition xml:lang="en">Land uses dedicated to managing and processing waste materials (solid waste, wastewater, stormwater), primarily associated with industrial and urban activities, to mitigate environmental impacts and protect public health.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/landfills"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/municipal_wastewater"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management"/>
@@ -4144,7 +4282,9 @@
     </skos:broader>
     <skos:definition xml:lang="en">Designated areas for disposal of solid waste, where waste materials are deposited, compacted, and covered to reduce contamination and control emissions.</skos:definition>
     <skos:example>Landfills designed to receive inert construction materials.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.8.1</skos:notation>
     <skos:prefLabel xml:lang="en">Landfills</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes all class 1 to 5 landfills</skos:scopeNote>
@@ -4153,6 +4293,7 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/low_density_residential">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
     <skos:definition xml:lang="en">Residential properties within urban boundaries that fall within large-lot or low-density residential zones and are often single-family, one- to two- storey houses with yards and landscaping and lower population density.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>3.1.3</skos:notation>
     <skos:prefLabel xml:lang="en">Low-density residential</skos:prefLabel>
@@ -4162,7 +4303,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
     <skos:definition xml:lang="en">An area with large-scale industrial use and significant infrastructure .</skos:definition>
     <skos:example xml:lang="en">Car plant, paper mill.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.3</skos:notation>
     <skos:prefLabel xml:lang="en">Major industrial complex</skos:prefLabel>
   </skos:Concept>
@@ -4170,6 +4313,7 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
     <skos:definition xml:lang="en">Areas featuring a moderate concentration of housing units per unit of land area, often in suburban or semi-urban settings.</skos:definition>
     <skos:example xml:lang="en">Townhouses, terraced housing, low-rise apartments.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>3.1.2</skos:notation>
     <skos:prefLabel xml:lang="en">Medium-density residential</skos:prefLabel>
@@ -4179,14 +4323,18 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/mines">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
     <skos:definition xml:lang="en">Land from which minerals, precious stones or coal is being extracted, including open-cut and deep-shaft mines.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.1</skos:notation>
     <skos:prefLabel xml:lang="en">Mines</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/municipal_wastewater">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal"/>
     <skos:definition xml:lang="en">Wastewater generated from residential, commercial, and industrial activities within urban areas requiring treatment before discharge or reuse; includes municipal wastewater ponds and sewerage pipelines.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.8.3</skos:notation>
     <skos:prefLabel xml:lang="en">Municipal wastewater</skos:prefLabel>
   </skos:Concept>
@@ -4200,7 +4348,9 @@
   b) exclude exploitation or occupation detrimental to the purposes of designation of the area; and
 
   c) provide a foundation for spiritual, scientific, educational, recreational and visitor opportunities, all of which must be environmentally and culturally compatible.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.3</skos:notation>
     <skos:prefLabel xml:lang="en">National Park</skos:prefLabel>
     <lu:colour>#7C76B6</lu:colour>
@@ -4209,7 +4359,9 @@
     <dct:source xml:lang="en">IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature.</dct:source>
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Protected area managed for conservation of specific natural features. An area containing one or more specific natural or cultural features that are of outstanding value because of their inherent rarity, representative or aesthetic qualities, or cultural significance.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.4</skos:notation>
     <skos:prefLabel xml:lang="en">Natural feature protection</skos:prefLabel>
     <lu:colour>#A39FCB</lu:colour>
@@ -4217,14 +4369,18 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/natural_heritage">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/cultural_natural_heritage"/>
     <skos:definition xml:lang="en">Protected areas for the conservation of specific natural features and landscapes (e.g. UNESCO Global Geoparks).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.2.3</skos:notation>
     <skos:prefLabel xml:lang="en">Natural heritage</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/other_conserved_area">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Land under forms of nature conservation protection that fall outside the scope of the CAPAD classification. This includes heritage agreements, voluntary conservation arrangements, registered property agreements, and recreation areas with primarily native cover .</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.7</skos:notation>
     <skos:prefLabel xml:lang="en">Other conserved area</skos:prefLabel>
     <skos:scopeNote>If the recreation area is primarily cleared or non-native cover assign to 3.2.1 ‘Outdoor recreation’</skos:scopeNote>
@@ -4235,7 +4391,9 @@
       <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/perennial_horticulture">
         <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/production_agriculture_plantations"/>
         <skos:definition xml:lang="en">Crop plants living for more than 2 years that are intensively cultivated, usually involving a relatively high degree of nutrient, weed, and moisture control.</skos:definition>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
         <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/other_perennial_horticulture"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/tree_crops"/>
         <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vine_fruits"/>
@@ -4247,14 +4405,18 @@
       </skos:Concept>
     </skos:broader>
     <skos:definition xml:lang="en">Perennial plants beyond tree crops and vine fruits, such as berries (e.g. strawberries, blueberries), perennial herbs (e.g. lavender, rosemary), and ornamental perennials (e.g. roses, lilies).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.4.3</skos:notation>
     <skos:prefLabel xml:lang="en">Other perennial horticulture</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/other_production_plantations">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/plantation_forests"/>
     <skos:definition xml:lang="en">An area managed for non-pulpwood production, including oil, wildflowers, and honey plantations.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.1.3</skos:notation>
     <skos:prefLabel xml:lang="en">Other production uses</skos:prefLabel>
     <skos:usageNote xml:lang="en">The specific commodity or commodities should be noted if known.</skos:usageNote>
@@ -4262,21 +4424,27 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/piggeries">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production"/>
     <skos:definition xml:lang="en">Facilities designed for the intensive rearing of pigs.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.6.3</skos:notation>
     <skos:prefLabel xml:lang="en">Piggeries</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/planted_environmental_infrastructure_protection">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/plantation_forests"/>
     <skos:definition xml:lang="en">An area managed for environmental and indirect production uses (e.g. prevention of land degradation, windbreaks, shade, and shelter) where trees or shrubs have been planted.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.1.4</skos:notation>
     <skos:prefLabel xml:lang="en">Planted environmental &amp; infrastructure protection</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/poultry_farms">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_animal_production"/>
     <skos:definition xml:lang="en">Specialised dacilities dedicated to the intensive production of domestic fowl (e.g. chickens, turkeys, ducks, geese) for meat or egg production.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.6.2</skos:notation>
     <skos:prefLabel xml:lang="en">Poultry farms</skos:prefLabel>
   </skos:Concept>
@@ -4284,14 +4452,18 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
     <skos:changeNote xml:lang="en">The definition of this class was clarified in NZLUM v0.4.0 by explicitly referring to non-plantation native forests.</skos:changeNote>
     <skos:definition xml:lang="en">Commercial production from retained (non-plantation) native forests and related activities on public and private land (e.g. selective native timber production without clearfelling, and other non-sawlong, non-pulpwood, native forest products including oil, wildflowers, firewood, fenceposts, and mānuka/kānuka honey).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.4</skos:notation>
     <skos:prefLabel xml:lang="en">Production from indigenous vegetation</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/production_nurseries">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/intensive_horticulture"/>
     <skos:definition xml:lang="en">Specialised intensive horticultural facilities dedicated to propagating and growing plants for commercial purposes (outdoor or under cover).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.5.1</skos:notation>
     <skos:prefLabel xml:lang="en">Production nurseries</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Nurseries may be outdoor (exposed) or under cover. Production nurseries may employ advanced techniques such as grafting, tissue culture, and controlled environment systems to optimise plant growth and quality.</skos:scopeNote>
@@ -4301,7 +4473,9 @@
     <dct:source xml:lang="en">IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape.</dct:source>
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Protected area managed mainly for landscape conservation and recreation. An area of land where the interaction of people and nature over time has produced a distinct character with significant aesthetic, cultural or ecological value, and often high biodiversity.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.6</skos:notation>
     <skos:prefLabel xml:lang="en">Protected landscape</skos:prefLabel>
     <lu:colour>#E9E8F2</lu:colour>
@@ -4309,6 +4483,7 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
     <skos:definition xml:lang="en">Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/indoor_recreation"/>
@@ -4320,7 +4495,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/quarries">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
     <skos:definition xml:lang="en">Land from which stone, gravel, clay, slate, sand, soil, rock, or other construction materials are being extracted.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.2</skos:notation>
     <skos:prefLabel xml:lang="en">Quarries</skos:prefLabel>
   </skos:Concept>
@@ -4329,6 +4506,7 @@
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/36"/>
     <skos:definition xml:lang="en">Degraded land (e.g. due to erosion or flood damage) that is being actively rehabilitated through planting with indigenous or exotic species to return land to a natural state.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.4.1</skos:notation>
     <skos:prefLabel xml:lang="en">Rehabilitating land</skos:prefLabel>
     <skos:scopeNote xml:lang="en">This may include riparian plantings.</skos:scopeNote>
@@ -4338,6 +4516,7 @@
     <skos:changeNote>Changed notation at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.8.1</skos:notation>
     <skos:prefLabel xml:lang="en">Rehabilitating land</skos:prefLabel>
   </skos:Concept>
@@ -4345,7 +4524,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
     <skos:definition xml:lang="en">Residential properties with low-intensity (non-commercial) land management practices on land in rural or peri-urban areas.</skos:definition>
     <skos:historyNote xml:lang="en">In land fragmentation analyses, parcels greater than 2 ha in size (with or without a dwelling) have been considered non-residential. The term lifestyle is disfavoured in this context, as it is not a landuse but rather it indicates that some form of primary production does occur but that it is not the resident's primary source of income. Thus the term 'lifestyle' reflects a motivation for a particular land use, but is not itself a useful land use.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.1.4</skos:notation>
     <skos:prefLabel xml:lang="en">Rural residential</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Typically featuring larger parcel sizes amidst agricultural or natural surroundings. Concordant with the ‘Rural lifestyle zone’ from the Zone Framework Standard.</skos:scopeNote>
@@ -4356,14 +4537,18 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/sawmill">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
     <skos:definition xml:lang="en">An area with special improvements for the processing (milling and curing) of raw timber, wood products, and by-products.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.4</skos:notation>
     <skos:prefLabel xml:lang="en">Sawmill</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/seasonal_flowers_bulbs_turf">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
     <skos:definition xml:lang="en">Cultivation of seasonal ornamental flowers, bulbs, and turf grass for commercial purposes.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.3.4</skos:notation>
     <skos:prefLabel xml:lang="en">Seasonal flowers and bulbs, and turf farming</skos:prefLabel>
     <skos:scopeNote xml:lang="en">This class encompasses activities such as the cultivation of flowers and bulbs for seasonal markets, landscaping, and turf-farming for sports fields, lawns, and recreational areas.</skos:scopeNote>
@@ -4371,7 +4556,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_horticulture">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/short_rotation_seasonal_cropping"/>
     <skos:definition xml:lang="en">Crop plants living for less than 2 years that are intensively cultivated; predominantly rotations of vegetable crops or seasonal fruits grown for human consumption.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.3.3</skos:notation>
     <skos:prefLabel xml:lang="en">Short-rotation horticulture</skos:prefLabel>
     <skos:scopeNote xml:lang="en">May include livestock rotations, but this is considered less likely</skos:scopeNote>
@@ -4380,14 +4567,18 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/solar_electricity_generation">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
     <skos:definition xml:lang="en">Facilities that harness sunlight using photovoltaic cells or solar thermal systems to generate electricity.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.4</skos:notation>
     <skos:prefLabel xml:lang="en">Solar electricity generation</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/stock_water">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture"/>
     <skos:definition xml:lang="en">Reservoirs or farm dams on agricultural land for the purpose of supplying drinking-water for stock.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.7.1</skos:notation>
     <skos:prefLabel xml:lang="en">Stock water</skos:prefLabel>
   </skos:Concept>
@@ -4395,7 +4586,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal"/>
     <skos:definition xml:lang="en">Infrastructure aimed at controlling and mitigating stormwater runoff to prevent flooding, erosion, and pollution.</skos:definition>
     <skos:example xml:lang="en">Detention basins, drainage systems, retention ponds, rain gardens, wetlands.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.8.5</skos:notation>
     <skos:prefLabel xml:lang="en">Stormwater management</skos:prefLabel>
   </skos:Concept>
@@ -4403,7 +4596,9 @@
     <dct:source xml:lang="en">IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve.</dct:source>
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Protected area managed mainly for science. An area of land possessing outstanding or representative ecosystems, geological or physiological features or species, which is available primarily for scientific research and/or environmental monitoring.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.1</skos:notation>
     <skos:prefLabel xml:lang="en">Strict nature reserve</skos:prefLabel>
     <lu:colour>#5E3A98</lu:colour>
@@ -4411,21 +4606,27 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/surface_water_supply">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/minimal_use_relatively_natural"/>
     <skos:definition xml:lang="en">An area managed as a catchment for water supply.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.3.1</skos:notation>
     <skos:prefLabel xml:lang="en">Surface water supply</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/tailings">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
     <skos:definition xml:lang="en">Tailings dumps and dams for storage or treatment of waste material left over after extraction, often stored in containment facilities or ponds (including quarrying output).</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.3</skos:notation>
     <skos:prefLabel xml:lang="en">Tailings</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/transfer_stations_recycling">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal"/>
     <skos:definition xml:lang="en">Facilities where solid waste is collected, sorted, processed, and prepared for recycling or transfer to landfills or other disposal sites.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.8.2</skos:notation>
     <skos:prefLabel xml:lang="en">Transfer stations and recycling facilities</skos:prefLabel>
   </skos:Concept>
@@ -4435,6 +4636,7 @@
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/69"/>
     <skos:definition xml:lang="en">Land allocated to infrastructure used for the transportation of goods or people.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/airports_aerodromes"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/ports_water_transport"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/railways"/>
@@ -4447,7 +4649,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/tree_crops">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/perennial_horticulture"/>
     <skos:definition xml:lang="en">Long-term cultivated plants, typically trees or woody shrubs, grown for fruits, nuts, or other edible parts. These crops require intensive management practices aimed at ensuring optimal growth, productivity, and quality over multiple years.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.4.1</skos:notation>
     <skos:prefLabel xml:lang="en">Tree crops</skos:prefLabel>
     <skos:usageNote xml:lang="en">Examples include orchard fruits such as olives, apples, oranges, and apricots, as well as tree nuts such as hazelnuts, macadamias, and chestnuts, which should be recorded in the commodity attribute, if known.</skos:usageNote>
@@ -4459,7 +4663,9 @@
     <skos:definition xml:lang="en">Land that is unused or unusable for productive agriculture or urban uses, such as cliffs, rock faces, boulders, and tors, where there are relatively low levels of disturbance.</skos:definition>
     <skos:example xml:lang="en">A vacant farm, apparently undergoing natural succession.</skos:example>
     <skos:example xml:lang="en">CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.4.2</skos:notation>
     <skos:prefLabel xml:lang="en">Unused land</skos:prefLabel>
   </skos:Concept>
@@ -4467,14 +4673,18 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban"/>
     <skos:changeNote>Notation changed from 3.9.1 to 3.9.3 at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Derelict land and developed land that is idle.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.3</skos:notation>
     <skos:prefLabel xml:lang="en">Idle and derelict land</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/vine_fruits">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/perennial_horticulture"/>
     <skos:definition xml:lang="en">Fruit-bearing plants that grow on vines or trailing stems, often requiring support structures (e.g. trellises, arbours). These plants produce fruits that typically hang from vines and may include grapes, kiwifruit, and passionfruit. Vine fruit cultivation involves specific management practices such as pruning, training, trellising, and pest and disease control specific to vine plants.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.4.2</skos:notation>
     <skos:prefLabel xml:lang="en">Vine fruits</skos:prefLabel>
   </skos:Concept>
@@ -4482,7 +4692,9 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal"/>
     <skos:definition xml:lang="en">Areas where treated municipal wastewater is applied onto land for beneficial reuse, following appropriate treatment processes to ensure environmental safety.</skos:definition>
     <skos:example xml:lang="en">Irrigation, groundwater recharge, soil fertility enhancement.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.8.4</skos:notation>
     <skos:prefLabel xml:lang="en">Wastewater treatment – land application</skos:prefLabel>
     <skos:usageNote xml:lang="en"> This is often likely to be an ancillary use.</skos:usageNote>
@@ -4490,7 +4702,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_extraction_transmission">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
     <skos:definition xml:lang="en">Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.7</skos:notation>
     <skos:prefLabel xml:lang="en">Water extraction and transmission</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes drinking water reservoirs.</skos:scopeNote>
@@ -4498,7 +4712,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_treatment_land_application">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture"/>
     <skos:definition xml:lang="en">Land used for effluent disposal</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.7.3</skos:notation>
     <skos:prefLabel xml:lang="en">Water treatment – land application</skos:prefLabel>
     <skos:scopeNote xml:lang="en">probably an ancillary use where some form of grazing is the primary use.</skos:scopeNote>
@@ -4506,7 +4722,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/water_treatment_wetland">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/water_wastewater_agriculture"/>
     <skos:definition xml:lang="en">Constructed or natural wetlands used to improve water quality prior to discharge.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.7.4</skos:notation>
     <skos:prefLabel xml:lang="en">Water treatment – wetland</skos:prefLabel>
   </skos:Concept>
@@ -4514,7 +4732,9 @@
     <dct:source xml:lang="en">IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area.</dct:source>
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Protected area managed mainly for wilderness protection. A large area of unmodified or slightly modified land, retaining its natural character and influence, without permanent or significant habitation, which is protected and managed so as to preserve its natural condition.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.2</skos:notation>
     <skos:prefLabel xml:lang="en">Wilderness area</skos:prefLabel>
     <lu:colour>#3F007D</lu:colour>
@@ -4522,7 +4742,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/wind_electricity_generation">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
     <skos:definition xml:lang="en">Power generation from wind, including wind farms.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.3</skos:notation>
     <skos:prefLabel xml:lang="en">Wind electricity generation</skos:prefLabel>
   </skos:Concept>

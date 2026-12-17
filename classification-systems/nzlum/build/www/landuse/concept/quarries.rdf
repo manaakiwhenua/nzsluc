@@ -12,7 +12,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/quarries">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
     <skos:definition xml:lang="en">Land from which stone, gravel, clay, slate, sand, soil, rock, or other construction materials are being extracted.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.7.2</skos:notation>
     <skos:prefLabel xml:lang="en">Quarries</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

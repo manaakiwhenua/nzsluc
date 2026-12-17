@@ -223,7 +223,7 @@
         <lu:colour>#D69B97</lu:colour>
       </skos:Concept>
     </skos:broader>
-    <skos:changeNote>Notation changed from 3.9.3 to 3.9.1 at v0.4.0</skos:changeNote>
+    <skos:changeNote xml:lang="en">Notation changed from 3.9.3 to 3.9.1 at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Areas of active redevelopment of previously developed (often industrial) land that may be abandoned, contaminated, or under-utilised, to rehabilitate and repurpose sites for new urban activities.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.1</skos:notation>
@@ -1120,7 +1120,7 @@
         <skos:scopeNote xml:lang="en">Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management.</skos:scopeNote>
         <skos:scopeNote xml:lang="en">Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land.</skos:scopeNote>
         <skos:usageNote xml:lang="en">As a subclass of 2.0.0, commodities and management practices may still be recorded.</skos:usageNote>
-        <skos:usageNote xml:lang="en">Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles. Use a tertiary class where the land area is known; use 2.9.0 where it is not.</skos:usageNote>
+        <skos:usageNote xml:lang="en">Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles; it is not the area of a title or parcel, so fragmentation statistics based on titles or parcels will count differently. The size classes are relative to other smallholder farms. Use a tertiary class where the land area is known; use 2.9.0 where it is not.</skos:usageNote>
         <skos:usageNote xml:lang="en">Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area greater than 2 ha and up to 40 ha. Properties exceeding 40 ha are not smallholder farms, even with lifestyle NDVR codes; classify them under 2.2.2, 2.2.3 or another class 2 use.</skos:usageNote>
         <lu:colour>#E5D64F</lu:colour>
       </skos:Concept>
@@ -1190,7 +1190,7 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/rehabilitating_land_ag">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_and_transitioning_land"/>
-    <skos:changeNote>Changed notation at v0.4.0</skos:changeNote>
+    <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.8.1</skos:notation>
@@ -1275,11 +1275,10 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 8 ha and up to 20 ha.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.3</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – large</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#CFC23A</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_medium">
@@ -1287,11 +1286,10 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.2</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – medium</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#BBAF24</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_small">
@@ -1299,11 +1297,10 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.1</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – small</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#A59B01</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_very_large">
@@ -1311,11 +1308,10 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.4</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – very large</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <lu:colour>#E5D64F</lu:colour>
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/solar_electricity_generation">
@@ -1414,7 +1410,7 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_land">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban"/>
-    <skos:changeNote>Notation changed from 3.9.1 to 3.9.3 at v0.4.0</skos:changeNote>
+    <skos:changeNote xml:lang="en">Notation changed from 3.9.1 to 3.9.3 at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Derelict land and developed land that is idle.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.3</skos:notation>

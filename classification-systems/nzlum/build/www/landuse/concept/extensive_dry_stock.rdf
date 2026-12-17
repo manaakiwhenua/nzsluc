@@ -14,7 +14,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Grazing on modified pastures with relatively fewer inputs, lower likelihood of irrigation, and lower stocking rates; more likely on hill, hard-hill, or high-country terrain.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.2.3</skos:notation>
     <skos:prefLabel xml:lang="en">Extensive dry stock</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Arable or winter forage crops are unlikely to be common rotations in this land-use category</skos:scopeNote>

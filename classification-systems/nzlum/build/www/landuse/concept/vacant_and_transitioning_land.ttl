@@ -43,7 +43,8 @@ luc:vacant_and_transitioning_land a skos:Concept ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/36>,
         "Preferred label changed from 'Land in transition' at v0.4.0"@en ;
     skos:definition "As a subclass of Production agriculture and plantations, land must recently have been used for agriculture or plantations."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:abandoned_land_ag,
         luc:degraded_land_ag,
         luc:no_defined_use_ag,

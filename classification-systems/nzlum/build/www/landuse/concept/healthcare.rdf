@@ -13,6 +13,7 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
     <skos:definition xml:lang="en">Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury.</skos:definition>
     <skos:example xml:lang="en">Hospitals, specialist clinics, physiotherapists, medical offices, laboratories</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:notation>3.3.5</skos:notation>
     <skos:prefLabel xml:lang="en">Healthcare</skos:prefLabel>

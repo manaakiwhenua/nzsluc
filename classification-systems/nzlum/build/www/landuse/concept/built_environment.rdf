@@ -5,89 +5,100 @@
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0">
-    <skos:hasTopConcept>
-      <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment">
-        <skos:definition xml:lang="en">Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface.</skos:definition>
-        <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/mining"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/residential"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/transport"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban"/>
-        <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal"/>
-        <skos:notation>3.0.0</skos:notation>
-        <skos:prefLabel xml:lang="en">Built environment</skos:prefLabel>
-        <skos:scopeNote xml:lang="en">Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character.</skos:scopeNote>
-        <skos:topConceptOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
-        <foaf:isPrimaryTopicOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.html"/>
-      </skos:Concept>
-    </skos:hasTopConcept>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0">
-    <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-  </rdf:Description>
-  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.html">
-    <dct:format>text/html</dct:format>
-    <dct:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.jsonld">
-        <dct:format>application/ld+json</dct:format>
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+  <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment">
+    <skos:definition xml:lang="en">Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface.</skos:definition>
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0">
+        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0">
+        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:inScheme>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0">
+        <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+      </rdf:Description>
+    </skos:inScheme>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial">
+        <skos:notation>3.3.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Commercial</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial">
+        <skos:notation>3.4.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Manufacturing and industrial</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/mining">
+        <skos:notation>3.7.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Mining</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
+        <skos:notation>3.2.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Public recreation and services</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
+        <skos:notation>3.1.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Residential</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/transport">
+        <skos:notation>3.6.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Transportation</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities">
+        <skos:notation>3.5.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Utilities</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban">
+        <skos:notation>3.9.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Vacant and transitioning land</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:narrower>
+      <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal">
+        <skos:notation>3.8.0</skos:notation>
+        <skos:prefLabel xml:lang="en">Waste treatment and disposal</skos:prefLabel>
+      </rdf:Description>
+    </skos:narrower>
+    <skos:notation>3.0.0</skos:notation>
+    <skos:prefLabel xml:lang="en">Built environment</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Active outdoor recreation and/or tourism outside of urban areas that is not captured in other land-use categories may be captured under 3.2.1 Outdoor recreation, though may still retain much natural character.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <foaf:isPrimaryTopicOf>
+      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.html">
+        <dct:format>text/html</dct:format>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.jsonld"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.rdf"/>
+        <dct:hasFormat rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.ttl"/>
       </foaf:Document>
-    </dct:hasFormat>
-    <dct:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.rdf">
-        <dct:format>application/rdf+xml</dct:format>
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-      </foaf:Document>
-    </dct:hasFormat>
-    <dct:hasFormat>
-      <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.ttl">
-        <dct:format>text/turtle</dct:format>
-        <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-      </foaf:Document>
-    </dct:hasFormat>
+    </foaf:isPrimaryTopicOf>
+  </skos:Concept>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.jsonld">
+    <dct:format>application/ld+json</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
   </foaf:Document>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/commercial">
-    <skos:notation>3.3.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Commercial</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/manufacturing_industrial">
-    <skos:notation>3.4.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Manufacturing and industrial</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/mining">
-    <skos:notation>3.7.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Mining</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
-    <skos:notation>3.2.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Public recreation and services</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/residential">
-    <skos:notation>3.1.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Residential</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/transport">
-    <skos:notation>3.6.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Transportation</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/utilities">
-    <skos:notation>3.5.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Utilities</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/vacant_transitioning_land_urban">
-    <skos:notation>3.9.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Vacant and transitioning land</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal">
-    <skos:notation>3.8.0</skos:notation>
-    <skos:prefLabel xml:lang="en">Waste treatment and disposal</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0">
-    <skos:hasTopConcept rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
-  </rdf:Description>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.rdf">
+    <dct:format>application/rdf+xml</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+  </foaf:Document>
+  <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment.ttl">
+    <dct:format>text/turtle</dct:format>
+    <foaf:primaryTopic rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
+  </foaf:Document>
 </rdf:RDF>

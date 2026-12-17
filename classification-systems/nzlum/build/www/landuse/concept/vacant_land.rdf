@@ -14,7 +14,9 @@
     </skos:broader>
     <skos:changeNote>Notation changed from 3.9.1 to 3.9.3 at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Derelict land and developed land that is idle.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.9.3</skos:notation>
     <skos:prefLabel xml:lang="en">Idle and derelict land</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

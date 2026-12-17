@@ -546,12 +546,11 @@ luc:smallholder_farm_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 8 ha and up to 20 ha."@en ;
     skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.3" ;
     skos:prefLabel "Smallholder farm – large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#CFC23A" .
 
 luc:smallholder_farm_medium a skos:Concept ;
@@ -559,12 +558,11 @@ luc:smallholder_farm_medium a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha."@en ;
     skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.2" ;
     skos:prefLabel "Smallholder farm – medium"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#BBAF24" .
 
 luc:smallholder_farm_small a skos:Concept ;
@@ -572,12 +570,11 @@ luc:smallholder_farm_small a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha."@en ;
     skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.1" ;
     skos:prefLabel "Smallholder farm – small"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#A59B01" .
 
 luc:smallholder_farm_very_large a skos:Concept ;
@@ -585,12 +582,11 @@ luc:smallholder_farm_very_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha."@en ;
     skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.4" ;
     skos:prefLabel "Smallholder farm – very large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#E5D64F" .
 
 luc:transport_communication a skos:Concept ;
@@ -2010,21 +2006,27 @@ com:zucchini a skos:Concept ;
 luc:abattoirs a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
     skos:definition "Areas with specialised improvements for the slaughter of stock and the preparation of meat for the wholesale market."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.4.6" ;
     skos:prefLabel "Abattoirs"@en .
 
 luc:aquaculture a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
     skos:definition "Controlled cultivation of aquatic organisms (e.g. fish, molluscs, algae) in natural or artificial environments, typically for food production, but also for stock feeds, pharmaceutical uses, biofuels, etc."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.6.5" ;
     skos:prefLabel "Aquaculture"@en .
 
 luc:arable_cropping a skos:Concept ;
     skos:broader luc:short_rotation_seasonal_cropping ;
     skos:definition "Predominantly grain, seed, or fodder crops (and over time may include vegetable rotations). May be used for dairy support."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.3.1" ;
     skos:prefLabel "Arable cropping"@en ;
     skos:usageNote "The specific commodity or commodities should be noted if known."@en .
@@ -2032,7 +2034,9 @@ luc:arable_cropping a skos:Concept ;
 luc:arable_mixed_livestock_cropping a skos:Concept ;
     skos:broader luc:short_rotation_seasonal_cropping ;
     skos:definition "Predominantly grain, seed, or fodder crops; over time it may include short-term (c. 1–3 years) pasture and livestock rotations, and/or vegetable rotations. Pasture and livestock rotations may occur less than 50% of the time.."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.3.2" ;
     skos:prefLabel "Arable and mixed livestock cropping"@en ;
     skos:scopeNote "Includes maize, barley, wheat, peas, other grain and seed crops, and fodder crops. May be used for dairy support (which should be recorded as a management practice, if this is known)."@en ;
@@ -2042,7 +2046,9 @@ luc:brownfield_development a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
     skos:changeNote "Notation changed from 3.9.3 to 3.9.1 at v0.4.0" ;
     skos:definition "Areas of active redevelopment of previously developed (often industrial) land that may be abandoned, contaminated, or under-utilised, to rehabilitate and repurpose sites for new urban activities."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.9.1" ;
     skos:prefLabel "Brownfield development"@en ;
     skos:scopeNote "May include residential areas undergoing infill development that increase housing density."@en .
@@ -2050,21 +2056,27 @@ luc:brownfield_development a skos:Concept ;
 luc:carbon_forest_retained a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:definition "Retained (non-planted) indigenous vegetation set aside for carbon credits."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.8" ;
     skos:prefLabel "Carbon forest"@en .
 
 luc:cultural_heritage a skos:Concept ;
     skos:broader luc:cultural_natural_heritage ;
     skos:definition "Cultural heritage areas (e.g. historical mining sites, selected DOC 'iconic sites', Toru Whenua and other cultural landmarks)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.2.2" ;
     skos:prefLabel "Cultural heritage"@en .
 
 luc:customary_use a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:definition "Natural environments associated with traditional and sustainable Indigenous food-gathering practices (mahinga kai)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.5" ;
     skos:prefLabel "Customary use"@en ;
     skos:scopeNote "This may include land zoned for Māori purposes, and should only describe contemporary, not historical, use."@en ;
@@ -2073,7 +2085,9 @@ luc:customary_use a skos:Concept ;
 luc:dairy a skos:Concept ;
     skos:broader luc:grazing_modified_pasture_systems ;
     skos:definition "Land on which milking cows (or other stock, such as goats or sheep) are grazed during the milking season, where dairy is the primary purpose of the land."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.2.1" ;
     skos:prefLabel "Dairy"@en ;
     skos:scopeNote "Dairy production systems can include rotations of grazed forage crops and maize for silage, and dry-stock grazing, but this class should only be used where dairy is the primary purpose of the land."@en,
@@ -2085,7 +2099,9 @@ luc:defence_land_natural_areas a skos:Concept ;
     skos:definition "Natural areas allocated to field training, weapons testing, and other field defence uses, predominantly in rural areas."@en ;
     skos:example "Kaipara Air Weapons Range"@en,
         "Waiouru Military Camp"@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.6" ;
     skos:prefLabel "Defence land"@en ;
     skos:scopeNote "Areas associated with buildings or more built environments on defence land are captured under an urban class."@en ;
@@ -2095,7 +2111,8 @@ luc:degraded_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
     skos:changeNote "Changed notation at v0.4.0"@en ;
     skos:definition "Unused land that is degraded through erosion or flood events that is not being rehabilitated."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.8.3" ;
     skos:prefLabel "Degraded land"@en ;
     skos:usageNote "Can include contaminated land."@en .
@@ -2103,7 +2120,9 @@ luc:degraded_land_ag a skos:Concept ;
 luc:effluent_pond a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
     skos:definition "Effluent ponds typically associated with dairying."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.7.2" ;
     skos:prefLabel "Effluent pond"@en .
 
@@ -2111,7 +2130,9 @@ luc:electricity_substations_transmission a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities and infrastructure associated with distribution and transmission of electrical power."@en ;
     skos:example "Substations, transformers, high-voltage transmission towers."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.5" ;
     skos:prefLabel "Electricity substations and transmission"@en .
 
@@ -2119,14 +2140,18 @@ luc:entertainment a skos:Concept ;
     skos:broader luc:commercial ;
     skos:definition "Land areas and facilities offering leisure and recreational activities for public enjoyment."@en ;
     skos:example "Cinemas, theatres, amusement parks, casinos, concert venues."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.3.4" ;
     skos:prefLabel "Entertainment"@en .
 
 luc:environmental_infrastructure_protection a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:definition "Land, usually under vegetative cover, used for non-production or environmental purposes (e.g. prevention of land degradation, windbreaks, shade, shelter). Includes land with a primary purpose of flood management (e.g. stop banks, spillways)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.7" ;
     skos:prefLabel "Environmental & infrastructure protection"@en ;
     skos:scopeNote "Land planted for environmental and infrastructure protection should be captured under 2.1.4."@en,
@@ -2135,7 +2160,9 @@ luc:environmental_infrastructure_protection a skos:Concept ;
 luc:evaporation_basins a skos:Concept ;
     skos:broader luc:mining ;
     skos:definition "Basins and associated facilities used for evaporation of water from irrigation drainage or (predominantly) salt extraction."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.7.4" ;
     skos:prefLabel "Evaporation basins"@en .
 
@@ -2143,7 +2170,9 @@ luc:exotic_plantation_forestry a skos:Concept ;
     skos:broader luc:plantation_forests ;
     skos:changeNote "Consideration of carbon sequestration and carbon credits were added in NZLUM v0.4.0"@en ;
     skos:definition "An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (exotic species)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.1.1" ;
     skos:prefLabel "Exotic plantation forestry"@en ;
     skos:usageNote "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."@en,
@@ -2152,7 +2181,9 @@ luc:exotic_plantation_forestry a skos:Concept ;
 luc:extensive_dry_stock a skos:Concept ;
     skos:broader luc:grazing_modified_pasture_systems ;
     skos:definition "Grazing on modified pastures with relatively fewer inputs, lower likelihood of irrigation, and lower stocking rates; more likely on hill, hard-hill, or high-country terrain."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.2.3" ;
     skos:prefLabel "Extensive dry stock"@en ;
     skos:scopeNote "Arable or winter forage crops are unlikely to be common rotations in this land-use category"@en,
@@ -2164,7 +2195,9 @@ luc:extensive_dry_stock a skos:Concept ;
 luc:extractive_industry_not_in_use a skos:Concept ;
     skos:broader luc:mining ;
     skos:definition "Land undergoing rehabilitation after mining activities, and unmined land within a mining permit."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.7.5" ;
     skos:prefLabel "Extractive industry not in use"@en .
 
@@ -2172,7 +2205,9 @@ luc:farm_buildings_infrastructure a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
     skos:definition "An area with buildings, sheds, and other infrastructure associated with farm enterprises supporting agricultural operations."@en ;
     skos:example "Barns, silos, storage sheds, and irrigation systems."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.4.5" ;
     skos:prefLabel "Farm buildings/infrastructure"@en ;
     skos:scopeNote "If it is possible to discriminate a domestic area from a farm, the house and adjoining non-productive land should be classified as 3.1.4 Rural residential."@en .
@@ -2181,14 +2216,18 @@ luc:food_processing_factory a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
     skos:definition "An area where the principal use is food processing, packaging, and preservation. The building is most likely to be purpose built and may have extensive plant and equipment included."@en ;
     skos:example "Cannery; milk production plant." ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.4.2" ;
     skos:prefLabel "Food processing factory"@en .
 
 luc:fuel_powered_electricity_generation a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities that produce electricity by burning fossil fuels such as coal, oil, and natural gas."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.1" ;
     skos:prefLabel "Fuel powered electricity generation"@en .
 
@@ -2196,14 +2235,18 @@ luc:gas_treatment_storage_transmission a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities and infrastructure for processing, storage, and transport of natural gas."@en ;
     skos:example "Treatment plants, storage facilities, pipelines."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.6" ;
     skos:prefLabel "Gas treatment, storage, and transmission"@en .
 
 luc:general_purpose_factory a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
     skos:definition "An area used for manufacturing, assembly, or repairs of various products."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.4.1" ;
     skos:prefLabel "General purpose factory"@en ;
     skos:scopeNote "Includes some specialised or purpose-built machinery and equipment for mass production across multiple industries."@en .
@@ -2211,7 +2254,9 @@ luc:general_purpose_factory a skos:Concept ;
 luc:glasshouses_shadehouses a skos:Concept ;
     skos:broader luc:intensive_horticulture ;
     skos:definition "Controlled-environment structures for protected cultivation of plants, including vegetable and floriculture production."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.5.2" ;
     skos:prefLabel "Glasshouses/shadehouses"@en ;
     skos:scopeNote "Glasshouses provide a transparent enclosure, typically made of glass or plastic, allowing natural sunlight to penetrate while shielding plants from adverse weather conditions. Shadehouses utilise shade cloth or netting to regulate light exposure and temperature levels. These structures enable year-round production of a wide variety of crops, including vegetables, herbs, flowers, and ornamental plants."@en .
@@ -2219,7 +2264,9 @@ luc:glasshouses_shadehouses a skos:Concept ;
 luc:grazing_native_vegetation a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:definition "Land uses based on grazing by domestic stock on native vegetation where there has been limited or no deliberate attempt at pasture modification (e.g. native tussock grazing). Some change in species composition may have occurred."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.3" ;
     skos:prefLabel "Grazing native vegetation"@en ;
     skos:usageNote "This is probably limited to South Island high-country farms. Verification (e.g. assessment of vegetation on grazed land) to assess the extent of modification is required. ALUM specifies this class when there is greater than 50% dominant native species, although this criterion needs to be confirmed as being appropriate in a New Zealand context."@en .
@@ -2227,14 +2274,18 @@ luc:grazing_native_vegetation a skos:Concept ;
 luc:greenfield_development a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
     skos:definition "Previously undeveloped or agricultural land zoned for or undergoing new construction projects or urban expansion, involving conversion of rural or natural areas into built uses."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.9.2" ;
     skos:prefLabel "Greenfield development"@en .
 
 luc:ground_water a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:definition "An area managed as an aquifer recharge zone."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.2" ;
     skos:prefLabel "Ground water"@en .
 
@@ -2242,7 +2293,9 @@ luc:habitat_or_species_management a skos:Concept ;
     dct:source "IUCN (2008) Protected Areas Management Categories, Category IV: Habitat/Species Management Area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for conservation through management intervention. An area of land or sea subject to active intervention for management purposes to ensure the maintenance of habitats or to meet the requirements of specific species. This may include areas on private land."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.5" ;
     skos:prefLabel "Habitat or species management area"@en ;
     lu:colour "#C9CAE3" .
@@ -2251,14 +2304,16 @@ luc:healthcare a skos:Concept ;
     skos:broader luc:commercial ;
     skos:definition "Land dedicated to providing private medical services aimed at diagnosis, treatment, and prevention of illness or injury."@en ;
     skos:example "Hospitals, specialist clinics, physiotherapists, medical offices, laboratories"@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0 ;
     skos:notation "3.3.5" ;
     skos:prefLabel "Healthcare"@en .
 
 luc:high_density_residential a skos:Concept ;
     skos:broader luc:residential ;
     skos:definition "Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0 ;
     skos:notation "3.1.1" ;
     skos:prefLabel "High-density residential"@en ;
     lu:colour "#4C3B39" .
@@ -2266,7 +2321,9 @@ luc:high_density_residential a skos:Concept ;
 luc:horse_studs a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
     skos:definition "Establishments focused on the breeding and raising of horses."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.6.4" ;
     skos:prefLabel "Horse studs"@en ;
     skos:usageNote "Applies to the intensive part of horse studs; relatively more extensive and pastoral aspects are not included."@en .
@@ -2275,14 +2332,18 @@ luc:hospitality a skos:Concept ;
     skos:broader luc:commercial ;
     skos:definition "Land and buildings providing accommodation, food, and beverage services to the public."@en ;
     skos:example "Hotels, motels, resorts, bed and breakfast establishments, restaurants, bars, nightclubs."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.3.3" ;
     skos:prefLabel "Hospitality"@en .
 
 luc:hydroelectricity_generation a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.2" ;
     skos:prefLabel "Hydroelectricity generation"@en ;
     skos:scopeNote "Includes canals and other water conveyance infrastructure associated with hydroelectricity generation."@en .
@@ -2290,7 +2351,9 @@ luc:hydroelectricity_generation a skos:Concept ;
 luc:indigenous_cultural_heritage a skos:Concept ;
     skos:broader luc:cultural_natural_heritage ;
     skos:definition "Indigenous cultural heritage sites and areas (e.g. historical pā sites, New Zealand land wars sites, and other indigenous heritage sites)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.2.1" ;
     skos:prefLabel "Indigenous cultural heritage"@en .
 
@@ -2298,7 +2361,9 @@ luc:indigenous_plantation_forestry a skos:Concept ;
     skos:broader luc:plantation_forests ;
     skos:changeNote "Consideration of carbon sequestration and carbon credits were added in NZLUM v0.4.0"@en ;
     skos:definition "An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (native species)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.1.2" ;
     skos:prefLabel "Indigenous plantation forestry"@en ;
     skos:usageNote "Specific additional attributes that could be captured in comments or supplementary attributes are plantation age, rotation number, and species."@en,
@@ -2307,7 +2372,9 @@ luc:indigenous_plantation_forestry a skos:Concept ;
 luc:intensive_animal_containment a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
     skos:definition "Facilities or systems designed to confine and manage animals, including feed lots, pens, dairy sheds and yards, and herd homes, where animals are raised intensively for meat production or other purposes."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.6.1" ;
     skos:prefLabel "Intensive animal containment"@en .
 
@@ -2316,7 +2383,9 @@ luc:intensive_dry_stock a skos:Concept ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/66>,
         "A prior definition of this classes treated deer, goats, and horses as extensive by definition; it is now recogised that such systems can also be intensive."@en ;
     skos:definition "Non-milking platform grazing land with higher inputs (e.g. fertiliser), higher likelihood of irrigation, and higher stocking rates; typically on flat or rolling terrain."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.2.2" ;
     skos:prefLabel "Intensive dry stock"@en ;
     skos:scopeNote "Land used for high-intensity dry-stock grazing may include rotations for arable or winter forage crops, as well as grazing of non-lactating (dry) dairy cattle, beef cattle, sheep, and cattle breeding."@en ;
@@ -2326,7 +2395,9 @@ luc:intensive_dry_stock a skos:Concept ;
 luc:irrigation_reservoirs_canals a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
     skos:definition "Land used for water storage, management, or distribution intended for agricultural purposes; areas allocated for irrigation for agricultural purposes."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.7.5" ;
     skos:prefLabel "Irrigation reservoirs and canals"@en .
 
@@ -2352,7 +2423,9 @@ luc:landfills a skos:Concept ;
     skos:broader luc:waste_treatment_disposal ;
     skos:definition "Designated areas for disposal of solid waste, where waste materials are deposited, compacted, and covered to reduce contamination and control emissions."@en ;
     skos:example "Landfills designed to receive inert construction materials." ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.8.1" ;
     skos:prefLabel "Landfills"@en ;
     skos:scopeNote "Includes all class 1 to 5 landfills"@en,
@@ -2361,7 +2434,8 @@ luc:landfills a skos:Concept ;
 luc:low_density_residential a skos:Concept ;
     skos:broader luc:residential ;
     skos:definition "Residential properties within urban boundaries that fall within large-lot or low-density residential zones and are often single-family, one- to two- storey houses with yards and landscaping and lower population density."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0 ;
     skos:notation "3.1.3" ;
     skos:prefLabel "Low-density residential"@en ;
     lu:colour "#815E5B" .
@@ -2370,7 +2444,9 @@ luc:major_industrial_complex a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
     skos:definition "An area with large-scale industrial use and significant infrastructure ."@en ;
     skos:example "Car plant, paper mill."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.4.3" ;
     skos:prefLabel "Major industrial complex"@en .
 
@@ -2378,7 +2454,8 @@ luc:medium_density_residential a skos:Concept ;
     skos:broader luc:residential ;
     skos:definition "Areas featuring a moderate concentration of housing units per unit of land area, often in suburban or semi-urban settings."@en ;
     skos:example "Townhouses, terraced housing, low-rise apartments."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0 ;
     skos:notation "3.1.2" ;
     skos:prefLabel "Medium-density residential"@en ;
     skos:scopeNote "Alignment to the Medium Density Residential Standards (MfE 2022) should be considered."@en ;
@@ -2387,14 +2464,18 @@ luc:medium_density_residential a skos:Concept ;
 luc:mines a skos:Concept ;
     skos:broader luc:mining ;
     skos:definition "Land from which minerals, precious stones or coal is being extracted, including open-cut and deep-shaft mines."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.7.1" ;
     skos:prefLabel "Mines"@en .
 
 luc:municipal_wastewater a skos:Concept ;
     skos:broader luc:waste_treatment_disposal ;
     skos:definition "Wastewater generated from residential, commercial, and industrial activities within urban areas requiring treatment before discharge or reuse; includes municipal wastewater ponds and sewerage pipelines."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.8.3" ;
     skos:prefLabel "Municipal wastewater"@en .
 
@@ -2408,7 +2489,9 @@ luc:national_park a skos:Concept ;
   b) exclude exploitation or occupation detrimental to the purposes of designation of the area; and
 
   c) provide a foundation for spiritual, scientific, educational, recreational and visitor opportunities, all of which must be environmentally and culturally compatible."""@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.3" ;
     skos:prefLabel "National Park"@en ;
     lu:colour "#7C76B6" .
@@ -2417,7 +2500,9 @@ luc:natural_feature_protection a skos:Concept ;
     dct:source "IUCN (2008) Protected Areas Management Categories, Category III: Natural Monument or Feature."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed for conservation of specific natural features. An area containing one or more specific natural or cultural features that are of outstanding value because of their inherent rarity, representative or aesthetic qualities, or cultural significance."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.4" ;
     skos:prefLabel "Natural feature protection"@en ;
     lu:colour "#A39FCB" .
@@ -2425,7 +2510,9 @@ luc:natural_feature_protection a skos:Concept ;
 luc:natural_heritage a skos:Concept ;
     skos:broader luc:cultural_natural_heritage ;
     skos:definition "Protected areas for the conservation of specific natural features and landscapes (e.g. UNESCO Global Geoparks)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.2.3" ;
     skos:prefLabel "Natural heritage"@en .
 
@@ -2433,14 +2520,18 @@ luc:office a skos:Concept ;
     skos:broader luc:commercial ;
     skos:definition "Land and buildings primarily used for administrative, professional, or managerial activities."@en ;
     skos:example "Corporate offices, professional services, banks, government buildings, business parks, coworking spaces."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.3.2" ;
     skos:prefLabel "Office"@en .
 
 luc:other_conserved_area a skos:Concept ;
     skos:broader luc:nature_cons ;
     skos:definition "Land under forms of nature conservation protection that fall outside the scope of the CAPAD classification. This includes heritage agreements, voluntary conservation arrangements, registered property agreements, and recreation areas with primarily native cover ."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.7" ;
     skos:prefLabel "Other conserved area"@en ;
     skos:scopeNote "If the recreation area is primarily cleared or non-native cover assign to 3.2.1 ‘Outdoor recreation’" ;
@@ -2449,14 +2540,18 @@ luc:other_conserved_area a skos:Concept ;
 luc:other_perennial_horticulture a skos:Concept ;
     skos:broader luc:perennial_horticulture ;
     skos:definition "Perennial plants beyond tree crops and vine fruits, such as berries (e.g. strawberries, blueberries), perennial herbs (e.g. lavender, rosemary), and ornamental perennials (e.g. roses, lilies)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.4.3" ;
     skos:prefLabel "Other perennial horticulture"@en .
 
 luc:other_production_plantations a skos:Concept ;
     skos:broader luc:plantation_forests ;
     skos:definition "An area managed for non-pulpwood production, including oil, wildflowers, and honey plantations."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.1.3" ;
     skos:prefLabel "Other production uses"@en ;
     skos:usageNote "The specific commodity or commodities should be noted if known."@en .
@@ -2464,21 +2559,27 @@ luc:other_production_plantations a skos:Concept ;
 luc:piggeries a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
     skos:definition "Facilities designed for the intensive rearing of pigs."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.6.3" ;
     skos:prefLabel "Piggeries"@en .
 
 luc:planted_environmental_infrastructure_protection a skos:Concept ;
     skos:broader luc:plantation_forests ;
     skos:definition "An area managed for environmental and indirect production uses (e.g. prevention of land degradation, windbreaks, shade, and shelter) where trees or shrubs have been planted."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.1.4" ;
     skos:prefLabel "Planted environmental & infrastructure protection"@en .
 
 luc:poultry_farms a skos:Concept ;
     skos:broader luc:intensive_animal_production ;
     skos:definition "Specialised dacilities dedicated to the intensive production of domestic fowl (e.g. chickens, turkeys, ducks, geese) for meat or egg production."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.6.2" ;
     skos:prefLabel "Poultry farms"@en .
 
@@ -2486,14 +2587,18 @@ luc:production_from_indigenous_vegetation a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:changeNote "The definition of this class was clarified in NZLUM v0.4.0 by explicitly referring to non-plantation native forests."@en ;
     skos:definition "Commercial production from retained (non-plantation) native forests and related activities on public and private land (e.g. selective native timber production without clearfelling, and other non-sawlong, non-pulpwood, native forest products including oil, wildflowers, firewood, fenceposts, and mānuka/kānuka honey)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.4" ;
     skos:prefLabel "Production from indigenous vegetation"@en .
 
 luc:production_nurseries a skos:Concept ;
     skos:broader luc:intensive_horticulture ;
     skos:definition "Specialised intensive horticultural facilities dedicated to propagating and growing plants for commercial purposes (outdoor or under cover)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.5.1" ;
     skos:prefLabel "Production nurseries"@en ;
     skos:scopeNote "Nurseries may be outdoor (exposed) or under cover. Production nurseries may employ advanced techniques such as grafting, tissue culture, and controlled environment systems to optimise plant growth and quality."@en,
@@ -2503,7 +2608,9 @@ luc:protected_landscape a skos:Concept ;
     dct:source "IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for landscape conservation and recreation. An area of land where the interaction of people and nature over time has produced a distinct character with significant aesthetic, cultural or ecological value, and often high biodiversity."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.6" ;
     skos:prefLabel "Protected landscape"@en ;
     lu:colour "#E9E8F2" .
@@ -2511,7 +2618,9 @@ luc:protected_landscape a skos:Concept ;
 luc:quarries a skos:Concept ;
     skos:broader luc:mining ;
     skos:definition "Land from which stone, gravel, clay, slate, sand, soil, rock, or other construction materials are being extracted."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.7.2" ;
     skos:prefLabel "Quarries"@en .
 
@@ -2519,7 +2628,8 @@ luc:rehabilitating_land a skos:Concept ;
     skos:broader luc:unused_and_transitioning ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/36> ;
     skos:definition "Degraded land (e.g. due to erosion or flood damage) that is being actively rehabilitated through planting with indigenous or exotic species to return land to a natural state."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.4.1" ;
     skos:prefLabel "Rehabilitating land"@en ;
     skos:scopeNote "This may include riparian plantings."@en .
@@ -2528,7 +2638,8 @@ luc:rehabilitating_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
     skos:changeNote "Changed notation at v0.4.0" ;
     skos:definition "Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.8.1" ;
     skos:prefLabel "Rehabilitating land"@en .
 
@@ -2536,7 +2647,9 @@ luc:retail a skos:Concept ;
     skos:broader luc:commercial ;
     skos:definition "Areas used for the sale of goods and services directly to consumers."@en ;
     skos:example "Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.3.1" ;
     skos:prefLabel "Retail"@en .
 
@@ -2544,7 +2657,9 @@ luc:rural_residential a skos:Concept ;
     skos:broader luc:residential ;
     skos:definition "Residential properties with low-intensity (non-commercial) land management practices on land in rural or peri-urban areas."@en ;
     skos:historyNote "In land fragmentation analyses, parcels greater than 2 ha in size (with or without a dwelling) have been considered non-residential. The term lifestyle is disfavoured in this context, as it is not a landuse but rather it indicates that some form of primary production does occur but that it is not the resident's primary source of income. Thus the term 'lifestyle' reflects a motivation for a particular land use, but is not itself a useful land use."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.1.4" ;
     skos:prefLabel "Rural residential"@en ;
     skos:scopeNote "Typically featuring larger parcel sizes amidst agricultural or natural surroundings. Concordant with the ‘Rural lifestyle zone’ from the Zone Framework Standard."@en ;
@@ -2555,14 +2670,18 @@ luc:rural_residential a skos:Concept ;
 luc:sawmill a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
     skos:definition "An area with special improvements for the processing (milling and curing) of raw timber, wood products, and by-products."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.4.4" ;
     skos:prefLabel "Sawmill"@en .
 
 luc:seasonal_flowers_bulbs_turf a skos:Concept ;
     skos:broader luc:short_rotation_seasonal_cropping ;
     skos:definition "Cultivation of seasonal ornamental flowers, bulbs, and turf grass for commercial purposes."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.3.4" ;
     skos:prefLabel "Seasonal flowers and bulbs, and turf farming"@en ;
     skos:scopeNote "This class encompasses activities such as the cultivation of flowers and bulbs for seasonal markets, landscaping, and turf-farming for sports fields, lawns, and recreational areas."@en .
@@ -2570,7 +2689,9 @@ luc:seasonal_flowers_bulbs_turf a skos:Concept ;
 luc:short_rotation_horticulture a skos:Concept ;
     skos:broader luc:short_rotation_seasonal_cropping ;
     skos:definition "Crop plants living for less than 2 years that are intensively cultivated; predominantly rotations of vegetable crops or seasonal fruits grown for human consumption."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.3.3" ;
     skos:prefLabel "Short-rotation horticulture"@en ;
     skos:scopeNote "May include livestock rotations, but this is considered less likely"@en ;
@@ -2579,14 +2700,18 @@ luc:short_rotation_horticulture a skos:Concept ;
 luc:solar_electricity_generation a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities that harness sunlight using photovoltaic cells or solar thermal systems to generate electricity."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.4" ;
     skos:prefLabel "Solar electricity generation"@en .
 
 luc:stock_water a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
     skos:definition "Reservoirs or farm dams on agricultural land for the purpose of supplying drinking-water for stock."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.7.1" ;
     skos:prefLabel "Stock water"@en .
 
@@ -2594,7 +2719,9 @@ luc:stormwater_management a skos:Concept ;
     skos:broader luc:waste_treatment_disposal ;
     skos:definition "Infrastructure aimed at controlling and mitigating stormwater runoff to prevent flooding, erosion, and pollution."@en ;
     skos:example "Detention basins, drainage systems, retention ponds, rain gardens, wetlands."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.8.5" ;
     skos:prefLabel "Stormwater management"@en .
 
@@ -2602,7 +2729,9 @@ luc:strict_nature_res a skos:Concept ;
     dct:source "IUCN (2008) Protected Areas Management Categories, Category Ia: strict nature reserve."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for science. An area of land possessing outstanding or representative ecosystems, geological or physiological features or species, which is available primarily for scientific research and/or environmental monitoring."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.1" ;
     skos:prefLabel "Strict nature reserve"@en ;
     lu:colour "#5E3A98" .
@@ -2610,28 +2739,36 @@ luc:strict_nature_res a skos:Concept ;
 luc:surface_water_supply a skos:Concept ;
     skos:broader luc:minimal_use_relatively_natural ;
     skos:definition "An area managed as a catchment for water supply."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.3.1" ;
     skos:prefLabel "Surface water supply"@en .
 
 luc:tailings a skos:Concept ;
     skos:broader luc:mining ;
     skos:definition "Tailings dumps and dams for storage or treatment of waste material left over after extraction, often stored in containment facilities or ponds (including quarrying output)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.7.3" ;
     skos:prefLabel "Tailings"@en .
 
 luc:transfer_stations_recycling a skos:Concept ;
     skos:broader luc:waste_treatment_disposal ;
     skos:definition "Facilities where solid waste is collected, sorted, processed, and prepared for recycling or transfer to landfills or other disposal sites."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.8.2" ;
     skos:prefLabel "Transfer stations and recycling facilities"@en .
 
 luc:transportation_warehousing_commercial a skos:Concept ;
     skos:broader luc:commercial ;
     skos:definition "Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.3.6" ;
     skos:prefLabel "Transportation & warehousing"@en ;
     skos:scopeNote "Excludes airports, ports, roads, and train stations (captured under 3.6.0)"@en .
@@ -2639,7 +2776,9 @@ luc:transportation_warehousing_commercial a skos:Concept ;
 luc:tree_crops a skos:Concept ;
     skos:broader luc:perennial_horticulture ;
     skos:definition "Long-term cultivated plants, typically trees or woody shrubs, grown for fruits, nuts, or other edible parts. These crops require intensive management practices aimed at ensuring optimal growth, productivity, and quality over multiple years."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.4.1" ;
     skos:prefLabel "Tree crops"@en ;
     skos:usageNote "Examples include orchard fruits such as olives, apples, oranges, and apricots, as well as tree nuts such as hazelnuts, macadamias, and chestnuts, which should be recorded in the commodity attribute, if known."@en,
@@ -2672,14 +2811,18 @@ luc:vacant_land a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
     skos:changeNote "Notation changed from 3.9.1 to 3.9.3 at v0.4.0" ;
     skos:definition "Derelict land and developed land that is idle."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.9.3" ;
     skos:prefLabel "Idle and derelict land"@en .
 
 luc:vine_fruits a skos:Concept ;
     skos:broader luc:perennial_horticulture ;
     skos:definition "Fruit-bearing plants that grow on vines or trailing stems, often requiring support structures (e.g. trellises, arbours). These plants produce fruits that typically hang from vines and may include grapes, kiwifruit, and passionfruit. Vine fruit cultivation involves specific management practices such as pruning, training, trellising, and pest and disease control specific to vine plants."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.4.2" ;
     skos:prefLabel "Vine fruits"@en .
 
@@ -2687,7 +2830,9 @@ luc:wastewater_treatment_land_application a skos:Concept ;
     skos:broader luc:waste_treatment_disposal ;
     skos:definition "Areas where treated municipal wastewater is applied onto land for beneficial reuse, following appropriate treatment processes to ensure environmental safety."@en ;
     skos:example "Irrigation, groundwater recharge, soil fertility enhancement."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.8.4" ;
     skos:prefLabel "Wastewater treatment – land application"@en ;
     skos:usageNote " This is often likely to be an ancillary use."@en .
@@ -2695,7 +2840,9 @@ luc:wastewater_treatment_land_application a skos:Concept ;
 luc:water_extraction_transmission a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.7" ;
     skos:prefLabel "Water extraction and transmission"@en ;
     skos:scopeNote "Includes drinking water reservoirs."@en .
@@ -2703,7 +2850,9 @@ luc:water_extraction_transmission a skos:Concept ;
 luc:water_treatment_land_application a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
     skos:definition "Land used for effluent disposal"@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.7.3" ;
     skos:prefLabel "Water treatment – land application"@en ;
     skos:scopeNote "probably an ancillary use where some form of grazing is the primary use."@en .
@@ -2711,7 +2860,9 @@ luc:water_treatment_land_application a skos:Concept ;
 luc:water_treatment_wetland a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
     skos:definition "Constructed or natural wetlands used to improve water quality prior to discharge."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.7.4" ;
     skos:prefLabel "Water treatment – wetland"@en .
 
@@ -2719,7 +2870,9 @@ luc:wilderness a skos:Concept ;
     dct:source "IUCN (2008) Protected Areas Management Categories, Category Ib: wilderness area."@en ;
     skos:broader luc:nature_cons ;
     skos:definition "Protected area managed mainly for wilderness protection. A large area of unmodified or slightly modified land, retaining its natural character and influence, without permanent or significant habitation, which is protected and managed so as to preserve its natural condition."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.1.2" ;
     skos:prefLabel "Wilderness area"@en ;
     lu:colour "#3F007D" .
@@ -2727,7 +2880,9 @@ luc:wilderness a skos:Concept ;
 luc:wind_electricity_generation a skos:Concept ;
     skos:broader luc:utilities ;
     skos:definition "Power generation from wind, including wind farms."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.3" ;
     skos:prefLabel "Wind electricity generation"@en .
 
@@ -3401,14 +3556,18 @@ luc:abandoned_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
     skos:changeNote "Changed notation at v0.4.0"@en ;
     skos:definition "Land where a previous pattern of agriculture may be observed but that is not currently under production, but not due to physical land degradation."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.8.2" ;
     skos:prefLabel "Abandoned land"@en .
 
 luc:airports_aerodromes a skos:Concept ;
     skos:broader luc:transport ;
     skos:definition "Locations from which aircraft flight operations take place, including areas used for the accommodation of aircraft and coordination of air cargo or passengers (including heliports)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.6.1" ;
     skos:prefLabel "Airports/aerodromes"@en .
 
@@ -3416,7 +3575,9 @@ luc:indoor_recreation a skos:Concept ;
     skos:broader luc:public_recreation_services ;
     skos:definition "Facilities designed for recreational activities conducted within enclosed or semi-enclosed structures."@en ;
     skos:example "Sports centres, gyms, swimming pools, indoor arenas."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.2.2" ;
     skos:prefLabel "Indoor recreation"@en ;
     lu:colour "#958273" .
@@ -3442,7 +3603,9 @@ luc:navigation_communication a skos:Concept ;
         "Notation changed from 3.6.5 to 3.5.8 at v0.4.0 when class 3.6.0 redefined to exclude navigation and communication infrastructure."@en ;
     skos:definition "Navigation and communication infrastructure."@en ;
     skos:example "Radar stations, beacons, lighthouses, TV and radio transmission towers."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.5.8" ;
     skos:prefLabel "Navigation and communication"@en .
 
@@ -3451,7 +3614,9 @@ luc:no_defined_use_ag a skos:Concept ;
     skos:changeNote "Changed notation at v0.4.0"@en ;
     skos:definition "Land cleared of vegetation where the current proposed land use is unknown."@en ;
     skos:example "Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.8.4" ;
     skos:prefLabel "No defined use"@en .
 
@@ -3459,7 +3624,9 @@ luc:outdoor_recreation a skos:Concept ;
     skos:broader luc:public_recreation_services ;
     skos:definition "Land areas dedicated to leisure activities conducted in natural or semi-natural settings, typically with considerable unsealed vegetated areas."@en ;
     skos:example "Parks, trails, sportsgrounds, camping grounds, zoos, botanic gardens, recreational reserves."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.2.1" ;
     skos:prefLabel "Outdoor recreation"@en ;
     skos:scopeNote "Parks or reserves with a high level of native bush or that are protected areas should be classified under class 1."@en,
@@ -3471,7 +3638,9 @@ luc:ports_water_transport a skos:Concept ;
     skos:definition "Harbour locations where ships dock to transfer people or cargo, including terrestrial parts and designated marine areas that are specifically designated and controlled for activities associated with the port."@en ;
     skos:example "Harbours, navigational channels."@en,
         "Ports, docks, and wharves."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.6.4" ;
     skos:prefLabel "Ports and water transport"@en ;
     skos:usageNote "The water attribute can be used to differentiate the terrestrial and marine parts of the same facility."@en .
@@ -3479,14 +3648,18 @@ luc:ports_water_transport a skos:Concept ;
 luc:railways a skos:Concept ;
     skos:broader luc:transport ;
     skos:definition "Permanent rail transport tracks and associated infrastructure, including stations and terminals; includes the full rail corridor required for safety clearance."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.6.3" ;
     skos:prefLabel "Railways"@en .
 
 luc:roads a skos:Concept ;
     skos:broader luc:transport ;
     skos:definition "The full roading corridor, including sealed road areas and unsealed roadside strips."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.6.2" ;
     skos:prefLabel "Roads"@en .
 
@@ -3496,7 +3669,9 @@ luc:unused_land a skos:Concept ;
     skos:definition "Land that is unused or unusable for productive agriculture or urban uses, such as cliffs, rock faces, boulders, and tors, where there are relatively low levels of disturbance."@en ;
     skos:example "A vacant farm, apparently undergoing natural succession."@en,
         "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "1.4.2" ;
     skos:prefLabel "Unused land"@en .
 
@@ -3555,7 +3730,9 @@ com:chickens a skos:Concept ;
 luc:intensive_horticulture a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Intensive forms of plant production, often with special-purpose improvements used for horticultural production."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:glasshouses_shadehouses,
         luc:production_nurseries ;
     skos:notation "2.5.0" ;
@@ -3568,7 +3745,8 @@ luc:unused_and_transitioning a skos:Concept ;
     skos:broader luc:conservation ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/36> ;
     skos:definition "Land unused for rural production and urban development, without particular conservation instruments, and without any apparent built structure; or land that is transitioning towards a vacant and considerably natural state."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:rehabilitating_land,
         luc:unused_land ;
     skos:notation "1.4.0" ;
@@ -3651,7 +3829,9 @@ com:grapes a skos:Concept ;
 luc:cultural_natural_heritage a skos:Concept ;
     skos:broader luc:conservation ;
     skos:definition "Conservation classes are for purposes other than biodiversity protecton."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:cultural_heritage,
         luc:indigenous_cultural_heritage,
         luc:natural_heritage ;
@@ -3662,7 +3842,9 @@ luc:cultural_natural_heritage a skos:Concept ;
 luc:grazing_modified_pasture_systems a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Grazing pasture and/or forage systems based on significant active modification or replacement of the natural vegetation."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:dairy,
         luc:extensive_dry_stock,
         luc:intensive_dry_stock ;
@@ -3676,7 +3858,9 @@ luc:grazing_modified_pasture_systems a skos:Concept ;
 luc:perennial_horticulture a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Crop plants living for more than 2 years that are intensively cultivated, usually involving a relatively high degree of nutrient, weed, and moisture control."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:other_perennial_horticulture,
         luc:tree_crops,
         luc:vine_fruits ;
@@ -3689,7 +3873,8 @@ luc:perennial_horticulture a skos:Concept ;
 luc:public_recreation_services a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0 ;
     skos:narrower luc:community_services,
         luc:indoor_recreation,
         luc:outdoor_recreation ;
@@ -3700,7 +3885,9 @@ luc:public_recreation_services a skos:Concept ;
 luc:vacant_transitioning_land_urban a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "This land-use type includes areas that are currently unused or undergoing a transition from one land use to another, but in this case with a clear transition towards or within other concepts under the built environment."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:brownfield_development,
         luc:greenfield_development,
         luc:vacant_land ;
@@ -3743,7 +3930,9 @@ luc:short_rotation_seasonal_cropping a skos:Concept ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/65>,
         "The explicit five year periodicity was added in v0.4.0."@en ;
     skos:definition "This class includes agricultural practices characterised by the cultivation of crops with rapid turnover cycles and seasonal planting patterns, typically optimised for efficient land use and high-yield production."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:arable_cropping,
         luc:arable_mixed_livestock_cropping,
         luc:seasonal_flowers_bulbs_turf,
@@ -3760,7 +3949,8 @@ luc:smallholder_farm a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:changeNote "Added at v0.4.0 to capture the gap between 3.1.4 Rural residential (0.4–2 ha) and commercial pastoral classes (2.2.0)."@en ;
     skos:definition "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.9.0" ;
     skos:prefLabel "Smallholder farm"@en ;
     skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
@@ -3774,7 +3964,8 @@ luc:transport a skos:Concept ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/69>,
         "Redefinition of class 3.6.0 to exclude navigation and communication infrastructure, which is now captured under 3.5.8. Renamed from 'Transport and communication'."@en ;
     skos:definition "Land allocated to infrastructure used for the transportation of goods or people."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:airports_aerodromes,
         luc:ports_water_transport,
         luc:railways,
@@ -3789,7 +3980,8 @@ luc:vacant_and_transitioning_land a skos:Concept ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/36>,
         "Preferred label changed from 'Land in transition' at v0.4.0"@en ;
     skos:definition "As a subclass of Production agriculture and plantations, land must recently have been used for agriculture or plantations."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:abandoned_land_ag,
         luc:degraded_land_ag,
         luc:no_defined_use_ag,
@@ -3815,7 +4007,9 @@ perm:covenant_conservation a skos:Concept ;
 luc:intensive_animal_production a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Intensive forms of non-pastoral animal production, livestock production facilities, or animal-holding yards."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:aquaculture,
         luc:horse_studs,
         luc:intensive_animal_containment,
@@ -3830,7 +4024,9 @@ luc:intensive_animal_production a skos:Concept ;
 luc:mining a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "Mining and extractive industries (including salt extraction from evaporation basins)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:evaporation_basins,
         luc:extractive_industry_not_in_use,
         luc:mines,
@@ -3844,7 +4040,9 @@ luc:mining a skos:Concept ;
 luc:plantation_forests a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Land on which plantations of trees or shrubs (native or exotic species) have been established (i.e. planted) for production, or environmental and resource protection purposes, including carbon forestry."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:exotic_plantation_forestry,
         luc:indigenous_plantation_forestry,
         luc:other_production_plantations,
@@ -3857,7 +4055,9 @@ luc:plantation_forests a skos:Concept ;
 luc:waste_treatment_disposal a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "Land uses dedicated to managing and processing waste materials (solid waste, wastewater, stormwater), primarily associated with industrial and urban activities, to mitigate environmental impacts and protect public health."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:landfills,
         luc:municipal_wastewater,
         luc:stormwater_management,
@@ -3870,7 +4070,9 @@ luc:waste_treatment_disposal a skos:Concept ;
 luc:water_wastewater_agriculture a skos:Concept ;
     skos:broader luc:production_agriculture_plantations ;
     skos:definition "Built water features associated with agricultural use."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:effluent_pond,
         luc:irrigation_reservoirs_canals,
         luc:stock_water,
@@ -3883,7 +4085,9 @@ luc:water_wastewater_agriculture a skos:Concept ;
 luc:commercial a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:entertainment,
         luc:healthcare,
         luc:hospitality,
@@ -3898,7 +4102,9 @@ luc:commercial a skos:Concept ;
 luc:manufacturing_industrial a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "Land uses dedicated to production, processing, and industrial activities, contributing to the production of goods and materials for commercial purposes."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:abattoirs,
         luc:farm_buildings_infrastructure,
         luc:food_processing_factory,
@@ -3911,7 +4117,9 @@ luc:manufacturing_industrial a skos:Concept ;
 
 luc:conservation a skos:Concept ;
     skos:definition "Land that has a relatively low level of human intervention. The land may be formally reserved by government for conservation purposes, or conserved through other legal or administrative arrangements. Areas may have multiple uses but nature conservation is a central consideration. (Some land may be unused because of a deliberate decision of the government or landowner, or due to circumstances)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:cultural_natural_heritage,
         luc:minimal_use_relatively_natural,
         luc:nature_cons,
@@ -3925,7 +4133,9 @@ luc:conservation a skos:Concept ;
 luc:nature_cons a skos:Concept ;
     skos:broader luc:conservation ;
     skos:definition "Nature conservation classes are determined by the classification scheme adopted for the Protected Areas Network of New Zealand (PAN-NZ)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:habitat_or_species_management,
         luc:national_park,
         luc:natural_feature_protection,
@@ -3940,7 +4150,9 @@ luc:community_services a skos:Concept ;
     skos:broader luc:public_recreation_services ;
     skos:definition "Land used for providing essential services and facilities to support the local community."@en ;
     skos:example "Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "3.2.3" ;
     skos:prefLabel "Community services"@en ;
     lu:colour "#E09962" .
@@ -3948,7 +4160,9 @@ luc:community_services a skos:Concept ;
 luc:minimal_use_relatively_natural a skos:Concept ;
     skos:broader luc:conservation ;
     skos:definition "This class includes land that is subject to relatively low levels of intervention or that is largely unused in the context of prime use or use for resource protection. This land may be covered with indigenous or exotic plant species. It includes land where the structure of the native vegetation generally remains intact despite deliberate use, although the floristics of the vegetation may have changed markedly (e.g. grazing on native tussock land)."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:carbon_forest_retained,
         luc:customary_use,
         luc:defence_land_natural_areas,
@@ -3965,7 +4179,9 @@ luc:minimal_use_relatively_natural a skos:Concept ;
 luc:residential a skos:Concept ;
     skos:broader luc:built_environment ;
     skos:definition "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:high_density_residential,
         luc:low_density_residential,
         luc:medium_density_residential,
@@ -3981,7 +4197,9 @@ luc:utilities a skos:Concept ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/69>,
         "Class 3.5.0 redefined at v0.4.0 to include naviation and communciation infrastructure, which was formerly captured under class 3.6.0."@en ;
     skos:definition "Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:electricity_substations_transmission,
         luc:fuel_powered_electricity_generation,
         luc:gas_treatment_storage_transmission,
@@ -3999,19 +4217,11 @@ lus:land_statuses a skos:ConceptScheme ;
     dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
     dct:title "NZLUM land statuses"@en .
 
-lus:nzlum0.3.0 a skos:ConceptScheme ;
-    dct:isReplacedBy lus:nzlum0.4.0 ;
-    dct:isVersionOf lus:nzlum ;
-    dct:issued "2025-06-30"^^xsd:date ;
-    owl:versionInfo "0.3.0" ;
-    skos:hasTopConcept luc:built_environment,
-        luc:conservation,
-        luc:production_agriculture_plantations ;
-    adms:status lu_status:superseded .
-
 luc:production_agriculture_plantations a skos:Concept ;
     skos:definition "Land used principally for primary production, where native vegetation has largely been replaced by introduced species through clearing, the sowing of new species, the application of fertilisers, or the dominance of volunteer species. Includes plantation forests, pasture production for stock, cropping and fodder production, and horticultural production."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:grazing_modified_pasture_systems,
         luc:intensive_animal_production,
         luc:intensive_horticulture,
@@ -4029,7 +4239,9 @@ luc:production_agriculture_plantations a skos:Concept ;
 
 luc:built_environment a skos:Concept ;
     skos:definition "Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.3.0,
+        lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:narrower luc:commercial,
         luc:manufacturing_industrial,
         luc:mining,
@@ -4056,16 +4268,6 @@ wtr:lake a skos:Concept ;
     skos:usageNote "Matches any value prefixed with 'lake' (e.g. 'lake bed')."@en ;
     lu:colour "#C3DFFF" .
 
-lus:nzlum0.5.0 a skos:ConceptScheme ;
-    dct:created "2026-12-09"^^xsd:date ;
-    dct:isVersionOf lus:nzlum ;
-    owl:versionInfo "0.5.0" ;
-    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
-    skos:hasTopConcept luc:built_environment,
-        luc:conservation,
-        luc:production_agriculture_plantations ;
-    adms:status lu_status:draft .
-
 lus:land_holders a skos:ConceptScheme ;
     dct:created "2026-12-14"^^xsd:date ;
     dct:source <https://github.com/manaakiwhenua/nzsluc/issues/97> ;
@@ -4084,6 +4286,16 @@ lus:management_practices a skos:ConceptScheme ;
     dct:issued "2026-02-19"^^xsd:date ;
     dct:title "NZLUM management practices"@en .
 
+lus:nzlum0.3.0 a skos:ConceptScheme ;
+    dct:isReplacedBy lus:nzlum0.4.0 ;
+    dct:isVersionOf lus:nzlum ;
+    dct:issued "2025-06-30"^^xsd:date ;
+    owl:versionInfo "0.3.0" ;
+    skos:hasTopConcept luc:built_environment,
+        luc:conservation,
+        luc:production_agriculture_plantations ;
+    adms:status lu_status:superseded .
+
 lus:nzlum0.4.0 a skos:ConceptScheme ;
     dct:isVersionOf lus:nzlum ;
     dct:issued "2026-02-13"^^xsd:date ;
@@ -4093,6 +4305,16 @@ lus:nzlum0.4.0 a skos:ConceptScheme ;
         luc:conservation,
         luc:production_agriculture_plantations ;
     adms:status lu_status:published .
+
+lus:nzlum0.5.0 a skos:ConceptScheme ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:isVersionOf lus:nzlum ;
+    owl:versionInfo "0.5.0" ;
+    skos:changeNote "Draft. Assigns an lu:colour to every class (80 classes had none in 0.4.0) and revises 20 existing colours so that each secondary owns one hue, tertiaries form a lightness ladder within it, and true blue is left free for the water attribute. Further class changes for v0.5 are in progress."@en ;
+    skos:hasTopConcept luc:built_environment,
+        luc:conservation,
+        luc:production_agriculture_plantations ;
+    adms:status lu_status:draft .
 
 lus:commodities a skos:ConceptScheme ;
     dct:issued "2026-02-19"^^xsd:date ;

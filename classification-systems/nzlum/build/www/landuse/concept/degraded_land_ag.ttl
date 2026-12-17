@@ -29,7 +29,8 @@ luc:degraded_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
     skos:changeNote "Changed notation at v0.4.0"@en ;
     skos:definition "Unused land that is degraded through erosion or flood events that is not being rehabilitated."@en ;
-    skos:inScheme lus:nzlum0.4.0 ;
+    skos:inScheme lus:nzlum0.4.0,
+        lus:nzlum0.5.0 ;
     skos:notation "2.8.3" ;
     skos:prefLabel "Degraded land"@en ;
     skos:usageNote "Can include contaminated land."@en ;
