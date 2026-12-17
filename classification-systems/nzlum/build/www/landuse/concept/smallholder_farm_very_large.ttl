@@ -31,12 +31,11 @@ luc:smallholder_farm_very_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha."@en ;
     skos:editorialNote "Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.4" ;
     skos:prefLabel "Smallholder farm – very large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     foaf:isPrimaryTopicOf luc:smallholder_farm_very_large.html ;
     lu:colour "#E5D64F" .
 

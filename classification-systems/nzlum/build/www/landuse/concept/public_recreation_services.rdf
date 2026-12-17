@@ -25,6 +25,7 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/public_recreation_services">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
     <skos:definition xml:lang="en">Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/community_services"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/indoor_recreation"/>

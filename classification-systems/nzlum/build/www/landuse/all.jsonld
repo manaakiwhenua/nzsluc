@@ -4167,9 +4167,17 @@
         "@language": "en",
         "@value": "Land where a previous pattern of agriculture may be observed but that is not currently under production, but not due to physical land degradation."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.8.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -4186,9 +4194,17 @@
         "@language": "en",
         "@value": "Areas with specialised improvements for the slaughter of stock and the preparation of meat for the wholesale market."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.4.6",
       "skos:prefLabel": {
         "@language": "en",
@@ -4205,9 +4221,17 @@
         "@language": "en",
         "@value": "Locations from which aircraft flight operations take place, including areas used for the accommodation of aircraft and coordination of air cargo or passengers (including heliports)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.6.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -4265,9 +4289,17 @@
         "@language": "en",
         "@value": "Controlled cultivation of aquatic organisms (e.g. fish, molluscs, algae) in natural or artificial environments, typically for food production, but also for stock feeds, pharmaceutical uses, biofuels, etc."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.6.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -4284,9 +4316,17 @@
         "@language": "en",
         "@value": "Predominantly grain, seed, or fodder crops (and over time may include vegetable rotations). May be used for dairy support."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.3.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -4307,9 +4347,17 @@
         "@language": "en",
         "@value": "Predominantly grain, seed, or fodder crops; over time it may include short-term (c. 1–3 years) pasture and livestock rotations, and/or vegetable rotations. Pasture and livestock rotations may occur less than 50% of the time.."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.3.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -4376,9 +4424,17 @@
         "@language": "en",
         "@value": "Areas of active redevelopment of previously developed (often industrial) land that may be abandoned, contaminated, or under-utilised, to rehabilitate and repurpose sites for new urban activities."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.9.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -4396,9 +4452,17 @@
         "@language": "en",
         "@value": "Land uses that involve high levels of interference with natural processes, generally in association with the built environment of closer settlement and supporting infrastructure. The level of intervention may be high enough to completely remodel the natural landscape – the vegetation, surface and groundwater systems, and land surface."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:commercial"
@@ -4451,9 +4515,17 @@
         "@language": "en",
         "@value": "Retained (non-planted) indigenous vegetation set aside for carbon credits."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.8",
       "skos:prefLabel": {
         "@language": "en",
@@ -4553,9 +4625,17 @@
         "@language": "en",
         "@value": "Land in a built environment context used for private-sector economic activities, including retail, office, hospitality, entertainment, healthcare, transportation, and warehousing."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:entertainment"
@@ -4656,9 +4736,17 @@
         "@language": "en",
         "@value": "Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.2.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -4672,9 +4760,17 @@
         "@language": "en",
         "@value": "Land that has a relatively low level of human intervention. The land may be formally reserved by government for conservation purposes, or conserved through other legal or administrative arrangements. Areas may have multiple uses but nature conservation is a central consideration. (Some land may be unused because of a deliberate decision of the government or landowner, or due to circumstances)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:cultural_natural_heritage"
@@ -4716,9 +4812,17 @@
         "@language": "en",
         "@value": "Cultural heritage areas (e.g. historical mining sites, selected DOC 'iconic sites', Toru Whenua and other cultural landmarks)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.2.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -4736,9 +4840,17 @@
         "@language": "en",
         "@value": "Conservation classes are for purposes other than biodiversity protecton."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:cultural_heritage"
@@ -4766,9 +4878,17 @@
         "@language": "en",
         "@value": "Natural environments associated with traditional and sustainable Indigenous food-gathering practices (mahinga kai)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -4794,9 +4914,17 @@
         "@language": "en",
         "@value": "Land on which milking cows (or other stock, such as goats or sheep) are grazed during the milking season, where dairy is the primary purpose of the land."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.2.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -4881,9 +5009,17 @@
           "@value": "Waiouru Military Camp"
         }
       ],
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.6",
       "skos:prefLabel": {
         "@language": "en",
@@ -4908,9 +5044,14 @@
         "@language": "en",
         "@value": "Unused land that is degraded through erosion or flood events that is not being rehabilitated."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.8.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -5019,9 +5160,17 @@
         "@language": "en",
         "@value": "Effluent ponds typically associated with dairying."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.7.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5042,9 +5191,17 @@
         "@language": "en",
         "@value": "Substations, transformers, high-voltage transmission towers."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -5102,9 +5259,17 @@
         "@language": "en",
         "@value": "Cinemas, theatres, amusement parks, casinos, concert venues."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.3.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -5121,9 +5286,17 @@
         "@language": "en",
         "@value": "Land, usually under vegetative cover, used for non-production or environmental purposes (e.g. prevention of land degradation, windbreaks, shade, shelter). Includes land with a primary purpose of flood management (e.g. stop banks, spillways)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.7",
       "skos:prefLabel": {
         "@language": "en",
@@ -5150,9 +5323,17 @@
         "@language": "en",
         "@value": "Basins and associated facilities used for evaporation of water from irrigation drainage or (predominantly) salt extraction."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.7.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -5173,9 +5354,17 @@
         "@language": "en",
         "@value": "An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (exotic species)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.1.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -5203,9 +5392,17 @@
         "@language": "en",
         "@value": "Grazing on modified pastures with relatively fewer inputs, lower likelihood of irrigation, and lower stocking rates; more likely on hill, hard-hill, or high-country terrain."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.2.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -5240,9 +5437,17 @@
         "@language": "en",
         "@value": "Land undergoing rehabilitation after mining activities, and unmined land within a mining permit."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.7.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -5263,9 +5468,17 @@
         "@language": "en",
         "@value": "Barns, silos, storage sheds, and irrigation systems."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.4.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -5287,9 +5500,17 @@
         "@value": "An area where the principal use is food processing, packaging, and preservation. The building is most likely to be purpose built and may have extensive plant and equipment included."
       },
       "skos:example": "Cannery; milk production plant.",
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.4.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5306,9 +5527,17 @@
         "@language": "en",
         "@value": "Facilities that produce electricity by burning fossil fuels such as coal, oil, and natural gas."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -5329,9 +5558,17 @@
         "@language": "en",
         "@value": "Treatment plants, storage facilities, pipelines."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.6",
       "skos:prefLabel": {
         "@language": "en",
@@ -5348,9 +5585,17 @@
         "@language": "en",
         "@value": "An area used for manufacturing, assembly, or repairs of various products."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.4.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -5371,9 +5616,17 @@
         "@language": "en",
         "@value": "Controlled-environment structures for protected cultivation of plants, including vegetable and floriculture production."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.5.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5395,9 +5648,17 @@
         "@language": "en",
         "@value": "Grazing pasture and/or forage systems based on significant active modification or replacement of the natural vegetation."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:dairy"
@@ -5439,9 +5700,17 @@
         "@language": "en",
         "@value": "Land uses based on grazing by domestic stock on native vegetation where there has been limited or no deliberate attempt at pasture modification (e.g. native tussock grazing). Some change in species composition may have occurred."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -5462,9 +5731,17 @@
         "@language": "en",
         "@value": "Previously undeveloped or agricultural land zoned for or undergoing new construction projects or urban expansion, involving conversion of rural or natural areas into built uses."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.9.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5481,9 +5758,17 @@
         "@language": "en",
         "@value": "An area managed as an aquifer recharge zone."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5505,9 +5790,17 @@
         "@language": "en",
         "@value": "Protected area managed mainly for conservation through management intervention. An area of land or sea subject to active intervention for management purposes to ensure the maintenance of habitats or to meet the requirements of specific species. This may include areas on private land."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -5569,9 +5862,14 @@
         "@language": "en",
         "@value": "Hospitals, specialist clinics, physiotherapists, medical offices, laboratories"
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:notation": "3.3.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -5589,9 +5887,14 @@
         "@language": "en",
         "@value": "Areas characterised by a high concentration of housing units per unit of land area, typically in multi-storey buildings or high-rise developments, often found in urban centres supporting high population density."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:notation": "3.1.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -5608,9 +5911,17 @@
         "@language": "en",
         "@value": "Establishments focused on the breeding and raising of horses."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.6.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -5635,9 +5946,17 @@
         "@language": "en",
         "@value": "Hotels, motels, resorts, bed and breakfast establishments, restaurants, bars, nightclubs."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.3.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -5654,9 +5973,17 @@
         "@language": "en",
         "@value": "Facilities that use the energy of flowing or falling water (typically hydroelectric dams) to generate electricity."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5677,9 +6004,17 @@
         "@language": "en",
         "@value": "Indigenous cultural heritage sites and areas (e.g. historical pā sites, New Zealand land wars sites, and other indigenous heritage sites)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.2.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -5700,9 +6035,17 @@
         "@language": "en",
         "@value": "An area managed for pulpwood or saw-log production, or for carbon sequestration and carbon credits (native species)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.1.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5734,9 +6077,17 @@
         "@language": "en",
         "@value": "Sports centres, gyms, swimming pools, indoor arenas."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.2.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5753,9 +6104,17 @@
         "@language": "en",
         "@value": "Facilities or systems designed to confine and manage animals, including feed lots, pens, dairy sheds and yards, and herd homes, where animals are raised intensively for meat production or other purposes."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.6.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -5773,9 +6132,17 @@
         "@language": "en",
         "@value": "Intensive forms of non-pastoral animal production, livestock production facilities, or animal-holding yards."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:aquaculture"
@@ -5829,9 +6196,17 @@
         "@language": "en",
         "@value": "Non-milking platform grazing land with higher inputs (e.g. fertiliser), higher likelihood of irrigation, and higher stocking rates; typically on flat or rolling terrain."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.2.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -5857,9 +6232,17 @@
         "@language": "en",
         "@value": "Intensive forms of plant production, often with special-purpose improvements used for horticultural production."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:glasshouses_shadehouses"
@@ -5894,9 +6277,17 @@
         "@language": "en",
         "@value": "Land used for water storage, management, or distribution intended for agricultural purposes; areas allocated for irrigation for agricultural purposes."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.7.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -6005,9 +6396,17 @@
         "@value": "Designated areas for disposal of solid waste, where waste materials are deposited, compacted, and covered to reduce contamination and control emissions."
       },
       "skos:example": "Landfills designed to receive inert construction materials.",
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.8.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -6035,9 +6434,14 @@
         "@language": "en",
         "@value": "Residential properties within urban boundaries that fall within large-lot or low-density residential zones and are often single-family, one- to two- storey houses with yards and landscaping and lower population density."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:notation": "3.1.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6058,9 +6462,17 @@
         "@language": "en",
         "@value": "Car plant, paper mill."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.4.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6078,9 +6490,17 @@
         "@language": "en",
         "@value": "Land uses dedicated to production, processing, and industrial activities, contributing to the production of goods and materials for commercial purposes."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:abattoirs"
@@ -6159,9 +6579,14 @@
         "@language": "en",
         "@value": "Townhouses, terraced housing, low-rise apartments."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:notation": "3.1.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -6182,9 +6607,17 @@
         "@language": "en",
         "@value": "Land from which minerals, precious stones or coal is being extracted, including open-cut and deep-shaft mines."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.7.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -6202,9 +6635,17 @@
         "@language": "en",
         "@value": "This class includes land that is subject to relatively low levels of intervention or that is largely unused in the context of prime use or use for resource protection. This land may be covered with indigenous or exotic plant species. It includes land where the structure of the native vegetation generally remains intact despite deliberate use, although the floristics of the vegetation may have changed markedly (e.g. grazing on native tussock land)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:carbon_forest_retained"
@@ -6252,9 +6693,17 @@
         "@language": "en",
         "@value": "Mining and extractive industries (including salt extraction from evaporation basins)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:evaporation_basins"
@@ -6292,9 +6741,17 @@
         "@language": "en",
         "@value": "Wastewater generated from residential, commercial, and industrial activities within urban areas requiring treatment before discharge or reuse; includes municipal wastewater ponds and sewerage pipelines."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.8.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6316,9 +6773,17 @@
         "@language": "en",
         "@value": "Protected area managed mainly for ecosystem conservation and recreation. A natural area of land, designated to:\n\n  a) protect the ecological integrity of one or more ecosystems for the current and future generations;\n\n  b) exclude exploitation or occupation detrimental to the purposes of designation of the area; and\n\n  c) provide a foundation for spiritual, scientific, educational, recreational and visitor opportunities, all of which must be environmentally and culturally compatible."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6340,9 +6805,17 @@
         "@language": "en",
         "@value": "Protected area managed for conservation of specific natural features. An area containing one or more specific natural or cultural features that are of outstanding value because of their inherent rarity, representative or aesthetic qualities, or cultural significance."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -6359,9 +6832,17 @@
         "@language": "en",
         "@value": "Protected areas for the conservation of specific natural features and landscapes (e.g. UNESCO Global Geoparks)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.2.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6378,9 +6859,17 @@
         "@language": "en",
         "@value": "Nature conservation classes are determined by the classification scheme adopted for the Protected Areas Network of New Zealand (PAN-NZ)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:habitat_or_species_management"
@@ -6433,9 +6922,17 @@
         "@language": "en",
         "@value": "Radar stations, beacons, lighthouses, TV and radio transmission towers."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.8",
       "skos:prefLabel": {
         "@language": "en",
@@ -6460,9 +6957,17 @@
         "@language": "en",
         "@value": "Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.8.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -6483,9 +6988,17 @@
         "@language": "en",
         "@value": "Corporate offices, professional services, banks, government buildings, business parks, coworking spaces."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.3.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -6503,9 +7016,17 @@
         "@language": "en",
         "@value": "Land under forms of nature conservation protection that fall outside the scope of the CAPAD classification. This includes heritage agreements, voluntary conservation arrangements, registered property agreements, and recreation areas with primarily native cover ."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.7",
       "skos:prefLabel": {
         "@language": "en",
@@ -6523,9 +7044,17 @@
         "@language": "en",
         "@value": "Perennial plants beyond tree crops and vine fruits, such as berries (e.g. strawberries, blueberries), perennial herbs (e.g. lavender, rosemary), and ornamental perennials (e.g. roses, lilies)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.4.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6542,9 +7071,17 @@
         "@language": "en",
         "@value": "An area managed for non-pulpwood production, including oil, wildflowers, and honey plantations."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.1.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6570,9 +7107,17 @@
         "@language": "en",
         "@value": "Parks, trails, sportsgrounds, camping grounds, zoos, botanic gardens, recreational reserves."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.2.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -6600,9 +7145,17 @@
         "@language": "en",
         "@value": "Crop plants living for more than 2 years that are intensively cultivated, usually involving a relatively high degree of nutrient, weed, and moisture control."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:other_perennial_horticulture"
@@ -6668,9 +7221,17 @@
         "@language": "en",
         "@value": "Facilities designed for the intensive rearing of pigs."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.6.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -6688,9 +7249,17 @@
         "@language": "en",
         "@value": "Land on which plantations of trees or shrubs (native or exotic species) have been established (i.e. planted) for production, or environmental and resource protection purposes, including carbon forestry."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:exotic_plantation_forestry"
@@ -6725,9 +7294,17 @@
         "@language": "en",
         "@value": "An area managed for environmental and indirect production uses (e.g. prevention of land degradation, windbreaks, shade, and shelter) where trees or shrubs have been planted."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.1.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -6754,9 +7331,17 @@
           "@value": "Ports, docks, and wharves."
         }
       ],
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.6.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -6777,9 +7362,17 @@
         "@language": "en",
         "@value": "Specialised dacilities dedicated to the intensive production of domestic fowl (e.g. chickens, turkeys, ducks, geese) for meat or egg production."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.6.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -6793,9 +7386,17 @@
         "@language": "en",
         "@value": "Land used principally for primary production, where native vegetation has largely been replaced by introduced species through clearing, the sowing of new species, the application of fertilisers, or the dominance of volunteer species. Includes plantation forests, pasture production for stock, cropping and fodder production, and horticultural production."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:grazing_modified_pasture_systems"
@@ -6856,9 +7457,17 @@
         "@language": "en",
         "@value": "Commercial production from retained (non-plantation) native forests and related activities on public and private land (e.g. selective native timber production without clearfelling, and other non-sawlong, non-pulpwood, native forest products including oil, wildflowers, firewood, fenceposts, and mānuka/kānuka honey)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -6875,9 +7484,17 @@
         "@language": "en",
         "@value": "Specialised intensive horticultural facilities dedicated to propagating and growing plants for commercial purposes (outdoor or under cover)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.5.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -6909,9 +7526,17 @@
         "@language": "en",
         "@value": "Protected area managed mainly for landscape conservation and recreation. An area of land where the interaction of people and nature over time has produced a distinct character with significant aesthetic, cultural or ecological value, and often high biodiversity."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.6",
       "skos:prefLabel": {
         "@language": "en",
@@ -6929,9 +7554,14 @@
         "@language": "en",
         "@value": "Land designated for recreational facilities and community amenities, serving recreational needs and essential functions of the local population."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:community_services"
@@ -6959,9 +7589,17 @@
         "@language": "en",
         "@value": "Land from which stone, gravel, clay, slate, sand, soil, rock, or other construction materials are being extracted."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.7.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -6978,9 +7616,17 @@
         "@language": "en",
         "@value": "Permanent rail transport tracks and associated infrastructure, including stations and terminals; includes the full rail corridor required for safety clearance."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.6.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -7041,9 +7687,14 @@
         "@language": "en",
         "@value": "Degraded land (e.g. due to erosion or flood damage) that is being actively rehabilitated through planting with indigenous or exotic species to return land to a natural state."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.4.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7065,9 +7716,14 @@
         "@language": "en",
         "@value": "Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.8.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7126,9 +7782,17 @@
         "@language": "en",
         "@value": "Land uses primarily designated for private, long-term human habitation, encompassing a variety of housing types and densities."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:high_density_residential"
@@ -7171,9 +7835,17 @@
         "@language": "en",
         "@value": "Shops, supermarkets, shopping malls, convenience stores, suburban dairies, and other retail outlets."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.3.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7190,9 +7862,17 @@
         "@language": "en",
         "@value": "The full roading corridor, including sealed road areas and unsealed roadside strips."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.6.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -7214,9 +7894,17 @@
         "@language": "en",
         "@value": "In land fragmentation analyses, parcels greater than 2 ha in size (with or without a dwelling) have been considered non-residential. The term lifestyle is disfavoured in this context, as it is not a landuse but rather it indicates that some form of primary production does occur but that it is not the resident's primary source of income. Thus the term 'lifestyle' reflects a motivation for a particular land use, but is not itself a useful land use."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.1.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -7247,9 +7935,17 @@
         "@language": "en",
         "@value": "An area with special improvements for the processing (milling and curing) of raw timber, wood products, and by-products."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.4.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -7266,9 +7962,17 @@
         "@language": "en",
         "@value": "Cultivation of seasonal ornamental flowers, bulbs, and turf grass for commercial purposes."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.3.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -7289,9 +7993,17 @@
         "@language": "en",
         "@value": "Crop plants living for less than 2 years that are intensively cultivated; predominantly rotations of vegetable crops or seasonal fruits grown for human consumption."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.3.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -7326,9 +8038,17 @@
         "@language": "en",
         "@value": "This class includes agricultural practices characterised by the cultivation of crops with rapid turnover cycles and seasonal planting patterns, typically optimised for efficient land use and high-yield production."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:arable_cropping"
@@ -7382,9 +8102,14 @@
         "@language": "en",
         "@value": "A rural property larger than a rural residential property (> 2 ha) but where the primary motivation is still residential rather than commercial agricultural production, and where any land management is low-intensity and incidental to the residential occupation."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.9.0",
       "skos:prefLabel": {
         "@language": "en",
@@ -7433,7 +8158,7 @@
       ],
       "skos:definition": {
         "@language": "en",
-        "@value": "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."
+        "@value": "A smallholder farm whose rating unit has a land area greater than 8 ha and up to 20 ha."
       },
       "skos:editorialNote": {
         "@language": "en",
@@ -7446,10 +8171,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Smallholder farm – large"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
       }
     },
     {
@@ -7474,7 +8195,7 @@
       ],
       "skos:definition": {
         "@language": "en",
-        "@value": "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."
+        "@value": "A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha."
       },
       "skos:editorialNote": {
         "@language": "en",
@@ -7487,10 +8208,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Smallholder farm – medium"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
       }
     },
     {
@@ -7515,7 +8232,7 @@
       ],
       "skos:definition": {
         "@language": "en",
-        "@value": "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."
+        "@value": "A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha."
       },
       "skos:editorialNote": {
         "@language": "en",
@@ -7528,10 +8245,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Smallholder farm – small"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
       }
     },
     {
@@ -7556,7 +8269,7 @@
       ],
       "skos:definition": {
         "@language": "en",
-        "@value": "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."
+        "@value": "A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha."
       },
       "skos:editorialNote": {
         "@language": "en",
@@ -7569,10 +8282,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Smallholder farm – very large"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
       }
     },
     {
@@ -7585,9 +8294,17 @@
         "@language": "en",
         "@value": "Facilities that harness sunlight using photovoltaic cells or solar thermal systems to generate electricity."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -7604,9 +8321,17 @@
         "@language": "en",
         "@value": "Reservoirs or farm dams on agricultural land for the purpose of supplying drinking-water for stock."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.7.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7627,9 +8352,17 @@
         "@language": "en",
         "@value": "Detention basins, drainage systems, retention ponds, rain gardens, wetlands."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.8.5",
       "skos:prefLabel": {
         "@language": "en",
@@ -7651,9 +8384,17 @@
         "@language": "en",
         "@value": "Protected area managed mainly for science. An area of land possessing outstanding or representative ecosystems, geological or physiological features or species, which is available primarily for scientific research and/or environmental monitoring."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7670,9 +8411,17 @@
         "@language": "en",
         "@value": "An area managed as a catchment for water supply."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.3.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7689,9 +8438,17 @@
         "@language": "en",
         "@value": "Tailings dumps and dams for storage or treatment of waste material left over after extraction, often stored in containment facilities or ponds (including quarrying output)."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.7.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -7708,9 +8465,17 @@
         "@language": "en",
         "@value": "Facilities where solid waste is collected, sorted, processed, and prepared for recycling or transfer to landfills or other disposal sites."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.8.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -7737,9 +8502,14 @@
         "@language": "en",
         "@value": "Land allocated to infrastructure used for the transportation of goods or people."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:airports_aerodromes"
@@ -7820,9 +8590,17 @@
         "@language": "en",
         "@value": "Privately owned land associated with the movement and storage of goods, including distribution centres, warehouses, logistics facilities, car dealerships, and commercial parking lots."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.3.6",
       "skos:prefLabel": {
         "@language": "en",
@@ -7843,9 +8621,17 @@
         "@language": "en",
         "@value": "Long-term cultivated plants, typically trees or woody shrubs, grown for fruits, nuts, or other edible parts. These crops require intensive management practices aimed at ensuring optimal growth, productivity, and quality over multiple years."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.4.1",
       "skos:prefLabel": {
         "@language": "en",
@@ -7876,9 +8662,14 @@
         "@language": "en",
         "@value": "Land unused for rural production and urban development, without particular conservation instruments, and without any apparent built structure; or land that is transitioning towards a vacant and considerably natural state."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:rehabilitating_land"
@@ -7958,9 +8749,17 @@
           "@value": "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."
         }
       ],
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.4.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -8024,9 +8823,17 @@
         "@language": "en",
         "@value": "Land allocated to providing electricity, gas, or water; or for navigation and communication infrastructure."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:electricity_substations_transmission"
@@ -8079,9 +8886,14 @@
         "@language": "en",
         "@value": "As a subclass of Production agriculture and plantations, land must recently have been used for agriculture or plantations."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:abandoned_land_ag"
@@ -8117,9 +8929,17 @@
         "@language": "en",
         "@value": "Derelict land and developed land that is idle."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.9.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -8137,9 +8957,17 @@
         "@language": "en",
         "@value": "This land-use type includes areas that are currently unused or undergoing a transition from one land use to another, but in this case with a clear transition towards or within other concepts under the built environment."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:brownfield_development"
@@ -8167,9 +8995,17 @@
         "@language": "en",
         "@value": "Fruit-bearing plants that grow on vines or trailing stems, often requiring support structures (e.g. trellises, arbours). These plants produce fruits that typically hang from vines and may include grapes, kiwifruit, and passionfruit. Vine fruit cultivation involves specific management practices such as pruning, training, trellising, and pest and disease control specific to vine plants."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.4.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -8187,9 +9023,17 @@
         "@language": "en",
         "@value": "Land uses dedicated to managing and processing waste materials (solid waste, wastewater, stormwater), primarily associated with industrial and urban activities, to mitigate environmental impacts and protect public health."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:landfills"
@@ -8227,9 +9071,17 @@
         "@language": "en",
         "@value": "Irrigation, groundwater recharge, soil fertility enhancement."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.8.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -8250,9 +9102,17 @@
         "@language": "en",
         "@value": "Facilities and infrastructure for extracting, purifying, treating, and transporting water from natural sources to meet human needs."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.7",
       "skos:prefLabel": {
         "@language": "en",
@@ -8273,9 +9133,17 @@
         "@language": "en",
         "@value": "Land used for effluent disposal"
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.7.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -8296,9 +9164,17 @@
         "@language": "en",
         "@value": "Constructed or natural wetlands used to improve water quality prior to discharge."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.7.4",
       "skos:prefLabel": {
         "@language": "en",
@@ -8316,9 +9192,17 @@
         "@language": "en",
         "@value": "Built water features associated with agricultural use."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:effluent_pond"
@@ -8357,9 +9241,17 @@
         "@language": "en",
         "@value": "Protected area managed mainly for wilderness protection. A large area of unmodified or slightly modified land, retaining its natural character and influence, without permanent or significant habitation, which is protected and managed so as to preserve its natural condition."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.1.2",
       "skos:prefLabel": {
         "@language": "en",
@@ -8376,9 +9268,17 @@
         "@language": "en",
         "@value": "Power generation from wind, including wind farms."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.5.3",
       "skos:prefLabel": {
         "@language": "en",
@@ -9524,12 +10424,35 @@
       }
     },
     {
+      "@id": "perm:fishing",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A mapped fishing management area, such as a no-take area or a customary fisheries management area; the type of area is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "fishing",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: Department of Conservation marine reserves; Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type of area is known. Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."
+      }
+    },
+    {
       "@id": "perm:fishing_areas",
       "@type": "skos:Collection",
       "skos:inScheme": {
         "@id": "lus:permissions"
       },
       "skos:member": [
+        {
+          "@id": "perm:fishing"
+        },
         {
           "@id": "perm:fishing_customary"
         },
@@ -9551,6 +10474,9 @@
     {
       "@id": "perm:fishing_customary",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."
@@ -9609,6 +10535,9 @@
     {
       "@id": "perm:fishing_no_take",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:fishing"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."
@@ -9627,8 +10556,31 @@
       }
     },
     {
+      "@id": "perm:forestry",
+      "@type": "skos:Concept",
+      "skos:definition": {
+        "@language": "en",
+        "@value": "A registered interest under which land owned by another is used for forestry, such as a forestry right or a Crown forestry licence; the type is not specified."
+      },
+      "skos:inScheme": {
+        "@id": "lus:permissions"
+      },
+      "skos:notation": "forestry",
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."
+      },
+      "skos:usageNote": {
+        "@language": "en",
+        "@value": "Prefer a more specific term where the type of interest is known. Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."
+      }
+    },
+    {
       "@id": "perm:forestry_licence_crown",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:forestry"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."
@@ -9645,6 +10597,9 @@
     {
       "@id": "perm:forestry_right",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:forestry"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."
@@ -9667,7 +10622,7 @@
       "@type": "skos:Concept",
       "skos:definition": {
         "@language": "en",
-        "@value": "Hunting is permitted; the type of hunting area is not specified."
+        "@value": "A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified."
       },
       "skos:inScheme": {
         "@id": "lus:permissions"
@@ -9729,6 +10684,9 @@
     {
       "@id": "perm:hunting_prohibited",
       "@type": "skos:Concept",
+      "skos:broader": {
+        "@id": "perm:hunting"
+      },
       "skos:definition": {
         "@language": "en",
         "@value": "Hunting is prohibited, for example in some national park, reserve or ecological areas."
@@ -9739,7 +10697,7 @@
       "skos:notation": "hunting prohibited",
       "skos:scopeNote": {
         "@language": "en",
-        "@value": "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."
+        "@value": "Source: Department of Conservation hunting areas."
       }
     },
     {
@@ -9951,6 +10909,9 @@
         },
         {
           "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry"
         },
         {
           "@id": "perm:forestry_licence_crown"

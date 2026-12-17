@@ -32,9 +32,14 @@
         "@language": "en",
         "@value": "Hospitals, specialist clinics, physiotherapists, medical offices, laboratories"
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        }
+      ],
       "skos:notation": "3.3.5",
       "skos:prefLabel": {
         "@language": "en",

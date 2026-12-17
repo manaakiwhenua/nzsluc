@@ -15,7 +15,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Protected area managed mainly for conservation through management intervention. An area of land or sea subject to active intervention for management purposes to ensure the maintenance of habitats or to meet the requirements of specific species. This may include areas on private land.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.5</skos:notation>
     <skos:prefLabel xml:lang="en">Habitat or species management area</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

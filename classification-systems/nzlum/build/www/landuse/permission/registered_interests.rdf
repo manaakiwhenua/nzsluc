@@ -38,6 +38,9 @@
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip">
     <skos:notation>esplanade strip</skos:notation>
   </rdf:Description>
+  <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry">
+    <skos:notation>forestry</skos:notation>
+  </rdf:Description>
   <rdf:Description rdf:about="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown">
     <skos:notation>forestry licence crown</skos:notation>
   </rdf:Description>
@@ -64,6 +67,7 @@
     <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/easement_public_access"/>
     <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/emissions_trading_forest"/>
     <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/esplanade_strip"/>
+    <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry"/>
     <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_licence_crown"/>
     <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/forestry_right"/>
     <skos:member rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/permission/profit_a_prendre"/>

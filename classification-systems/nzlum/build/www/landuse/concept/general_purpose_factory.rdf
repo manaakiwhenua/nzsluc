@@ -13,7 +13,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">An area used for manufacturing, assembly, or repairs of various products.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.1</skos:notation>
     <skos:prefLabel xml:lang="en">General purpose factory</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes some specialised or purpose-built machinery and equipment for mass production across multiple industries.</skos:scopeNote>

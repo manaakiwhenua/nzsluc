@@ -59,6 +59,10 @@
       "skos:notation": "esplanade strip"
     },
     {
+      "@id": "perm:forestry",
+      "skos:notation": "forestry"
+    },
+    {
       "@id": "perm:forestry_licence_crown",
       "skos:notation": "forestry licence crown"
     },
@@ -112,6 +116,9 @@
         },
         {
           "@id": "perm:esplanade_strip"
+        },
+        {
+          "@id": "perm:forestry"
         },
         {
           "@id": "perm:forestry_licence_crown"

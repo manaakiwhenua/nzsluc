@@ -15,7 +15,9 @@
     <skos:changeNote xml:lang="en">Changed notation at v0.4.0</skos:changeNote>
     <skos:definition xml:lang="en">Land cleared of vegetation where the current proposed land use is unknown.</skos:definition>
     <skos:example xml:lang="en">Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.8.4</skos:notation>
     <skos:prefLabel xml:lang="en">No defined use</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

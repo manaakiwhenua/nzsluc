@@ -28,9 +28,17 @@
         "@language": "en",
         "@value": "Land being prepared for new primary production use (farms, mines, etc.) but where the precise nature of the proposed land use is unknown."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "2.8.4",
       "skos:prefLabel": {
         "@language": "en",

@@ -41,7 +41,7 @@
       ],
       "skos:definition": {
         "@language": "en",
-        "@value": "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."
+        "@value": "A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha."
       },
       "skos:editorialNote": {
         "@language": "en",
@@ -54,10 +54,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Smallholder farm – medium"
-      },
-      "skos:scopeNote": {
-        "@language": "en",
-        "@value": "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."
       }
     },
     {

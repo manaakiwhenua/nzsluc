@@ -12,7 +12,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/planted_environmental_infrastructure_protection">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/plantation_forests"/>
     <skos:definition xml:lang="en">An area managed for environmental and indirect production uses (e.g. prevention of land degradation, windbreaks, shade, and shelter) where trees or shrubs have been planted.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.1.4</skos:notation>
     <skos:prefLabel xml:lang="en">Planted environmental &amp; infrastructure protection</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

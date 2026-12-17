@@ -29,7 +29,9 @@
   <skos:Concept rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/waste_treatment_disposal">
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/built_environment"/>
     <skos:definition xml:lang="en">Land uses dedicated to managing and processing waste materials (solid waste, wastewater, stormwater), primarily associated with industrial and urban activities, to mitigate environmental impacts and protect public health.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/landfills"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/municipal_wastewater"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/stormwater_management"/>

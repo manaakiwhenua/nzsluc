@@ -38,9 +38,17 @@
         "@language": "en",
         "@value": "Grazing pasture and/or forage systems based on significant active modification or replacement of the natural vegetation."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:narrower": [
         {
           "@id": "luc:dairy"

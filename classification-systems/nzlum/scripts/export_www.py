@@ -295,6 +295,9 @@ class Exporter:
             for c in self.vgraphs[v].subjects(SKOS.inScheme, self.scheme_uri(v)):
                 self.present[c].append(v)
         for c, vs in self.present.items():
+            # a concept is in the scheme of every version that includes it
+            for v in vs:
+                G.add((c, SKOS.inScheme, self.scheme_uri(v)))
             last = vs[-1]
             if self.latest in vs:
                 continue
@@ -309,8 +312,6 @@ class Exporter:
                 # introduced in a draft newer than the current release
                 G.add((c, SKOS.editorialNote, Literal(
                     f"Introduced in draft NZLUM {last}; not part of the current release, NZLUM {self.latest}.", lang="en")))
-            for v in vs:
-                G.add((c, SKOS.inScheme, self.scheme_uri(v)))
         for g in self.tgraphs.values():
             for t in g:
                 G.add(t)

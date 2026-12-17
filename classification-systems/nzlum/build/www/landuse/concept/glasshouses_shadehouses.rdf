@@ -13,7 +13,9 @@
       </rdf:Description>
     </skos:broader>
     <skos:definition xml:lang="en">Controlled-environment structures for protected cultivation of plants, including vegetable and floriculture production.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.5.2</skos:notation>
     <skos:prefLabel xml:lang="en">Glasshouses/shadehouses</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Glasshouses provide a transparent enclosure, typically made of glass or plastic, allowing natural sunlight to penetrate while shielding plants from adverse weather conditions. Shadehouses utilise shade cloth or netting to regulate light exposure and temperature levels. These structures enable year-round production of a wide variety of crops, including vegetables, herbs, flowers, and ornamental plants.</skos:scopeNote>

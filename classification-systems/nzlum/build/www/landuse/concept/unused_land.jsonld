@@ -41,9 +41,17 @@
           "@value": "CERA Red Zone land in Christchurch, abandoned after the 2011 Canterbury earthquake and presently pending use."
         }
       ],
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "1.4.2",
       "skos:prefLabel": {
         "@language": "en",

@@ -14,7 +14,9 @@
     </skos:broader>
     <skos:definition xml:lang="en">Facilities and infrastructure associated with distribution and transmission of electrical power.</skos:definition>
     <skos:example xml:lang="en">Substations, transformers, high-voltage transmission towers.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.5</skos:notation>
     <skos:prefLabel xml:lang="en">Electricity substations and transmission</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

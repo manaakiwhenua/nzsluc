@@ -20,9 +20,17 @@
         "@language": "en",
         "@value": "Basins and associated facilities used for evaporation of water from irrigation drainage or (predominantly) salt extraction."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.7.4",
       "skos:prefLabel": {
         "@language": "en",

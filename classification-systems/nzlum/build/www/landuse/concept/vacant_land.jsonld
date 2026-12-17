@@ -21,9 +21,17 @@
         "@language": "en",
         "@value": "Derelict land and developed land that is idle."
       },
-      "skos:inScheme": {
-        "@id": "lus:nzlum0.4.0"
-      },
+      "skos:inScheme": [
+        {
+          "@id": "lus:nzlum0.3.0"
+        },
+        {
+          "@id": "lus:nzlum0.4.0"
+        },
+        {
+          "@id": "lus:nzlum0.5.0"
+        }
+      ],
       "skos:notation": "3.9.3",
       "skos:prefLabel": {
         "@language": "en",

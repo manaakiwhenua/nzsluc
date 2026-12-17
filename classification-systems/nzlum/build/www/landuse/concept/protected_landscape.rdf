@@ -14,7 +14,9 @@
     <dct:source xml:lang="en">IUCN (2008) Protected Areas Management Categories, Category V: Protected Landscape/Seascape.</dct:source>
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/nature_cons"/>
     <skos:definition xml:lang="en">Protected area managed mainly for landscape conservation and recreation. An area of land where the interaction of people and nature over time has produced a distinct character with significant aesthetic, cultural or ecological value, and often high biodiversity.</skos:definition>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>1.1.6</skos:notation>
     <skos:prefLabel xml:lang="en">Protected landscape</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

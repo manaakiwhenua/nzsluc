@@ -15,12 +15,11 @@
     <skos:broader rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm"/>
     <skos:changeNote xml:lang="en">New at v0.5.0.</skos:changeNote>
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/90"/>
-    <skos:definition xml:lang="en">A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha.</skos:definition>
+    <skos:definition xml:lang="en">A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha.</skos:definition>
     <skos:editorialNote xml:lang="en">Introduced in draft NZLUM 0.5.0; not part of the current release, NZLUM 0.4.0.</skos:editorialNote>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>2.9.1</skos:notation>
     <skos:prefLabel xml:lang="en">Smallholder farm – small</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently.</skos:scopeNote>
     <foaf:isPrimaryTopicOf>
       <foaf:Document rdf:about="https://nzlum.landcareresearch.co.nz/landuse/concept/smallholder_farm_small.html">
         <dct:format>text/html</dct:format>

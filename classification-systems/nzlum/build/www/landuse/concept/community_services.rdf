@@ -15,7 +15,9 @@
     </skos:broader>
     <skos:definition xml:lang="en">Land used for providing essential services and facilities to support the local community.</skos:definition>
     <skos:example xml:lang="en">Educational institutions, public healthcare facilities, libraries, museums, courts, prisons, civic buildings, emergency services, marae, religious buildings, cemeteries.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.2.3</skos:notation>
     <skos:prefLabel xml:lang="en">Community services</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

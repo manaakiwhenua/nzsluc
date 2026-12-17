@@ -28,7 +28,7 @@ perm:hunting.ttl a foaf:Document ;
 lus:permissions dct:title "NZLUM permissions"@en .
 
 perm:hunting a skos:Concept ;
-    skos:definition "Hunting is permitted; the type of hunting area is not specified."@en ;
+    skos:definition "A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "hunting" ;
     skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;

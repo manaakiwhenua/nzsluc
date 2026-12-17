@@ -14,7 +14,9 @@
     </skos:broader>
     <skos:definition xml:lang="en">Designated areas for disposal of solid waste, where waste materials are deposited, compacted, and covered to reduce contamination and control emissions.</skos:definition>
     <skos:example>Landfills designed to receive inert construction materials.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.8.1</skos:notation>
     <skos:prefLabel xml:lang="en">Landfills</skos:prefLabel>
     <skos:scopeNote xml:lang="en">Includes all class 1 to 5 landfills</skos:scopeNote>

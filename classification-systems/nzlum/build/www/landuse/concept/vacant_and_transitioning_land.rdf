@@ -32,6 +32,7 @@
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/36"/>
     <skos:definition xml:lang="en">As a subclass of Production agriculture and plantations, land must recently have been used for agriculture or plantations.</skos:definition>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/abandoned_land_ag"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/degraded_land_ag"/>
     <skos:narrower rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/concept/no_defined_use_ag"/>

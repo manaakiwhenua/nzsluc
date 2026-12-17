@@ -16,7 +16,9 @@
     <skos:changeNote rdf:resource="https://github.com/manaakiwhenua/nzsluc/issues/69"/>
     <skos:definition xml:lang="en">Navigation and communication infrastructure.</skos:definition>
     <skos:example xml:lang="en">Radar stations, beacons, lighthouses, TV and radio transmission towers.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.5.8</skos:notation>
     <skos:prefLabel xml:lang="en">Navigation and communication</skos:prefLabel>
     <foaf:isPrimaryTopicOf>

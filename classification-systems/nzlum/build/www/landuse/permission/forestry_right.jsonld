@@ -15,10 +15,17 @@
       }
     },
     {
+      "@id": "perm:forestry",
+      "skos:notation": "forestry"
+    },
+    {
       "@id": "perm:forestry_right",
       "@type": "skos:Concept",
       "foaf:isPrimaryTopicOf": {
         "@id": "perm:forestry_right.html"
+      },
+      "skos:broader": {
+        "@id": "perm:forestry"
       },
       "skos:definition": {
         "@language": "en",

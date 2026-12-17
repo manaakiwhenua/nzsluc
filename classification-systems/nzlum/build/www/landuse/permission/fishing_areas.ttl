@@ -4,6 +4,8 @@
 @prefix perm: <https://nzlum.landcareresearch.co.nz/landuse/permission/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
+perm:fishing skos:notation "fishing" .
+
 perm:fishing_areas.html a foaf:Document ;
     dct:format "text/html" ;
     dct:hasFormat perm:fishing_areas.jsonld,
@@ -34,7 +36,8 @@ lus:permissions dct:title "NZLUM permissions"@en .
 
 perm:fishing_areas a skos:Collection ;
     skos:inScheme lus:permissions ;
-    skos:member perm:fishing_customary,
+    skos:member perm:fishing,
+        perm:fishing_customary,
         perm:fishing_customary_mataitai,
         perm:fishing_customary_taiapure,
         perm:fishing_no_take ;

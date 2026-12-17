@@ -26,6 +26,8 @@ perm:emissions_trading_forest skos:notation "emissions trading forest" .
 
 perm:esplanade_strip skos:notation "esplanade strip" .
 
+perm:forestry skos:notation "forestry" .
+
 perm:forestry_licence_crown skos:notation "forestry licence crown" .
 
 perm:forestry_right skos:notation "forestry right" .
@@ -65,6 +67,7 @@ perm:registered_interests a skos:Collection ;
         perm:easement_public_access,
         perm:emissions_trading_forest,
         perm:esplanade_strip,
+        perm:forestry,
         perm:forestry_licence_crown,
         perm:forestry_right,
         perm:profit_a_prendre ;

@@ -98,7 +98,7 @@ luc:attached_residential a skos:Concept ;
 
 luc:brownfield_development a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
-    skos:changeNote "Notation changed from 3.9.3 to 3.9.1 at v0.4.0" ;
+    skos:changeNote "Notation changed from 3.9.3 to 3.9.1 at v0.4.0"@en ;
     skos:definition "Areas of active redevelopment of previously developed (often industrial) land that may be abandoned, contaminated, or under-utilised, to rehabilitate and repurpose sites for new urban activities."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.9.1" ;
@@ -257,7 +257,7 @@ luc:electricity_substations_transmission a skos:Concept ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.5.5" ;
     skos:prefLabel "Electricity substations and transmission"@en ;
-    lu:colour "#955085" .
+    lu:colour "#BC74AA" .
 
 luc:emergency_services_justice a skos:Concept ;
     skos:broader luc:community_services ;
@@ -353,7 +353,7 @@ luc:fuel_powered_electricity_generation a skos:Concept ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.5.1" ;
     skos:prefLabel "Fuel powered electricity generation"@en ;
-    lu:colour "#7652A3" .
+    lu:colour "#652458" .
 
 luc:gas_treatment_storage_transmission a skos:Concept ;
     skos:broader luc:utilities ;
@@ -362,7 +362,7 @@ luc:gas_treatment_storage_transmission a skos:Concept ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.5.6" ;
     skos:prefLabel "Gas treatment, storage, and transmission"@en ;
-    lu:colour "#B36CA2" .
+    lu:colour "#D289BF" .
 
 luc:general_purpose_factory a skos:Concept ;
     skos:broader luc:manufacturing_industrial ;
@@ -456,7 +456,7 @@ luc:hydroelectricity_generation a skos:Concept ;
     skos:prefLabel "Hydroelectricity generation"@en ;
     skos:scopeNote "Includes a hydro lake that exists only because of a dam (water attribute 'lake dam'). A natural lake whose outflow is used for generation keeps its own classification; only the works are 3.5.2."@en,
         "Includes canals and other water conveyance infrastructure associated with hydroelectricity generation."@en ;
-    lu:colour "#9670C4" .
+    lu:colour "#7A376B" .
 
 luc:indigenous_cultural_heritage a skos:Concept ;
     skos:broader luc:cultural_natural_heritage ;
@@ -605,7 +605,7 @@ luc:navigation_communication a skos:Concept ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.5.8" ;
     skos:prefLabel "Navigation and communication"@en ;
-    lu:colour "#F2A6DE" .
+    lu:colour "#FFB5EB" .
 
 luc:no_defined_use_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
@@ -757,7 +757,7 @@ luc:rehabilitating_land a skos:Concept ;
 
 luc:rehabilitating_land_ag a skos:Concept ;
     skos:broader luc:vacant_and_transitioning_land ;
-    skos:changeNote "Changed notation at v0.4.0" ;
+    skos:changeNote "Changed notation at v0.4.0"@en ;
     skos:definition "Land in the process of rehabilitation for agricultural production (e.g. after significant flooding), and which is actively being recovered."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.8.1" ;
@@ -842,11 +842,10 @@ luc:smallholder_farm_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 8 ha and up to 20 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 8 ha and up to 20 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.3" ;
     skos:prefLabel "Smallholder farm – large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#CFC23A" .
 
 luc:smallholder_farm_medium a skos:Concept ;
@@ -854,11 +853,10 @@ luc:smallholder_farm_medium a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 4 ha and up to 8 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 4 ha and up to 8 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.2" ;
     skos:prefLabel "Smallholder farm – medium"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#BBAF24" .
 
 luc:smallholder_farm_small a skos:Concept ;
@@ -866,11 +864,10 @@ luc:smallholder_farm_small a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 2 ha and up to 4 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 2 ha and up to 4 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.1" ;
     skos:prefLabel "Smallholder farm – small"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#A59B01" .
 
 luc:smallholder_farm_very_large a skos:Concept ;
@@ -878,11 +875,10 @@ luc:smallholder_farm_very_large a skos:Concept ;
     skos:broader luc:smallholder_farm ;
     skos:changeNote <https://github.com/manaakiwhenua/nzsluc/issues/90>,
         "New at v0.5.0."@en ;
-    skos:definition "A smallholder farm on a property with a land area greater than 20 ha and up to 40 ha."@en ;
+    skos:definition "A smallholder farm whose rating unit has a land area greater than 20 ha and up to 40 ha."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "2.9.4" ;
     skos:prefLabel "Smallholder farm – very large"@en ;
-    skos:scopeNote "Size is relative to other smallholder farms. Property size is the land area of the rating unit, not of an individual title or parcel; fragmentation statistics based on titles or parcels will count differently."@en ;
     lu:colour "#E5D64F" .
 
 luc:solar_electricity_generation a skos:Concept ;
@@ -891,7 +887,7 @@ luc:solar_electricity_generation a skos:Concept ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.5.4" ;
     skos:prefLabel "Solar electricity generation"@en ;
-    lu:colour "#B78FE5" .
+    lu:colour "#A55F94" .
 
 luc:stock_water a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
@@ -981,7 +977,7 @@ luc:unused_land a skos:Concept ;
 
 luc:vacant_land a skos:Concept ;
     skos:broader luc:vacant_transitioning_land_urban ;
-    skos:changeNote "Notation changed from 3.9.1 to 3.9.3 at v0.4.0" ;
+    skos:changeNote "Notation changed from 3.9.1 to 3.9.3 at v0.4.0"@en ;
     skos:definition "Derelict land and developed land that is idle."@en ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.9.3" ;
@@ -1017,7 +1013,7 @@ luc:water_extraction_transmission a skos:Concept ;
     skos:scopeNote "Does not include the catchment that drains to a reservoir or intake, however little built infrastructure it contains: that is 1.3.1 Surface water supply."@en,
         "Includes a water supply reservoir that exists only because of a dam (water attribute 'lake dam'), as a hydro lake is 3.5.2. A natural lake from which water is drawn keeps its own classification; only the intake works are 3.5.7."@en,
         "Includes intakes, bores, pump stations, treatment plants, pipelines, aqueducts, and built storage such as tanks and service reservoirs."@en ;
-    lu:colour "#D289BF" .
+    lu:colour "#E99ED6" .
 
 luc:water_treatment_land_application a skos:Concept ;
     skos:broader luc:water_wastewater_agriculture ;
@@ -1051,7 +1047,7 @@ luc:wind_electricity_generation a skos:Concept ;
     skos:inScheme lus:nzlum0.5.0 ;
     skos:notation "3.5.3" ;
     skos:prefLabel "Wind electricity generation"@en ;
-    lu:colour "#D6B2FD" .
+    lu:colour "#904B80" .
 
 lu_person:kingi_tawhiao a foaf:Person ;
     foaf:name "Kīngi Tāwhiao"@mi,
@@ -1255,7 +1251,7 @@ luc:smallholder_farm a skos:Concept ;
     skos:scopeNote "Extends 3.1.4 Rural residential to properties that exceed the lifestyle block size threshold but retain distinctive residential/lifestyle character. Distinguishable from 2.2.0 Grazing modified pasture systems by the absence of commercial pastoral intent and the relatively low level of active land management."@en,
         "Properties classified here may carry small numbers of stock or maintain informal pasture, but these activities are subsidiary to the residential use of the land."@en ;
     skos:usageNote "As a subclass of 2.0.0, commodities and management practices may still be recorded."@en,
-        "Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles. Use a tertiary class where the land area is known; use 2.9.0 where it is not."@en,
+        "Property size is the land area of the rating unit (the property as valued in the District Valuation Roll), which may comprise several titles; it is not the area of a title or parcel, so fragmentation statistics based on titles or parcels will count differently. The size classes are relative to other smallholder farms. Use a tertiary class where the land area is known; use 2.9.0 where it is not."@en,
         "Typical evidence: NDVR lifestyle codes (property uses 21 single-unit lifestyle, 22 multi-unit lifestyle) or possibly category L with land area greater than 2 ha and up to 40 ha. Properties exceeding 40 ha are not smallholder farms, even with lifestyle NDVR codes; classify them under 2.2.2, 2.2.3 or another class 2 use."@en ;
     lu:colour "#E5D64F" .
 

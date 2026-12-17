@@ -15,6 +15,10 @@
       }
     },
     {
+      "@id": "perm:fishing",
+      "skos:notation": "fishing"
+    },
+    {
       "@id": "perm:fishing_areas",
       "skos:member": {
         "@id": "perm:fishing_no_take"
@@ -29,6 +33,9 @@
       "@type": "skos:Concept",
       "foaf:isPrimaryTopicOf": {
         "@id": "perm:fishing_no_take.html"
+      },
+      "skos:broader": {
+        "@id": "perm:fishing"
       },
       "skos:definition": {
         "@language": "en",

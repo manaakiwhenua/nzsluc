@@ -7,6 +7,8 @@
 perm:registered_interests skos:member perm:forestry_right ;
     skos:prefLabel "Registered interests"@en .
 
+perm:forestry skos:notation "forestry" .
+
 perm:forestry_right.html a foaf:Document ;
     dct:format "text/html" ;
     dct:hasFormat perm:forestry_right.jsonld,
@@ -28,6 +30,7 @@ perm:forestry_right.ttl a foaf:Document ;
 lus:permissions dct:title "NZLUM permissions"@en .
 
 perm:forestry_right a skos:Concept ;
+    skos:broader perm:forestry ;
     skos:definition "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."@en ;
     skos:inScheme lus:permissions ;
     skos:notation "forestry right" ;

@@ -7,7 +7,10 @@
 # Permissions: activities that are allowed, restricted or prohibited on a geographic unit
 # by a permit, concession, reserve or other legal instrument, independent of its land use.
 # A permission records what is *allowed*; a management practice records what is *done*.
-# Terms run general -> specific (as commodities do), so every prefix is itself a term.
+# Terms run general -> specific (as commodities do): a term's broader term, where it has one,
+# is a prefix of its name (minerals permit -> minerals permit exploration), so a value can be
+# generalised by dropping words. A family of related terms has a general term at its head; a
+# term that is not part of a family stands alone.
 
 lus:permissions a skos:ConceptScheme ;
   dct:title "NZLUM permissions"@en ;
@@ -26,6 +29,7 @@ perm:fishing_areas a skos:Collection ;
   skos:inScheme lus:permissions ;
   skos:prefLabel "Fishing areas"@en ;
   skos:member
+    perm:fishing,
     perm:fishing_no_take,
     perm:fishing_customary,
     perm:fishing_customary_mataitai,
@@ -61,6 +65,7 @@ perm:registered_interests a skos:Collection ;
     perm:covenant_conservation_crown,
     perm:covenant_conservation_kawenata,
     perm:covenant_land,
+    perm:forestry,
     perm:forestry_right,
     perm:forestry_licence_crown,
     perm:profit_a_prendre,
@@ -74,7 +79,7 @@ perm:registered_interests a skos:Collection ;
 perm:hunting a skos:Concept ;
   skos:inScheme lus:permissions ;
   skos:notation "hunting" ;
-  skos:definition "Hunting is permitted; the type of hunting area is not specified."@en ;
+  skos:definition "A mapped hunting area, in which hunting may be open, restricted or prohibited; the type of hunting area is not specified."@en ;
   skos:scopeNote "Source: Department of Conservation hunting areas (https://www.doc.govt.nz/map/index.html)."@en ;
   skos:usageNote "Prefer a more specific term where the hunting area type is known. Hunting that actually takes place on a property, as opposed to being permitted, is a land use or management practice, not a permission."@en .
 
@@ -94,14 +99,23 @@ perm:hunting_restricted a skos:Concept ;
 
 perm:hunting_prohibited a skos:Concept ;
   skos:inScheme lus:permissions ;
+  skos:broader perm:hunting ;
   skos:notation "hunting prohibited" ;
   skos:definition "Hunting is prohibited, for example in some national park, reserve or ecological areas."@en ;
-  skos:scopeNote "Source: Department of Conservation hunting areas. Not a narrower term of 'hunting': it denies rather than grants the activity."@en .
+  skos:scopeNote "Source: Department of Conservation hunting areas."@en .
 
 # ---- Fishing (mapped no-take and customary management areas only)
 
+perm:fishing a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "fishing" ;
+  skos:definition "A mapped fishing management area, such as a no-take area or a customary fisheries management area; the type of area is not specified."@en ;
+  skos:scopeNote "Source: Department of Conservation marine reserves; Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
+  skos:usageNote "Prefer a more specific term where the type of area is known. Only mapped no-take and customary management areas are recorded as permissions; where fishing is generally allowed subject to a licence or season, nothing is recorded."@en .
+
 perm:fishing_no_take a skos:Concept ;
   skos:inScheme lus:permissions ;
+  skos:broader perm:fishing ;
   skos:notation "fishing no-take" ;
   skos:definition "A no-take area: all fishing and the removal of marine life is prohibited, as in a marine reserve under the Marine Reserves Act 1971."@en ;
   skos:scopeNote "Source: Department of Conservation marine reserves. Use with the water attribute."@en ;
@@ -109,6 +123,7 @@ perm:fishing_no_take a skos:Concept ;
 
 perm:fishing_customary a skos:Concept ;
   skos:inScheme lus:permissions ;
+  skos:broader perm:fishing ;
   skos:notation "fishing customary" ;
   skos:definition "A customary fisheries management area established under the Fisheries Act 1996; the type of area is not specified."@en ;
   skos:scopeNote "Source: Fisheries New Zealand (Ministry for Primary Industries) customary fisheries management areas. Use with the water attribute."@en ;
@@ -246,8 +261,16 @@ perm:covenant_land a skos:Concept ;
   skos:definition "A land covenant under the Land Transfer Act 2017, s 116, for example one protecting bush or wetland that was required as a condition of subdivision consent."@en ;
   skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. Land covenants are a distinct instrument type in title data."@en .
 
+perm:forestry a skos:Concept ;
+  skos:inScheme lus:permissions ;
+  skos:notation "forestry" ;
+  skos:definition "A registered interest under which land owned by another is used for forestry, such as a forestry right or a Crown forestry licence; the type is not specified."@en ;
+  skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en ;
+  skos:usageNote "Prefer a more specific term where the type of interest is known. Evidence for plantation forestry (2.1.0) or carbon forestry; the land use is still classified in its own right."@en .
+
 perm:forestry_right a skos:Concept ;
   skos:inScheme lus:permissions ;
+  skos:broader perm:forestry ;
   skos:notation "forestry right" ;
   skos:definition "A forestry right under the Forestry Rights Registration Act 1983: a right to establish, maintain and harvest a crop of trees, or to hold carbon rights, on land owned by another."@en ;
   skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped. A forestry right over part of a title may be defined only by a diagram or aerial photograph in the instrument, and so not be mapped."@en ;
@@ -255,6 +278,7 @@ perm:forestry_right a skos:Concept ;
 
 perm:forestry_licence_crown a skos:Concept ;
   skos:inScheme lus:permissions ;
+  skos:broader perm:forestry ;
   skos:notation "forestry licence crown" ;
   skos:definition "A Crown forestry licence under the Crown Forest Assets Act 1989: a licence to use Crown forest land for forestry."@en ;
   skos:scopeNote "Source: LINZ Landonline title instruments, or spatial datasets where the interest is mapped."@en .

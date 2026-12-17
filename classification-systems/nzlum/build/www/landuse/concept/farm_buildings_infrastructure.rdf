@@ -14,7 +14,9 @@
     </skos:broader>
     <skos:definition xml:lang="en">An area with buildings, sheds, and other infrastructure associated with farm enterprises supporting agricultural operations.</skos:definition>
     <skos:example xml:lang="en">Barns, silos, storage sheds, and irrigation systems.</skos:example>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.3.0"/>
     <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.4.0"/>
+    <skos:inScheme rdf:resource="https://nzlum.landcareresearch.co.nz/landuse/scheme/nzlum0.5.0"/>
     <skos:notation>3.4.5</skos:notation>
     <skos:prefLabel xml:lang="en">Farm buildings/infrastructure</skos:prefLabel>
     <skos:scopeNote xml:lang="en">If it is possible to discriminate a domestic area from a farm, the house and adjoining non-productive land should be classified as 3.1.4 Rural residential.</skos:scopeNote>

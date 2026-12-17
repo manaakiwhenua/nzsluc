@@ -342,28 +342,28 @@
     <rect x="552.0" y="482.5" width="260" height="17.5" fill="#955085" stroke="#000000" stroke-width="0.6"/>
     <text x="558.0" y="494.1" font-size="9.5" font-weight="bold" fill="#FFFFFF">3.5.0</text>
     <text x="592.4" y="494.1" font-size="9.5" font-weight="bold" fill="#FFFFFF">Utilities</text>
-    <rect x="552.0" y="500.0" width="260" height="17.5" fill="#7652A3" stroke="#000000" stroke-width="0.6"/>
+    <rect x="552.0" y="500.0" width="260" height="17.5" fill="#652458" stroke="#000000" stroke-width="0.6"/>
     <text x="558.0" y="511.6" font-size="9.5" font-weight="normal" fill="#FFFFFF">3.5.1</text>
     <text x="592.4" y="511.6" font-size="9.5" font-weight="normal" fill="#FFFFFF">Fuel powered electricity generation</text>
-    <rect x="552.0" y="517.5" width="260" height="17.5" fill="#9670C4" stroke="#000000" stroke-width="0.6"/>
-    <text x="558.0" y="529.1" font-size="9.5" font-weight="normal" fill="#000000">3.5.2</text>
-    <text x="592.4" y="529.1" font-size="9.5" font-weight="normal" fill="#000000">Hydroelectricity generation</text>
-    <rect x="552.0" y="535.0" width="260" height="17.5" fill="#D6B2FD" stroke="#000000" stroke-width="0.6"/>
-    <text x="558.0" y="546.6" font-size="9.5" font-weight="normal" fill="#000000">3.5.3</text>
-    <text x="592.4" y="546.6" font-size="9.5" font-weight="normal" fill="#000000">Wind electricity generation</text>
-    <rect x="552.0" y="552.5" width="260" height="17.5" fill="#B78FE5" stroke="#000000" stroke-width="0.6"/>
+    <rect x="552.0" y="517.5" width="260" height="17.5" fill="#7A376B" stroke="#000000" stroke-width="0.6"/>
+    <text x="558.0" y="529.1" font-size="9.5" font-weight="normal" fill="#FFFFFF">3.5.2</text>
+    <text x="592.4" y="529.1" font-size="9.5" font-weight="normal" fill="#FFFFFF">Hydroelectricity generation</text>
+    <rect x="552.0" y="535.0" width="260" height="17.5" fill="#904B80" stroke="#000000" stroke-width="0.6"/>
+    <text x="558.0" y="546.6" font-size="9.5" font-weight="normal" fill="#FFFFFF">3.5.3</text>
+    <text x="592.4" y="546.6" font-size="9.5" font-weight="normal" fill="#FFFFFF">Wind electricity generation</text>
+    <rect x="552.0" y="552.5" width="260" height="17.5" fill="#A55F94" stroke="#000000" stroke-width="0.6"/>
     <text x="558.0" y="564.1" font-size="9.5" font-weight="normal" fill="#000000">3.5.4</text>
     <text x="592.4" y="564.1" font-size="9.5" font-weight="normal" fill="#000000">Solar electricity generation</text>
-    <rect x="552.0" y="570.0" width="260" height="17.5" fill="#955085" stroke="#000000" stroke-width="0.6"/>
-    <text x="558.0" y="581.6" font-size="9.5" font-weight="normal" fill="#FFFFFF">3.5.5</text>
-    <text x="592.4" y="581.6" font-size="9.5" font-weight="normal" fill="#FFFFFF">Electricity substations and transmission</text>
-    <rect x="552.0" y="587.5" width="260" height="17.5" fill="#B36CA2" stroke="#000000" stroke-width="0.6"/>
+    <rect x="552.0" y="570.0" width="260" height="17.5" fill="#BC74AA" stroke="#000000" stroke-width="0.6"/>
+    <text x="558.0" y="581.6" font-size="9.5" font-weight="normal" fill="#000000">3.5.5</text>
+    <text x="592.4" y="581.6" font-size="9.5" font-weight="normal" fill="#000000">Electricity substations and transmission</text>
+    <rect x="552.0" y="587.5" width="260" height="17.5" fill="#D289BF" stroke="#000000" stroke-width="0.6"/>
     <text x="558.0" y="599.1" font-size="9.5" font-weight="normal" fill="#000000">3.5.6</text>
     <text x="592.4" y="599.1" font-size="9.5" font-weight="normal" fill="#000000">Gas treatment, storage, and transmission</text>
-    <rect x="552.0" y="605.0" width="260" height="17.5" fill="#D289BF" stroke="#000000" stroke-width="0.6"/>
+    <rect x="552.0" y="605.0" width="260" height="17.5" fill="#E99ED6" stroke="#000000" stroke-width="0.6"/>
     <text x="558.0" y="616.6" font-size="9.5" font-weight="normal" fill="#000000">3.5.7</text>
     <text x="592.4" y="616.6" font-size="9.5" font-weight="normal" fill="#000000">Water extraction and transmission</text>
-    <rect x="552.0" y="622.5" width="260" height="17.5" fill="#F2A6DE" stroke="#000000" stroke-width="0.6"/>
+    <rect x="552.0" y="622.5" width="260" height="17.5" fill="#FFB5EB" stroke="#000000" stroke-width="0.6"/>
     <text x="558.0" y="634.1" font-size="9.5" font-weight="normal" fill="#000000">3.5.8</text>
     <text x="592.4" y="634.1" font-size="9.5" font-weight="normal" fill="#000000">Navigation and communication</text>
     <rect x="552.0" y="482.5" width="260" height="157.5" fill="none" stroke="#000000" stroke-width="1.4"/>
